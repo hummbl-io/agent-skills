@@ -22,8 +22,8 @@
     {
       "upstream_path": "pyproject.toml",
       "bundle_path": "references/pyproject.toml",
-      "git_blob_sha1": "2d1a806520b7b2c9114283e56f291445f979caff",
-      "sha256": "90a90ae4a408c07ad1918d043687692e4c5ffd112561ce347715d0461f0fbbdb",
+      "git_blob_sha1": "202f7ef49a5d595916761edbaab4c9a5add91552",
+      "sha256": "26c54d30f22fb36fe30c7eaadf4c982a0c25d29b425fc20761ebd9dca913cb32",
       "url": "https://github.com/hummbl-io/base120/blob/8900d4d229da82974e9cca4dd1537d62b27c699a/pyproject.toml"
     },
     {
@@ -48,12 +48,19 @@
       "url": "https://github.com/hummbl-io/base120/blob/8900d4d229da82974e9cca4dd1537d62b27c699a/LICENSE-APACHE"
     },
     {
-      "upstream_path": "NOTICE",
+      "upstream_path": "packages/python/base120/NOTICE",
       "bundle_path": "references/NOTICE",
-      "git_blob_sha1": "1f818cb28f16940b221eb8874171e74fc4cacf3b",
-      "sha256": "be9277a546fcb0a9f3e1129d081759475b2b311bfa2c9aaf92cfb23c5c2b7710",
-      "url": "https://github.com/hummbl-io/base120/blob/8900d4d229da82974e9cca4dd1537d62b27c699a/NOTICE"
+      "git_blob_sha1": "b2deee94439586c8e06fcf6fd9bf8930a446696e",
+      "sha256": "92b3d9c45cdda21d4134878724fa9eae429cf60ad9c9dd616ef75109e57fd350",
+      "url": "https://github.com/hummbl-io/oss/blob/3ba8542e293c367bf22fbdda76cfa1f4c3d8e483/packages/python/base120/NOTICE",
+      "disposition": "https://github.com/hummbl-io/oss/blob/main/docs/product/base120-corpus-distribution-decision.md"
     }
   ],
-  "historical_context": "Replaces the imported base120 skill 0.1.0; historical import provenance remains in hummbl.skill.json."
+  "historical_context": "Replaces the imported base120 skill 0.1.0; historical import provenance remains in hummbl.skill.json.",
+  "corpus_license_decision": {
+    "issue": "https://github.com/hummbl-io/oss/issues/141",
+    "document": "https://github.com/hummbl-io/oss/blob/main/docs/product/base120-corpus-distribution-decision.md",
+    "license": "Apache-2.0",
+    "skill_instructions_license": "MIT OR Apache-2.0"
+  }
 }
