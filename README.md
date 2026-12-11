@@ -408,7 +408,7 @@ hold. The official skill above retains its own versioned offline snapshot.
 | [`docgen`](skills/docgen/SKILL.md) | HUMMBL | Apache-2.0 | Generate documents (docx, pptx, xlsx, pdf) via Python tooling. |
 | [`docker-manage`](skills/docker-manage/SKILL.md) | HUMMBL | Apache-2.0 | Inspect and manage Docker resources, including a non-mutating post-update verification check... |
 | [`docstring-audit`](skills/docstring-audit/SKILL.md) | HUMMBL | Apache-2.0 | Audit docstring coverage, style consistency (Google/NumPy/Sphinx), and parameter accuracy ag... |
-| [`docx`](skills/docx/SKILL.md) | HUMMBL | Apache-2.0 | "Create, read, edit, format, or convert Word documents. Use for .docx files, Word reports, t... |
+| [`docx`](skills/docx/SKILL.md) | Anthropic | Apache-2.0 | "Create, read, edit, format, or convert Word documents. Use for .docx files, Word reports, t... |
 | [`dod`](skills/dod/SKILL.md) | HUMMBL | Apache-2.0 | Definition of Done — per-task-type checklist enforcing what "complete" means. Soft gate befo... |
 | [`dream`](skills/dream/SKILL.md) | HUMMBL | Apache-2.0 | HULE capture mode — divergent synthesis, Option C Hypnagogic. Closes HRSI Gap 4. Requires AV... |
 | [`drift-detect`](skills/drift-detect/SKILL.md) | HUMMBL | Apache-2.0 | Detect behavioral drift in agent outputs over time — trending analysis of bus messages, comm... |
@@ -922,7 +922,7 @@ hold. The official skill above retains its own versioned offline snapshot.
 | [`pattern-tile`](skills/pattern-tile/SKILL.md) | HUMMBL | Apache-2.0 | Identify repeating patterns in code/architecture and extract reusable templates. Maps to CO11. |
 | [`payment-track`](skills/payment-track/SKILL.md) | HUMMBL | Apache-2.0 | Track invoice payments, aging, outstanding balances, and payment history per client |
 | [`pdb-database`](skills/pdb-database/SKILL.md) | HUMMBL | Apache-2.0 | Use when you want to search for or download experimentally-determined 3D structures for biom... |
-| [`pdf`](skills/pdf/SKILL.md) | HUMMBL | Apache-2.0 | "Read, extract, merge, split, rotate, watermark, create, fill, secure, OCR, or convert PDF f... |
+| [`pdf`](skills/pdf/SKILL.md) | Anthropic | Apache-2.0 | "Read, extract, merge, split, rotate, watermark, create, fill, secure, OCR, or convert PDF f... |
 | [`performance-review`](skills/performance-review/SKILL.md) | HUMMBL | Apache-2.0 | Draft a performance review with competency ratings, narrative, and development plan. Calibra... |
 | [`pet`](skills/pet/SKILL.md) | HUMMBL | Apache-2.0 | Governed digital companion — a small ASCII pet that adapts to your check-ins and (optionally... |
 | [`physical-ai-defect-image-generation`](skills/physical-ai-defect-image-generation/SKILL.md) | HUMMBL | CC-BY-4.0 AND Apache-2.0 | Use when the user wants to orchestrate defect image generation with NVIDIA Cosmos AnomalyGen... |
@@ -952,7 +952,7 @@ hold. The official skill above retains its own versioned offline snapshot.
 | [`portfolio-score`](skills/portfolio-score/SKILL.md) | HUMMBL | Apache-2.0 | Score all repos against Arbiter quality standards — identify which need work before showcasing |
 | [`postgresql-optimization`](skills/postgresql-optimization/SKILL.md) | HUMMBL | Apache-2.0 | 'PostgreSQL-specific development assistant focusing on unique PostgreSQL features, advanced ... |
 | [`postmortem`](skills/postmortem/SKILL.md) | HUMMBL | Apache-2.0 | Blameless post-incident review with timeline, root cause, contributing factors, and action i... |
-| [`pptx`](skills/pptx/SKILL.md) | HUMMBL | Apache-2.0 | "Create, read, edit, extract, combine, or update PowerPoint presentations. Use whenever a .p... |
+| [`pptx`](skills/pptx/SKILL.md) | Anthropic | Apache-2.0 | "Create, read, edit, extract, combine, or update PowerPoint presentations. Use whenever a .p... |
 | [`pr-scope-check`](skills/pr-scope-check/SKILL.md) | HUMMBL | Apache-2.0 | Verify a PR's body accurately enumerates the files actually changed. Catches body-undercount... |
 | [`pr-summary`](skills/pr-summary/SKILL.md) | HUMMBL | Apache-2.0 | Generate PR title + body from branch diff and create the PR. |
 | [`prd-write`](skills/prd-write/SKILL.md) | HUMMBL | Apache-2.0 | Write a Product Requirements Document from a brief. Structures problem, users, goals, scope,... |
@@ -1323,7 +1323,7 @@ hold. The official skill above retains its own versioned offline snapshot.
 | [`worktree`](skills/worktree/SKILL.md) | HUMMBL | Apache-2.0 | Manage git worktrees for parallel development -- create, list, clean up. |
 | [`worst-case`](skills/worst-case/SKILL.md) | HUMMBL | Apache-2.0 | Find conditions that maximize failure -- inverse optimization for stress testing. Maps to IN16. |
 | [`wrangler`](skills/wrangler/SKILL.md) | HUMMBL | Apache-2.0 | "Use Wrangler CLI for Cloudflare Workers dev/deploy and managing KV, R2, D1, Vectorize, Hype... |
-| [`xlsx`](skills/xlsx/SKILL.md) | HUMMBL | Apache-2.0 | "Create, read, edit, clean, format, chart, or convert spreadsheet deliverables (.xlsx, .xlsm... |
+| [`xlsx`](skills/xlsx/SKILL.md) | Anthropic | Apache-2.0 | "Create, read, edit, clean, format, chart, or convert spreadsheet deliverables (.xlsx, .xlsm... |
 | [`yara`](skills/yara/SKILL.md) | HUMMBL | MIT | Cavewoman character: YARA, the healer. Gentle, firm, plant-wise, body-aware. The tribe's med... |
 | [`yellowteam`](skills/yellowteam/SKILL.md) | HUMMBL | Apache-2.0 | Builder security -- secure coding, architecture, development, DevOps. Build security into sy... |
 | [`yoda`](skills/yoda/SKILL.md) | HUMMBL | MIT | Mentor character: YODA, the Jedi Master. Ancient, patient, speaks in inverted syntax and aph... |
