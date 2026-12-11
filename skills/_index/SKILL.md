@@ -429,7 +429,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | docgen | skills/docgen/ | advisory | 0.1.0 | Generate documents (docx, pptx, xlsx, pdf) via Python tooling. |
 | docker-manage | skills/docker-manage/ | side_effecting | 0.2.0 | Inspect and manage Docker resources, including a non-mutating post-update verification checklist for Desktop, engine, containers, runners, and host memory. |
 | docstring-audit | skills/docstring-audit/ | advisory | 0.1.0 | Audit docstring coverage, style consistency (Google/NumPy/Sphinx), and parameter accuracy against signatures |
-| docx | skills/docx/ | advisory | 0.1.0 | Create, read, edit, format, or convert Word documents. Use for .docx files, Word reports, templates, tracked changes, comments, images, headings, tables, or page layout work. |
 | dod | skills/dod/ | advisory | 0.1.1 | Definition of Done — per-task-type checklist enforcing what "complete" means. Soft gate before /commit /ship /pr-summary etc. |
 | dream | skills/dream/ | advisory | 1.0.0 | HULE capture mode — divergent synthesis, Option C Hypnagogic. Closes HRSI Gap 4. Requires AVAILABLE or RECOVERY cogstate. |
 | drift-detect | skills/drift-detect/ | advisory | 1.0.0 | Detect behavioral drift in agent outputs over time — trending analysis of bus messages, commit patterns, output quality |
@@ -1054,7 +1053,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | pattern-tile | skills/pattern-tile/ | advisory | 0.1.0 | Identify repeating patterns in code/architecture and extract reusable templates. Maps to CO11. |
 | payment-track | skills/payment-track/ | advisory | 0.1.0 | Track invoice payments, aging, outstanding balances, and payment history per client |
 | pdb-database | skills/pdb-database/ | advisory | 0.1.0 | > Use when you want to search for or download experimentally-determined 3D structures for biomolecules (proteins, nucleic acids, bound ligands). Supports searching by sequence similarity, structure similarity, chemical and other attributes. Also use to get metadata about biomolecular structure experiments. |
-| pdf | skills/pdf/ | advisory | 0.1.0 | Read, extract, merge, split, rotate, watermark, create, fill, secure, OCR, or convert PDF files. Use whenever a .pdf is the primary input or deliverable. |
 | perf-profile | skills/perf-profile/ | advisory | 0.1.0 | Profile Python code with cProfile/timeit to identify hot paths and slow imports |
 | performance-review | skills/performance-review/ | advisory | 1.0.0 | Draft a performance review with competency ratings, narrative, and development plan. Calibration-ready. Saves to _internal/hr/. Powered by hr-specialist agent. |
 | pet | skills/pet/ | side_effecting | 1.1.0 | Governed digital companion — a small ASCII pet that adapts to your check-ins and (optionally) notices coordination-bus activity. Stdlib-only, on-device state, portable adaptation bundle. |
@@ -1085,7 +1083,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | portfolio-score | skills/portfolio-score/ | advisory | 1.0.0 | Score all repos against Arbiter quality standards — identify which need work before showcasing |
 | postgresql-optimization | skills/postgresql-optimization/ | advisory | 0.1.0 | PostgreSQL-specific development assistant focusing on unique PostgreSQL features, advanced data types, and PostgreSQL-exclusive capabilities. Covers JSONB operations, array types, custom types, range/geometric types, full-text search, window functions, and PostgreSQL extensions ecosystem. |
 | postmortem | skills/postmortem/ | advisory | 0.1.0 | Blameless post-incident review with timeline, root cause, contributing factors, and action items |
-| pptx | skills/pptx/ | advisory | 0.1.0 | Create, read, edit, extract, combine, or update PowerPoint presentations. Use whenever a .pptx, deck, slides, template, layout, speaker notes, or comments are involved. |
 | pr-scope-check | skills/pr-scope-check/ | advisory | 0.1.0 | Verify a PR's body accurately enumerates the files actually changed. Catches body-undercount before reviewer wastes time on forensic accounting. |
 | pr-summary | skills/pr-summary/ | side_effecting | 0.1.0 | Generate PR title + body from branch diff and create the PR. |
 | prd-write | skills/prd-write/ | advisory | 0.1.0 | Write a Product Requirements Document from a brief. Structures problem, users, goals, scope, requirements, success metrics, and risks. |
@@ -1515,7 +1512,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 
 | Skill | Directory | Mode | Version | Description |
 |---|---|---|---|---|
-| xlsx | skills/xlsx/ | advisory | 0.1.0 | Create, read, edit, clean, format, chart, or convert spreadsheet deliverables (.xlsx, .xlsm, .csv, .tsv). Use only when the primary input or output is a spreadsheet file. |
 
 ## Y
 
