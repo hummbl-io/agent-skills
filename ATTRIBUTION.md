@@ -16,6 +16,13 @@ The following skills incorporate documentation and SDK reference material author
 Skills prefixed with `aws-*` provide developer workflow harnesses for AWS SDK and services under Apache-2.0.
 **Copyright:** © Amazon.com, Inc. or its affiliates. All rights reserved.
 
+## Anthropic
+The `docx`, `pdf`, `pptx` and `xlsx` skills are unmodified copies from
+[anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills)
+at commit `c82f95bc9d46711013adb11f692bcd915f559ce0`.
+
+**License:** Apache License 2.0 (see `LICENSE.txt` in each skill folder).
+
 ## HUMMBL
 All other skills, workflows, evaluation rubrics, and cognitive primitives are authored by HUMMBL.
 **License:** Apache License 2.0 (see [LICENSE](LICENSE)).

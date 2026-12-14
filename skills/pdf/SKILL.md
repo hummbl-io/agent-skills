@@ -1,14 +1,9 @@
 ---
 name: pdf
-description: "Read, extract, merge, split, rotate, watermark, create, fill, secure, OCR, or convert PDF files. Use whenever a .pdf is the primary input or deliverable."
-version: 0.1.0
-execution-mode: advisory
-category: dev-tools
-status: candidate
-providers:
-  required: [python]
-  pip: [pdf2image, pdfplumber, pillow, pypdf]
+description: Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.
+license: Complete terms in LICENSE.txt
 ---
+
 # PDF Processing Guide
 
 ## Overview
