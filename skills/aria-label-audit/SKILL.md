@@ -112,6 +112,8 @@ SECONDARY: Remove redundant or incorrect ARIA attributes
 NEXT: Run [a11y-audit] for comprehensive accessibility testing
 Estimated effort: <S/M/L>
 
+```
+
 ## Base120 Context
 - Primary: **P9** (Cultural Adaptation - ensuring equivalent access)
 - Related: **DE5** (Finding vital few ARIA issues), **IN6** (Verifying ARIA correctness claims)

@@ -153,6 +153,8 @@ SECONDARY: Fix keyboard traps in modals and dropdowns
 NEXT: Test with actual assistive technologies or run [a11y-audit]
 Estimated remediation effort: <S/M/L>
 
+```
+
 ## Base120 Context
 - Primary: **P9** (Cultural Adaptation - ensuring operable interface)
 - Related: **DE5** (Finding vital few navigation issues), **IN6** (Verifying keyboard accessibility claims)
