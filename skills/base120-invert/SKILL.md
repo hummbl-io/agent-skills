@@ -102,7 +102,7 @@ has only produced doubt, it is not done. This is the anti-paralysis guardrail �
 the family's failure mode is endless devil's-advocacy, and the stop-rule is the cure.
 
 ## Handoff protocol
-- → **base120-compose**: hand forward named failure modes and the available
+- → **base120-compose**: hand forward surviving parts, named failure modes, and the available
   kill-criteria, removals, or anti-pattern entries; COMPOSE reassembles the
   surviving pieces into a tested whole (CO16).
 - ← **base120-perspect**: receives a framed problem. INVERT does not reframe —
@@ -132,7 +132,7 @@ Operators applied:
   3. IN1 Subtractive — <what to remove, if anything>
 Kill-rule: <the single most important termination condition>
 Removal: <what IN19 says to delete, or "none — failure is structural">
-Handoff to COMPOSE: <failure modes and available kill-criteria, removals, or anti-pattern entries>
+Handoff to COMPOSE: <surviving parts, failure modes, and available kill-criteria, removals, or anti-pattern entries>
 Stop signal: <kill-rule exists / removal exists / anti-pattern logged>
 ```
 
