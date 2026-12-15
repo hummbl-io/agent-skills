@@ -31,6 +31,28 @@ def frontmatter(path):
     fields = {}
     section = None
     i = 0
+
+    def plain_continuations():
+        """Consume indented continuation lines of a plain (unquoted,
+        non-block) YAML scalar. Stops at the next key-looking line or at a
+        non-indented line."""
+        nonlocal i
+        buf = []
+        while i < len(lines):
+            nxt = lines[i]
+            if not nxt.startswith((" ", "\t")):
+                break
+            cont = nxt.strip()
+            if not cont:
+                buf.append(cont)
+                i += 1
+                continue
+            if cont.startswith("-") or re.match(r"^[A-Za-z0-9_-]+:(\s|$)", cont):
+                break
+            buf.append(cont)
+            i += 1
+        return [b for b in buf if b]
+
     while i < len(lines):
         line = lines[i]
         i += 1
@@ -48,7 +70,9 @@ def frontmatter(path):
                     i += 1
                 fields[key] = " ".join(b for b in buf if b)
             elif val:
-                fields[key] = val.strip('"').strip("'")
+                fields[key] = " ".join(
+                    [val.strip('"').strip("'")] + plain_continuations()
+                )
         elif nested and section == "metadata":
             key, val = nested.group(1).lower(), nested.group(2).strip()
             if val in (">", "|", ">-", "|-", ">+", "|+"):
@@ -58,7 +82,9 @@ def frontmatter(path):
                     i += 1
                 fields[key] = " ".join(b for b in buf if b)
             elif val:
-                fields.setdefault(key, val.strip('"').strip("'"))
+                fields.setdefault(
+                    key, " ".join([val.strip('"').strip("'")] + plain_continuations())
+                )
     return fields
 
 
