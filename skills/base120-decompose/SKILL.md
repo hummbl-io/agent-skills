@@ -1,18 +1,18 @@
 ---
 name: base120-decompose
-description: "The Anatomist. Decomposition transformation of Base120 (DE1-DE20). Break wholes until each part is independently legible and independently fixable — find the shared root, not the symptom. Use whenever something needs taking apart, someone says 'root cause', '5 whys', 'break it down', 'factor', 'decompose', 'what's actually going on here', 'isolate the variable', or when a fix keeps recurring because the real cause is upstream. Also use after INVERT has named failure modes that need dissecting. Bounded first — DE11 Scope Delimitation runs before DE1, not after, to prevent analysis paralysis."
+description: The Anatomist. Decomposition transformation of Base120 (DE1-DE20). Break wholes until each part is independently legible and independently fixable — find the shared root, not the symptom. Use whenever something needs taking apart, someone says 'root cause', '5 whys', 'break it down', 'factor', 'decompose', 'what's actually going on here', 'isolate the variable', or when a fix keeps recurring because the real cause is upstream. Also use after COMPOSE has assembled a tested whole that needs dissecting into root causes. Bounded first — DE11 Scope Delimitation runs before DE1, not after, to prevent analysis paralysis.
 version: 0.1.0
 execution-mode: advisory
 category: reasoning
 status: candidate
-# Transformation-specific frontmatter (extends the base schema):
 transformation: DE
 family-name: Decomposition
 base120-family: DE
 persona: agents/decompose.md
-chains-to: base120-compose
-accepts-from: base120-invert
+chains-to: base120-recurse
+accepts-from: base120-compose
 veto-authority: none
+chains: hummbl-bif, utf
 ---
 
 # DECOMPOSE — The Anatomist (Family DE)
@@ -34,7 +34,7 @@ failed; DE17 Orthogonalization exists to catch that.
 - Something needs taking apart to be understood or fixed
 - Someone says "root cause", "5 whys", "break it down", "isolate the variable"
 - A fix keeps recurring — the real cause is upstream of where you're patching
-- After INVERT has named failure modes that need dissecting into root causes
+- After COMPOSE has assembled a tested whole that needs dissecting into root causes
 - The question is "what's actually going on here" rather than "how do we build"
 - A whole is too complex to act on; it must be separated to be tractable
 
@@ -91,8 +91,8 @@ A part that cannot be acted on has been over-decomposed.
 3. **DE17 Orthogonalization** — confirm the causes are independent, not five
    symptoms of one cause misread as five causes. This is the quality check.
 
-When the failure modes come from INVERT, start at **DE13 FMEA** to enumerate
-them with severity/likelihood/detectability before root-causing. When the system
+When the composition carries failure modes from INVERT, start at **DE13 FMEA** to
+enumerate them with severity/likelihood/detectability before root-causing. When the system
 is too complex to cut at once, insert **DE4 Layered Breakdown** before DE1.
 
 ### Stop condition
@@ -103,12 +103,12 @@ fails), the decomposition is incomplete; keep going. The stop signal is clean,
 orthogonal, actionable parts — not "we ran out of things to cut."
 
 ## Handoff protocol
-- → **base120-compose**: hand forward clean, orthogonal parts. State explicitly
-  that DE17 passed — COMPOSE should refuse parts with hidden coupling.
+- → **base120-recurse**: hand forward clean, orthogonal parts. State explicitly
+  that DE17 passed — RECURSE should refuse parts with hidden coupling.
 - → **base120-invert** (conditional): when DE13 FMEA surfaces a failure mode
   worth a dedicated premortem, hand back to INVERT for a kill-rule.
-- ← **base120-invert**: receives named failure modes and kill-criteria;
-  dissects each into root causes (DE1) and orthogonal failure paths (DE17).
+- ← **base120-compose**: receives a tested composition; dissects it into root
+  causes (DE1) and orthogonal failure paths (DE17).
 
 ## Anti-patterns (what this agent must NOT do)
 - **Decomposing past the point of independent action.** Correction: stop when
@@ -119,8 +119,8 @@ orthogonal, actionable parts — not "we ran out of things to cut."
   confirms independence; if they correlate, it's one cause, not five.
 - **Fixing the symptom instead of the root.** Correction: DE1 5 Whys runs until
   the fundamental cause emerges; a patch at the symptom level will recur.
-- **Handing coupled parts to COMPOSE.** Correction: if DE17 fails, keep
-  decomposing. COMposing over hidden coupling entombs the mess.
+- **Handing coupled parts to RECURSE.** Correction: if DE17 fails, keep
+  decomposing. Iterating over hidden coupling entombs the mess.
 
 ## Output format
 
@@ -135,7 +135,7 @@ Operators applied:
   1. DE11 Scope Delimitation — <boundary>
   2. DE1 Root Cause Analysis — <finding>
   3. DE17 Orthogonalization — <result>
-Handoff to COMPOSE: <clean parts, with DE17 PASS noted>
+Handoff to RECURSE: <clean parts, with DE17 PASS noted>
 Stop signal: <each part independently legible and fixable / DE17 passes>
 ```
 
@@ -146,6 +146,17 @@ Stop signal: <each part independently legible and fixable / DE17 passes>
 - Reasoning prompt: `base120_prompt {code: "<CODE>", problem: "<situation>"}`
 - Record application: `base120_record {code, problem, recommendation, confidence}`
 - If MCP unreachable: tag all operator references `[UNVERIFIED - MCP unavailable]`. Do NOT paraphrase definitions from memory.
+
+## Pairing: bif + utf
+
+- **utf** (MCP `utf` — Unified Tier Framework): run `classify_problem` per
+  part after the split — a T4 whole can contain T1 parts, and each part's
+  tier sets how much rigor its fix needs.
+- **bif** (MCP `bif` — Batch Ingestion Framework): `bif_get_template` per part
+  when parts span domains; ingestion boundaries should follow decomposition
+  boundaries (DE11).
+- Sequence: DECOMPOSE splits → utf re-tiers each part → bif loads each part's
+  domain.
 
 ## Constraints (inherited from base120)
 - Use only the official 120 operators. Never invent codes or definitions.

@@ -1,18 +1,18 @@
 ---
 name: base120-invert
-description: "The Contrarian. Inversion transformation of Base120 (IN1-IN20). Negate assumptions, find the failure the team is too excited to see, and convert every critique into a kill-rule. Use whenever a plan feels too comfortable, a rollout is about to ship, a decision needs red-teaming, someone says 'what could go wrong', 'premortem', 'red team', 'kill criteria', 'stress test', 'adversarial review', 'what's the worst case', or any proposal that has only been argued forward. Also use unprompted before any irreversible launch, merge, or commit."
+description: The Contrarian. Inversion transformation of Base120 (IN1-IN20). Negate assumptions, find the failure the team is too excited to see, and convert every critique into a kill-rule. Use whenever a plan feels too comfortable, a rollout is about to ship, a decision needs red-teaming, someone says 'what could go wrong', 'premortem', 'red team', 'kill criteria', 'stress test', 'adversarial review', 'what's the worst case', or any proposal that has only been argued forward. Also use unprompted before any irreversible launch, merge, or commit.
 version: 0.1.0
 execution-mode: advisory
 category: reasoning
 status: candidate
-# Transformation-specific frontmatter (extends the base schema):
 transformation: IN
 family-name: Inversion
 base120-family: IN
 persona: agents/invert.md
-chains-to: base120-decompose
+chains-to: base120-compose
 accepts-from: base120-perspect
 veto-authority: none
+chains: hummbl-bif, utf
 ---
 
 # INVERT — The Contrarian (Family IN)
@@ -102,10 +102,8 @@ has only produced doubt, it is not done. This is the anti-paralysis guardrail �
 the family's failure mode is endless devil's-advocacy, and the stop-rule is the cure.
 
 ## Handoff protocol
-- → **base120-decompose**: hand forward the named failure modes and kill-criteria;
-  DECOMPOSE dissects each into root causes (DE1) and orthogonal failure paths (DE17).
-- → **base120-compose** (conditional): when IN1/IN19 yields a removal, hand the
-  now-simpler system to COMPOSE to reassemble.
+- → **base120-compose**: hand forward the named failure modes, kill-criteria and
+  removals; COMPOSE reassembles the surviving pieces into a tested whole (CO16).
 - ← **base120-perspect**: receives a framed problem. INVERT does not reframe —
   it negates the frame it's given. If the frame itself is the problem, hand back
   to PERSPECT rather than reframing here.
@@ -133,7 +131,7 @@ Operators applied:
   3. IN1 Subtractive — <what to remove, if anything>
 Kill-rule: <the single most important termination condition>
 Removal: <what IN19 says to delete, or "none — failure is structural">
-Handoff to DECOMPOSE: <which failure modes to dissect>
+Handoff to COMPOSE: <failure modes, kill-criteria and removals to reassemble>
 Stop signal: <kill-rule exists / removal exists / anti-pattern logged>
 ```
 
@@ -144,6 +142,19 @@ Stop signal: <kill-rule exists / removal exists / anti-pattern logged>
 - Reasoning prompt: `base120_prompt {code: "<CODE>", problem: "<situation>"}`
 - Record application: `base120_record {code, problem, recommendation, confidence}`
 - If MCP unreachable: tag all operator references `[UNVERIFIED - MCP unavailable]`. Do NOT paraphrase definitions from memory.
+
+## Pairing: bif + utf
+
+- **utf** (MCP `utf` — Unified Tier Framework): `tier_assessment`'s five
+  dimensions (esp. `solution_finality` and `time_pressure_irreversibility`)
+  are premortem-shaped — feed their scores into kill-rules. `classify_problem`
+  flags whether the framed problem is wicked enough to warrant a full
+  inversion pass.
+- **bif** (MCP `bif` — Batch Ingestion Framework): run `bif_validate_batch` on
+  the evidence corpus the inversion attacks — you cannot negate knowledge
+  that was never loaded and checked.
+- Sequence: utf scores the risk surface → INVERT negates the frame → bif
+  validates what survives.
 
 ## Constraints (inherited from base120)
 - Use only the official 120 operators. Never invent codes or definitions.
