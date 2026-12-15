@@ -136,6 +136,8 @@ NEXT STEPS: <monitoring/action-items>
 Estimated stabilization time: <time>
 Consider [ml-evaluate] for post-deployment validation
 
+```
+
 ## Base120 Context
 - Primary: **CO7** (Growth Modeling - deploying improved capabilities)
 - Related: **IN2** (Premortem - anticipating deployment failures), **SY13** (Designing reliable systems)

@@ -132,6 +132,8 @@ NEXT: <suggested-action>
 Consider [ml-train] for model training with these features
 Estimated effort: <S/M/L>
 
+```
+
 ## Base120 Context
 - Primary: **CO15** (Configuration Matrix - systematically managing feature combinations)
 - Related: **DE5** (Finding vital few features), **SY13** (Designing reliable ML systems)

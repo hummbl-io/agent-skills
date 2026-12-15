@@ -97,6 +97,8 @@ READY FOR DEPLOYMENT: <yes/no>
 NEXT STEPS: <suggested-action>
 Estimated inference latency: <latency>
 
+```
+
 ## Base120 Context
 - Primary: **CO7** (Growth Modeling - developing capabilities that improve with use)
 - Related: **IN2** (Premortem - anticipating deployment issues), **SY13** (Designing effective learning systems)

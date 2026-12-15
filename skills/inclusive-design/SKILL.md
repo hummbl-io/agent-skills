@@ -171,6 +171,8 @@ LONG TERM: <strategic-inclusivity-improvements>
 - **Documentation**: Record inclusivity decisions in design system
 - **Training**: Educate team on inclusive design principles
 
+```
+
 ## Base120 Context
 - Primary: **P9** (Cultural Adaptation - designing for human diversity)
 - Related: **DE5** (Finding vital few inclusivity improvements), **SY13** (Designing equitable systems)
