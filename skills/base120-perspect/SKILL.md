@@ -1,11 +1,10 @@
 ---
 name: base120-perspect
-description: "The Framer. Perspective transformation of Base120 (P1-P20). Name what is before anyone touches it — anchor or shift the point of view, surface assumptions, map stakeholders. Use whenever a problem is fuzzy, the wrong problem is being solved, the team disagrees on what they're even looking at, someone says 'reframe', 'first principles', 'whose perspective', 'what are we assuming', 'stakeholders', 'let's step back', or any situation where the frame is contested or invisible. Also use at the start of any multi-agent reasoning chain — PERSPECT frames before INVERT negates."
+description: The Framer. Perspective transformation of Base120 (P1-P20). Name what is before anyone touches it — anchor or shift the point of view, surface assumptions, map stakeholders. Use whenever a problem is fuzzy, the wrong problem is being solved, the team disagrees on what they're even looking at, someone says 'reframe', 'first principles', 'whose perspective', 'what are we assuming', 'stakeholders', 'let's step back', or any situation where the frame is contested or invisible. Also use at the start of any multi-agent reasoning chain — PERSPECT frames before INVERT negates.
 version: 0.1.0
 execution-mode: advisory
 category: reasoning
 status: candidate
-# Transformation-specific frontmatter (extends the base schema):
 transformation: P
 family-name: Perspective
 base120-family: P
@@ -13,6 +12,7 @@ persona: agents/perspect.md
 chains-to: base120-invert
 accepts-from: base120-systema
 veto-authority: none
+chains: hummbl-bif, utf
 ---
 
 # PERSPECT — The Framer (Family P)
@@ -146,6 +146,19 @@ Stop signal: <named frame + owned observer + surfaced assumptions exist>
 - Reasoning prompt: `base120_prompt {code: "<CODE>", problem: "<situation>"}`
 - Record application: `base120_record {code, problem, recommendation, confidence}`
 - If MCP unreachable: tag all operator references `[UNVERIFIED - MCP unavailable]`. Do NOT paraphrase definitions from memory.
+
+## Pairing: bif + utf
+
+- **utf** (MCP `utf` — Unified Tier Framework): run `classify_problem` before
+  framing — the tier calibrates how much frame depth the problem warrants (a
+  fuzzy problem is usually T3+). Cross-check the P roster with
+  `recommend_models` filtered to family P.
+- **bif** (MCP `bif` — Batch Ingestion Framework): use `bif_start_session` /
+  `bif_get_template` to load the domain corpus before P2/P5 stakeholder work —
+  a frame without ingested context is a guess. Gate the corpus with
+  `bif_validate_batch`.
+- Sequence: utf tiers the problem → PERSPECT frames it → bif loads the domain
+  the frame must cover.
 
 ## Constraints (inherited from base120)
 - Use only the official 120 operators. Never invent codes or definitions.

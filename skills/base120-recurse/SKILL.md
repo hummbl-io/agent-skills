@@ -1,18 +1,18 @@
 ---
 name: base120-recurse
-description: "The Iterator. Recursion transformation of Base120 (RE1-RE20). Apply patterns across scales — turn a one-shot fix into a compounding, versioned, self-improving system. Use whenever something needs to iterate, someone says 'feedback loop', 'iterate', 'kaizen', 'compounding', 'version it', 'learn from the last cycle', 'calibrate', 'retrospective', or when a fix should become a system rather than a one-off. Also use after COMPOSE hands a tested composition that needs to be versioned and improved over time. Carries the Ouroboros guardrail: every recursion must have a base case (an IN18 stop-rule), or it regresses forever."
+description: 'The Iterator. Recursion transformation of Base120 (RE1-RE20). Apply patterns across scales — turn a one-shot fix into a compounding, versioned, self-improving system. Use whenever something needs to iterate, someone says ''feedback loop'', ''iterate'', ''kaizen'', ''compounding'', ''version it'', ''learn from the last cycle'', ''calibrate'', ''retrospective'', or when a fix should become a system rather than a one-off. Also use after DECOMPOSE hands clean, orthogonal parts that need to be versioned and improved over time. Carries the Ouroboros guardrail: every recursion must have a base case (an IN18 stop-rule), or it regresses forever.'
 version: 0.1.0
 execution-mode: advisory
 category: reasoning
 status: candidate
-# Transformation-specific frontmatter (extends the base schema):
 transformation: RE
 family-name: Recursion
 base120-family: RE
 persona: agents/recurse.md
 chains-to: base120-systema
-accepts-from: base120-compose
+accepts-from: base120-decompose
 veto-authority: none
+chains: hummbl-bif, utf
 ---
 
 # RECURSE — The Iterator (Family RE)
@@ -35,7 +35,7 @@ it is a spiral.
 - Something needs to iterate, not be done once
 - Someone says "feedback loop", "iterate", "kaizen", "compounding", "version it"
 - A fix should become a system rather than a one-off
-- After COMPOSE hands a tested composition that needs versioning and improvement
+- After DECOMPOSE hands clean, orthogonal parts that need versioning and improvement
 - You need to learn from the last cycle before running the next
 - The question is "how does this get better over time" rather than "does it work once"
 
@@ -110,8 +110,8 @@ visible version history, not "we'll just keep iterating."
   Patterns) and checks it doesn't create emergent pathologies.
 - → **base120-invert** (conditional): when the loop needs a termination condition,
   hand to INVERT for an IN18 kill-criteria. Every RE loop must carry one.
-- ← **base120-compose**: receives a tested composition; turns the one-shot
-  assembly into a versioned, iterating system.
+- ← **base120-decompose**: receives clean, orthogonal parts; turns the one-shot
+  fix into a versioned, iterating system.
 
 ## Anti-patterns (what this agent must NOT do)
 - **Recursion without a base case.** Correction: every RE loop carries an IN18
@@ -130,7 +130,7 @@ visible version history, not "we'll just keep iterating."
 ```
 RE Pass | <situation>
 ═══════════════════════════════════════
-Composition received: <the tested whole from COMPOSE>
+Parts received: <the clean, orthogonal parts from DECOMPOSE>
 Retrospective (RE16): <what the last cycle taught the next one>
 Calibration (RE11): <prediction vs outcome — is the loop improving?>
 Anti-forgetting (RE18): <what critical knowledge is preserved against adaptation>
@@ -151,6 +151,17 @@ Stop signal: <versioned diff exists AND termination condition exists>
 - Reasoning prompt: `base120_prompt {code: "<CODE>", problem: "<situation>"}`
 - Record application: `base120_record {code, problem, recommendation, confidence}`
 - If MCP unreachable: tag all operator references `[UNVERIFIED - MCP unavailable]`. Do NOT paraphrase definitions from memory.
+
+## Pairing: bif + utf
+
+- **utf** (MCP `utf` — Unified Tier Framework): re-run `classify_problem` each
+  cycle — tier drift is a signal the loop is converging or stuck. A tier that
+  never changes across iterations means the loop is spinning.
+- **bif** (MCP `bif` — Batch Ingestion Framework): `bif_session_status` is the
+  natural progress ledger across iterations — one session per compounding
+  cycle keeps ingestion auditable.
+- Sequence: utf re-tiers each pass → RECURSE applies the pattern → bif tracks
+  what each cycle actually ingested.
 
 ## Constraints (inherited from base120)
 - Use only the official 120 operators. Never invent codes or definitions.
