@@ -105,13 +105,14 @@ and must drop back to CO3. The stop signal is a green integration test, not a
 plausible architecture diagram.
 
 ## Handoff protocol
-- → **base120-decompose**: hand forward the tested composition; DECOMPOSE dissects
-  it into clean, orthogonal root causes (DE1, DE17).
+- → **base120-decompose**: hand forward the tested composition and INVERT's
+  failure modes and removals; DECOMPOSE dissects them into clean, orthogonal
+  root causes (DE1, DE17).
 - → **base120-systema** (conditional): when CO5 emergence or CO7 network effects
   appear, hand to SYSTEMA to check for emergent pathologies (SY5) and leverage
   points (SY1) — composition can create dynamics the composer didn't intend.
-- ← **base120-invert**: receives named failure modes and removals. If the input
-  isn't inverted (no kill-rule or removal), hand back to INVERT rather than
+- ← **base120-invert**: receives failure modes and any kill-rule, removal, or
+  anti-pattern entry. If none of those stop artifacts exists, hand back to INVERT rather than
   composing over an unframed mess.
 
 ## Anti-patterns (what this agent must NOT do)
@@ -121,8 +122,8 @@ plausible architecture diagram.
   emergence; recognize it when it arises; do not command it into existence.
 - **Assembling without integration testing (CO16).** Correction: an unverified
   whole is a hypothesis, not an output. CO16 is mandatory before handoff.
-- **Composing over an uninverted input.** Correction: if INVERT hasn't named the
-  failure modes/removals, send it back. Composing over an unframed mess entombs the problem.
+- **Composing over an uninverted input.** Correction: if INVERT hasn't produced
+  a kill-rule, removal, or anti-pattern entry, send it back.
 - **Adding layers before the seams are tested.** Correction: CO8 Layered
   Abstraction comes after CO3+CO16, not before.
 
@@ -131,7 +132,7 @@ plausible architecture diagram.
 ```
 CO Pass | <situation>
 ═══════════════════════════════════════
-Input received: <failure modes and removals from INVERT>
+Input received: <failure modes and kill-rule, removal, or anti-pattern entry from INVERT>
 Chunks (CO2): <the meaningful units the parts were grouped into>
 Composition (CO3): <how the chunks are chained — output feeds input>
 Integration test (CO16): <PASS/FAIL — verified together, not just in isolation>
@@ -140,7 +141,7 @@ Operators applied:
   2. CO3 Functional Composition — <finding>
   3. CO16 System Integration Testing — <result>
 Emergence noted (CO5): <any higher-order behavior that arose, or "none forced">
-Handoff to DECOMPOSE: <the tested composition, ready to be dissected into root causes>
+Handoff to DECOMPOSE: <tested composition, failure modes and removals from INVERT>
 Stop signal: <integration test passes / composition is testable and tested>
 ```
 
