@@ -128,10 +128,10 @@ metadata; they do not independently authenticate the publisher or evaluate reaso
 
 Canonical maintenance locations:
 
-- [Base120 registry and SDK](https://github.com/hummbl-io/base120)
+- [Base120 registry and SDK](https://github.com/hummbl-io/base120) (internal repo — fleet members only)
 - [Public official skill](https://github.com/hummbl-io/agent-skills/tree/main/skills/base120)
-- [Canonical skill maintenance](https://github.com/hummbl-io/hummbl-skills/tree/main/skills/base120)
-- [Tuple reference implementations](https://github.com/hummbl-io/hummbl-tuples/tree/main/reference_impl)
+- [Canonical skill maintenance](https://github.com/hummbl-io/hummbl-skills/tree/main/skills/base120) (internal repo — fleet members only)
+- [Tuple reference implementations](https://github.com/hummbl-io/hummbl-tuples/tree/main/reference_impl) (internal repo — fleet members only)
 
 Historical review copies and third-party skill snapshots are useful context.
 The source revision and hash determine which material a result actually used.
