@@ -181,7 +181,7 @@ This section requires the approved re-entry flag:
 
 ```bash
 for repo in \
-  /Users/Shared/hummbl-io/hummbl-governance \
+  /Users/Shared/hummbl-io/hummbl-governance (internal repo — fleet members only) \
   $REMOTE_HOST/hummbl-governance \
   $REMOTE_HOST/workspace/hummbl-governance
 do

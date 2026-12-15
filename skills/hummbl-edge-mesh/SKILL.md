@@ -19,14 +19,14 @@ recovery, deployment, and mesh-status.
 
 | Component | Repo | Purpose |
 |-----------|------|---------|
-| Mesh networking | `hummbl-io/demosmesh` | Rust no_std core + Python governance via PyO3. 5-layer: Transport → Routing → Dex → Governance → Application |
+| Mesh networking | `hummbl-io/demosmesh` (internal repo — fleet members only) | Rust no_std core + Python governance via PyO3. 5-layer: Transport → Routing → Dex → Governance → Application |
 | Edge benchmark | `hummbl-io/edge-agent-bench` | Edge agent compatibility, reliability, security, recovery, workload-economics. Pi/Orange Pi/RPi5 candidates on ARM64 Linux |
 | Fleet mesh | `hummbl-io/hummbl-mesh` | Multi-machine agent coordination — swarm dispatch, file transfer, config drift, fleet health |
-| Mesh ping | `hummbl-io/hummbl-mesh-ping` | Cross-machine health probe (Go) |
-| Cloudflare prod | `hummbl-io/hummbl-production` | Cloudflare Workers (api.hummbl.io) + Cloudflare Pages (hummbl.io) |
-| Low-level systems | `hummbl-io/metal` | C/Rust/Zig/asm/go/nim/fortran/odin — close-to-metal projects |
+| Mesh ping | `hummbl-io/hummbl-mesh-ping` (internal repo — fleet members only) | Cross-machine health probe (Go) |
+| Cloudflare prod | `hummbl-io/hummbl-production` (internal repo — fleet members only) | Cloudflare Workers (api.hummbl.io) + Cloudflare Pages (hummbl.io) |
+| Low-level systems | `hummbl-io/metal` (internal repo — fleet members only) | C/Rust/Zig/asm/go/nim/fortran/odin — close-to-metal projects |
 | Engineering monorepo | `hummbl-io/hummbl-engineering` | Includes "Edge & Embedded Engineering" discipline |
-| Infrastructure as code | `hummbl-io/infrastructure-as-code` | Cloud, local, network, runtime, deployment infra as versioned code |
+| Infrastructure as code | `hummbl-io/infrastructure-as-code` (internal repo — fleet members only) | Cloud, local, network, runtime, deployment infra as versioned code |
 
 ## Fleet Context
 
@@ -51,7 +51,7 @@ Provision a new Raspberry Pi 5 edge node from bare metal to fleet member.
    - Approve node in Tailscale admin console
    - Verify: `tailscale status` shows new peer, `ssh reuben@<node-name>` works from agent-node
 5. **Base packages**: `sudo apt update && sudo apt install -y git python3 python3-pip rustc cargo build-essential`
-6. **DemosMesh deploy**: clone `hummbl-io/demosmesh`, build Rust core (`cargo build --release`), install Python governance layer
+6. **DemosMesh deploy**: clone `hummbl-io/demosmesh` (internal repo — fleet members only), build Rust core (`cargo build --release`), install Python governance layer
 7. **Cloudflare tunnel**: install `cloudflared`, create tunnel, route edge service to `<node-name>.hummbl.io`
    - `cloudflared tunnel create <node-name>`
    - Configure ingress rules, DNS CNAME

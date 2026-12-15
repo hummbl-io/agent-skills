@@ -72,7 +72,7 @@ Tries three sources in order:
 
 ## Package
 
-- **Repo**: `hummbl-io/hummbl-omarchy`
+- **Repo**: `hummbl-io/hummbl-omarchy` (internal repo — fleet members only)
 - **Path**: `packages/hummbl.fleet-dashboard/`
 - **License**: MIT
 - **Dependencies**: Quickshell, Qt 6

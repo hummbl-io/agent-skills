@@ -10,7 +10,7 @@ status: candidate
 
 # [metal-scaffold]
 
-Scaffold a new project subdirectory inside the **hummbl-io/metal** repo.
+Scaffold a new project subdirectory inside the **hummbl-io/metal (internal repo — fleet members only)** repo.
 Each language has its own top-level directory; projects live inside their
 language folder. No cross-language build coupling.
 
@@ -55,7 +55,7 @@ Message: [skill=metal-scaffold] [mode=side_effecting] [args_hash=<sha256>] [sess
    with `find $PROJECTS_DIR -maxdepth 2 -name AGENTS.md -path "*/metal/*"`)
 2. Verify `<lang>/` exists in the metal repo root
 3. Verify `<lang>/<project-name>/` does NOT already exist
-4. If the repo is not cloned, clone it: `gh repo clone hummbl-io/metal`
+4. If the repo is not cloned, clone it: `gh repo clone hummbl-io/metal` (internal repo — fleet members only)
 
 #### 2. Create Project Directory
 
@@ -98,7 +98,7 @@ for the project. Templates per language:
 - `README.md` — project name, description, build (`zig build`), test (`zig build test`)
 
 **Go** (`go/<project>/`):
-- `go.mod` — `module github.com/hummbl-io/metal/go/<project>` with go version
+- `go.mod` — `module github.com/hummbl-io/metal/go/ (internal repo — fleet members only)<project>` with go version
 - `main.go` — minimal `package main; func main() {}`
 - `main_test.go` — `func TestBasic(t *testing.T) {}` stub
 - `README.md` — project name, description, build (`go build`), test (`go test`)

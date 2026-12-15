@@ -763,10 +763,10 @@ hold. The official skill above retains its own versioned offline snapshot.
 | [`memory-registry`](skills/memory-registry/SKILL.md) | HUMMBL | Apache-2.0 | Manage the active Codex memory registry, rollout summaries, and explicit ad hoc update notes. |
 | [`mental-model`](skills/mental-model/SKILL.md) | HUMMBL | Apache-2.0 | Catalog and apply mental models (Occam's razor, second-order thinking, inversion, etc.) to p... |
 | [`mesh-audit`](skills/mesh-audit/SKILL.md) | HUMMBL | Apache-2.0 | Audit local .agents Git provenance, cleanliness, and alignment with origin/main without chan... |
-| [`mesh-sync`](skills/mesh-sync/SKILL.md) | HUMMBL | Apache-2.0 | Sync .agents/ content across the fleet via hummbl-io/agents GitHub remote. Git-based — push ... |
+| [`mesh-sync`](skills/mesh-sync/SKILL.md) | HUMMBL | Apache-2.0 | Sync .agents/ content across the fleet via hummbl-io/agents (internal repo — fleet members only) GitHub remote. Git-based — push ... |
 | [`meta-analysis`](skills/meta-analysis/SKILL.md) | HUMMBL | Apache-2.0 | PRISMA-compliant systematic review pipeline — search, screen, extract, synthesize. Produces ... |
 | [`meta-synthesis`](skills/meta-synthesis/SKILL.md) | HUMMBL | Apache-2.0 | Qualitative meta-synthesis - aggregate findings across qualitative studies using meta-ethnog... |
-| [`metal-scaffold`](skills/metal-scaffold/SKILL.md) | HUMMBL | Apache-2.0 | Scaffold a new project in the hummbl-io/metal repo under the correct language directory with... |
+| [`metal-scaffold`](skills/metal-scaffold/SKILL.md) | HUMMBL | Apache-2.0 | Scaffold a new project in the hummbl-io/metal (internal repo — fleet members only) repo under the correct language directory with... |
 | [`metric-define`](skills/metric-define/SKILL.md) | HUMMBL | Apache-2.0 | Define business and technical metrics with collection method, baseline, target, alert thresh... |
 | [`migrate`](skills/migrate/SKILL.md) | HUMMBL | Apache-2.0 | Plan and execute data or schema migrations -- ledger format, bus format, config changes, dat... |
 | [`migration-check`](skills/migration-check/SKILL.md) | HUMMBL | Apache-2.0 | Pre-migration validation — schema compatibility, data integrity, rollback plan |

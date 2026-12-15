@@ -182,7 +182,7 @@ All actionable residuals are bridged directly into issue management using `ops-g
 
 ```bash
 # Automatically ingest the wargame report into the target issue tracker
-ops-gameboard --ingest-wargame docs/wargame/krineia_v3_wargame_report.md hummbl-io/krineia
+ops-gameboard --ingest-wargame docs/wargame/krineia_v3_wargame_report.md hummbl-io/krineia (internal repo — fleet members only)
 ```
 
 #### Remediation Routing Rules:
@@ -207,7 +207,7 @@ ops-gameboard --ingest-wargame docs/wargame/krineia_v3_wargame_report.md hummbl-
 2. **Post Receipt to Coordination Bus**:
    ```tsv
    timestamp	caller	skill	action	status	target	score	grade
-   2026-09-15T23:30:00Z	spectrum-wargame	wargame-complete	SUCCESS	hummbl-io/krineia	87	Grade-B
+   2026-09-15T23:30:00Z	spectrum-wargame	wargame-complete	SUCCESS	hummbl-io/krineia (internal repo — fleet members only)	87	Grade-B
    ```
 3. **Record to Cognitive Ledger (`CLP`)**:
    Post structured entry recording participating color teams, convergent insights, and residual risks.

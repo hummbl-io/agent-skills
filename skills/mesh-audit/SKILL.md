@@ -9,7 +9,7 @@ status: candidate
 ---
 # mesh-audit
 
-Use this skill to determine whether the local `hummbl-io/agents` checkout is
+Use this skill to determine whether the local `hummbl-io/agents` (internal repo — fleet members only) checkout is
 clean and aligned with its locally available `origin/main` ref.
 
 ## Platform selection
@@ -63,7 +63,7 @@ because equal path listings can contain different file contents.
 ## Fleet scope
 
 Run the audit locally on each active machine and compare commit hashes. GitHub
-`hummbl-io/agents` is canonical. remote-node is dormant and is not audited or
+`hummbl-io/agents` (internal repo — fleet members only) is canonical. remote-node is dormant and is not audited or
 synchronized until explicitly re-onboarded.
 
 ## Skill chains

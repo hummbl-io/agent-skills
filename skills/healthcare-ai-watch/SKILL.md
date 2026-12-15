@@ -82,7 +82,7 @@ Maps to coverage gaps at `PROJECTS/.agents/docs/coverage/`:
 - **FDA PCCP** — `docs/coverage/fda-pccp.md` (NEW)
 - **HIPAA AI** — `docs/coverage/hipaa-ai.md` (NEW; carved out of generic HIPAA)
 
-When a delta lands, file an issue against `hummbl-io/agents` titled `coverage: healthcare-ai <surface> delta YYYY-MM-DD`.
+When a delta lands, file an issue against `hummbl-io/agents` (internal repo — fleet members only) titled `coverage: healthcare-ai <surface> delta YYYY-MM-DD`.
 
 ## Live Data Fetch
 

@@ -245,7 +245,7 @@ gh run view <run-id> --log | grep '"findings"\|"by_tool"\|"by_severity"'
 
 ## Process (documented from April 12 2026 session)
 
-This process was validated against `hummbl-io/hummbl-governance` (94k LOC, 221 source files):
+This process was validated against `hummbl-io/hummbl-governance` (internal repo — fleet members only) (94k LOC, 221 source files):
 
 1. **List repos** — `gh repo list <org>` for language + size
 2. **Run the 8-category scan** on each Python-dominant repo
