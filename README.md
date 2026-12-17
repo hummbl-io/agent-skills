@@ -47,7 +47,7 @@ This catalog is generated from each skill's `SKILL.md` frontmatter by `scripts/b
 
 ### Universal skills (1062)
 
-Skills marked † reference fleet-internal paths (`~/.agents`, the coordination bus, or fleet hosts); they are published for reference but assume the HUMMBL runtime environment.
+Skills marked † contain references to the `~/.agents` runtime path in their `SKILL.md`; they are published for reference but assume the HUMMBL runtime environment.
 
 | Skill | Author / Upstream | License | Description |
 |:---|:---|:---|:---|
@@ -1116,7 +1116,7 @@ Skills marked † reference fleet-internal paths (`~/.agents`, the coordination 
 
 ### Fleet operations skills (221)
 
-HUMMBL-internal workflow skills (coordination bus, AARs, guardrails, mesh ops). Published for fleet reference; they assume the HUMMBL runtime environment (`~/.agents`, the coordination bus) and are not general-purpose agent skills.
+Skills tagged `category: fleet-ops` in their `SKILL.md` frontmatter (coordination bus, AARs, guardrails, mesh ops). Published for fleet reference; many assume the HUMMBL runtime environment (`~/.agents`, the coordination bus).
 
 | Skill | Author / Upstream | License | Description |
 |:---|:---|:---|:---|
