@@ -23,8 +23,8 @@ Comprehensive reference for the HUMMBL (Human Understanding through Mental Model
 
 #### 1. Perspective (P) - P1 through P20
 
-**Purpose:** Frame and name what is
-**Core Function:** How we see, interpret, and conceptualize problems
+**Purpose:** Frame and name what is\
+**Core Function:** How we see, interpret, and conceptualize problems\
 **When to Use:** When you need multiple viewpoints, stakeholder analysis, or problem framing
 
 **Complete P-Series Models:**
@@ -51,8 +51,8 @@ Comprehensive reference for the HUMMBL (Human Understanding through Mental Model
 
 #### 2. Inversion (IN) - IN1 through IN20
 
-**Purpose:** Reverse assumptions
-**Core Function:** Challenge conventional thinking by inverting problems
+**Purpose:** Reverse assumptions\
+**Core Function:** Challenge conventional thinking by inverting problems\
 **When to Use:** When stuck, need creativity, or want to find non-obvious solutions
 
 **Complete IN-Series Models:**
@@ -79,8 +79,8 @@ Comprehensive reference for the HUMMBL (Human Understanding through Mental Model
 
 #### 3. Composition (CO) - CO1 through CO20
 
-**Purpose:** Combine parts into wholes
-**Core Function:** Integration, synthesis, building up from components
+**Purpose:** Combine parts into wholes\
+**Core Function:** Integration, synthesis, building up from components\
 **When to Use:** When assembling solutions, integrating ideas, or creating systems
 
 **Complete CO-Series Models:**
@@ -107,8 +107,8 @@ Comprehensive reference for the HUMMBL (Human Understanding through Mental Model
 
 #### 4. Decomposition (DE) - DE1 through DE20
 
-**Purpose:** Break wholes into components
-**Core Function:** Analysis, simplification, understanding through division
+**Purpose:** Break wholes into components\
+**Core Function:** Analysis, simplification, understanding through division\
 **When to Use:** When analyzing complex systems, debugging, or need to understand structure
 
 **Complete DE-Series Models:**
@@ -135,8 +135,8 @@ Comprehensive reference for the HUMMBL (Human Understanding through Mental Model
 
 #### 5. Recursion (RE) - RE1 through RE20
 
-**Purpose:** Iterate, feedback, self-reference
-**Core Function:** Loops, feedback systems, self-similar patterns
+**Purpose:** Iterate, feedback, self-reference\
+**Core Function:** Loops, feedback systems, self-similar patterns\
 **When to Use:** When dealing with feedback loops, iterative processes, or self-referential systems
 
 **Complete RE-Series Models:**
@@ -163,8 +163,8 @@ Comprehensive reference for the HUMMBL (Human Understanding through Mental Model
 
 #### 6. Meta-Systems (SY) - SY1 through SY20
 
-**Purpose:** Coordinate systems-of-systems
-**Core Function:** Higher-order patterns, system integration, meta-level thinking
+**Purpose:** Coordinate systems-of-systems\
+**Core Function:** Higher-order patterns, system integration, meta-level thinking\
 **When to Use:** When coordinating multiple systems, strategic planning, or framework design
 
 **Complete SY-Series Models:**
@@ -206,16 +206,16 @@ Comprehensive reference for the HUMMBL (Human Understanding through Mental Model
 
 Models ranked by empirical usage frequency:
 
-**P1 (Highest Utility):** P1, P2, IN1, CO1, DE1, RE1, SY1
-**P2 (High Utility):** P4, IN8, CO4, DE7, RE2, SY2
-**P3 (Regular Use):** P3, IN3, CO5, DE2, RE7, SY4
+**P1 (Highest Utility):** P1, P2, IN1, CO1, DE1, RE1, SY1\
+**P2 (High Utility):** P4, IN8, CO4, DE7, RE2, SY2\
+**P3 (Regular Use):** P3, IN3, CO5, DE2, RE7, SY4\
 **P4-P7 (Situational):** Specialized, powerful when needed
 
 ## Application Templates
 
 ### Template: Perspective Analysis (P-Series)
 
-**Input:** Problem statement, context
+**Input:** Problem statement, context\
 **Process:**
 1. Apply P1 (First Principles): What are fundamental truths?
 2. Apply P2 (Stakeholder Mapping): Who is affected?
@@ -226,7 +226,7 @@ Models ranked by empirical usage frequency:
 
 ### Template: Inversion Analysis (IN-Series)
 
-**Input:** Problem, current approach
+**Input:** Problem, current approach\
 **Process:**
 1. Apply IN1 (Inversion): What if we did opposite?
 2. Apply IN8 (Premortem): Assume failure, why?
@@ -237,7 +237,7 @@ Models ranked by empirical usage frequency:
 
 ### Template: Composition Strategy (CO-Series)
 
-**Input:** Components, requirements
+**Input:** Components, requirements\
 **Process:**
 1. Apply CO1 (Synergy): How do parts enhance each other?
 2. Apply CO4 (Synthesis): How to merge into coherent whole?
@@ -248,7 +248,7 @@ Models ranked by empirical usage frequency:
 
 ### Template: Decomposition Analysis (DE-Series)
 
-**Input:** Complex system
+**Input:** Complex system\
 **Process:**
 1. Apply DE1 (Root Cause): Why does this exist/happen?
 2. Apply DE2 (Divide & Conquer): Break into logical parts
@@ -259,7 +259,7 @@ Models ranked by empirical usage frequency:
 
 ### Template: Recursion Analysis (RE-Series)
 
-**Input:** System with feedback
+**Input:** System with feedback\
 **Process:**
 1. Apply RE1 (Feedback Loops): Map all loops
 2. Apply RE7 (Virtuous Cycles): Identify positive loops
@@ -270,7 +270,7 @@ Models ranked by empirical usage frequency:
 
 ### Template: Meta-Systems Strategy (SY-Series)
 
-**Input:** Strategic question
+**Input:** Strategic question\
 **Process:**
 1. Apply SY1 (Systems Thinking): See whole system
 2. Apply SY2 (Second-Order): What are consequences of consequences?

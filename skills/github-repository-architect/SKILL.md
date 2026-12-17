@@ -701,23 +701,23 @@ gh release create v1.2.0 --title "v1.2.0" --notes-file RELEASE_NOTES.md
 ## Common Pitfalls
 
 ### Pitfall 1: Incomplete .gitignore
-**Problem:** Sensitive files or build artifacts committed
+**Problem:** Sensitive files or build artifacts committed\
 **Solution:** Use gitignore.io templates, review before first commit
 
 ### Pitfall 2: No Branch Protection
-**Problem:** Direct pushes to main, untested code in production
+**Problem:** Direct pushes to main, untested code in production\
 **Solution:** Enable branch protection immediately after repo creation
 
 ### Pitfall 3: Unclear Contributing Guidelines
-**Problem:** Poor quality PRs, inconsistent code style
+**Problem:** Poor quality PRs, inconsistent code style\
 **Solution:** Detailed CONTRIBUTING.md with examples and linting automation
 
 ### Pitfall 4: Missing CI/CD
-**Problem:** Broken code merged, manual deployment friction
+**Problem:** Broken code merged, manual deployment friction\
 **Solution:** Set up basic CI before accepting first PR
 
 ### Pitfall 5: Stale Documentation
-**Problem:** Docs out of sync with code
+**Problem:** Docs out of sync with code\
 **Solution:** Automate docs deployment, make docs updates part of PR checklist
 
 ## Resources

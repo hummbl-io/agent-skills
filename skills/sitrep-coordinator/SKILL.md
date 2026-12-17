@@ -606,23 +606,23 @@ Agent A → Blocker → SITREP → Team Lead
 ## Common Pitfalls & Solutions
 
 ### Pitfall 1: Information Overload
-**Problem:** SITREP too long, recipients skim and miss critical info
+**Problem:** SITREP too long, recipients skim and miss critical info\
 **Solution:** Use "Executive Summary" section for key points, details below
 
 ### Pitfall 2: Unclear Status
-**Problem:** Status indicator doesn't match blocker severity
+**Problem:** Status indicator doesn't match blocker severity\
 **Solution:** Follow strict color coding rules; default to more conservative
 
 ### Pitfall 3: Missing Context
-**Problem:** Handoff fails because receiver lacks necessary background
+**Problem:** Handoff fails because receiver lacks necessary background\
 **Solution:** Include "Context" section with all assumptions and background
 
 ### Pitfall 4: No Clear Next Steps
-**Problem:** Recipients unsure what to do after reading SITREP
+**Problem:** Recipients unsure what to do after reading SITREP\
 **Solution:** Always include "Next Actions" with specific, actionable items
 
 ### Pitfall 5: Stale Information
-**Problem:** SITREP outdated by the time stakeholders read it
+**Problem:** SITREP outdated by the time stakeholders read it\
 **Solution:** Include timestamp and "Valid Until" field for time-sensitive reports
 
 ## Resources
