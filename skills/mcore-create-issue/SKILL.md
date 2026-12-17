@@ -138,7 +138,7 @@ gh issue create \
 
 Use the bug-report template body structure:
 
-```markdown
+````markdown
 **Describe the bug**
 
 CI test `<failed-test-node-id>` failed in job [`<job-name>`](<job-url>).
@@ -169,7 +169,7 @@ pytest <failed-test-node-id>
 **Additional context**
 
 Triaged automatically via `/triage-issue`.
-```
+````
 
 If multiple tests failed in the same job, list each one as a separate bullet
 under "Describe the bug" and include the combined error snippets. Assign the
