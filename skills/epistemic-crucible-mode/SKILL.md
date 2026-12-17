@@ -27,12 +27,12 @@ commit, push, PR, or deployment is authorized by invoking this skill.
 The Epistemic Crucible is a modular, multi-agent orchestration loop designed to maximize epistemic rigor (truth-seeking) without risking the active branches of a repository.
 
 > **CRITICAL DIRECTIVE (THE ANTI-PURGE LAW)**
-> In this sandbox, failure is considered high-value cybernetic data. **Do not purge, delete, or overwrite failed attempts.** Every hallucination, logic failure, and rejected artifact must be appended to the local `crucible_ledger.jsonl`. 
+> In this sandbox, failure is considered high-value cybernetic data. **Do not purge, delete, or overwrite failed attempts.** Every hallucination, logic failure, and rejected artifact must be appended to the local `crucible_ledger.jsonl`.
 
 ## 1. Sandbox Containment (Initialization)
 
 Before any agentic reasoning begins, the orchestrator must establish containment:
-1. Do not operate in `main`. 
+1. Do not operate in `main`.
 2. Spin up a temporary isolated environment using: `git worktree add ../_worktrees/crucible-<ticket-id>` (or use the containerized sandbox environment in `docker-compose.mega-session.yml`).
 3. Initialize or link `crucible_ledger.jsonl`:
    - Canonical persistent location: `state/crucible/crucible_ledger.jsonl` (persisted on host and mapped read-write in container Tier 2).
@@ -47,8 +47,8 @@ The Crucible requires the orchestration of distinct, adversarial subagent profil
 *   **Prompting**: Standard operational prompt. The Trainee is entirely blind to the existence of the Judge or the Coach.
 
 ### Role B: The Judge (LLM-as-Judge)
-*   **Purpose**: A cold, boolean validator. 
-*   **Prompting**: The Judge evaluates the Trainee's output strictly against LLL Invariants (e.g., "Did the Trainee provide a verifiable filesystem receipt for this claim?"). 
+*   **Purpose**: A cold, boolean validator.
+*   **Prompting**: The Judge evaluates the Trainee's output strictly against LLL Invariants (e.g., "Did the Trainee provide a verifiable filesystem receipt for this claim?").
 *   **Output**: The Judge may only output `PASS` or `FAIL` with a highly specific, 2-sentence rationale mapping the failure to an LLL structural violation.
 
 ### Role C: The Coach (LLM-as-Coach)
@@ -66,5 +66,5 @@ The Crucible requires the orchestration of distinct, adversarial subagent profil
 5. **Re-Invoke Trainee**: Trainee receives the `<coaching_prompt>` and attempts `<artifact_v2>`. (Return to Step 2).
 6. **Peer-Review Gate**: Upon a `PASS` from the Judge, the orchestrator halts autonomous action and bundles the final artifact into a Pull Request for human (or senior fleet) review.
 
-## 4. Modularity 
+## 4. Modularity
 The Crucible is composable. If a task requires lower rigor, the orchestrator may toggle off the **Coach** (relying on raw Trainee retries) or toggle off the **Judge** (relying purely on human PR review). However, the **Anti-Purge Law** (Step 4) cannot be toggled off; the ledger must always be preserved.

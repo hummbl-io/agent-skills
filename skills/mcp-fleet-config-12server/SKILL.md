@@ -151,17 +151,17 @@ Maintains synchronization between:
 def validate_mcp_config(config_path):
     with open(config_path) as f:
         config = json.load(f)
-    
+
     servers = config.get("mcpServers", {})
     required = {"cognitive-ledger", "coordination-bus", "hummbl-graph-mcp", "basen-mcp",
                 "hummbl-base120", "wolfram", "github", "filesystem", "memory",
                 "sequential-thinking", "fetch", "linear"}
-    
+
     # Check all 12 present
     missing = required - set(servers.keys())
     if missing:
         return False, f"Missing servers: {missing}"
-    
+
     # Validate each server
     for name, spec in servers.items():
         if "command" in spec:
@@ -172,7 +172,7 @@ def validate_mcp_config(config_path):
                 return False, f"{name}: invalid url"
         else:
             return False, f"{name}: must have command or url"
-    
+
     return True, "Valid"
 ```
 

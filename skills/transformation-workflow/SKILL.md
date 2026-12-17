@@ -16,7 +16,7 @@ Practical guide for applying HUMMBL's 6 transformations to real-world problems. 
 The 6 HUMMBL transformations represent different cognitive operations:
 
 1. **Perspective (P):** Frame and name what is
-2. **Inversion (IN):** Reverse assumptions  
+2. **Inversion (IN):** Reverse assumptions
 3. **Composition (CO):** Combine parts into wholes
 4. **Decomposition (DE):** Break wholes into components
 5. **Recursion (RE):** Iterate, feedback, self-reference
@@ -536,7 +536,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 
 ### Pattern 1: P → DE → CO (Understand → Analyze → Build)
 
-**Use Case:** Building new solution  
+**Use Case:** Building new solution\
 **Steps:**
 1. **Perspective:** Understand problem from multiple angles
 2. **Decomposition:** Break down into components
@@ -549,7 +549,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 
 ### Pattern 2: P → IN → SY (Frame → Challenge → Strategy)
 
-**Use Case:** Strategic decision  
+**Use Case:** Strategic decision\
 **Steps:**
 1. **Perspective:** Frame the situation
 2. **Inversion:** Challenge assumptions
@@ -562,7 +562,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 
 ### Pattern 3: DE → IN → CO (Analyze → Invert → Rebuild)
 
-**Use Case:** Innovation/redesign  
+**Use Case:** Innovation/redesign\
 **Steps:**
 1. **Decomposition:** Understand current system
 2. **Inversion:** Challenge how it works
@@ -575,7 +575,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 
 ### Pattern 4: All 6 in Sequence (Complete Analysis)
 
-**Use Case:** Major strategic initiative  
+**Use Case:** Major strategic initiative\
 **Steps:**
 1. **P:** Frame problem
 2. **IN:** Challenge assumptions
@@ -591,7 +591,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 
 ### Pattern 5: RE wrapping any other (Iterative Application)
 
-**Use Case:** Continuous improvement  
+**Use Case:** Continuous improvement\
 **Structure:** RE(P/IN/CO/DE/SY)
 
 **Example:** Product development
@@ -605,44 +605,44 @@ The 6 HUMMBL transformations represent different cognitive operations:
 
 ### Pitfall 1: Using Wrong Transformation
 
-**Error:** Applying Decomposition when need Perspective  
-**Symptom:** Breaking down problem doesn't help because problem not understood  
+**Error:** Applying Decomposition when need Perspective\
+**Symptom:** Breaking down problem doesn't help because problem not understood\
 **Solution:** Start with P (frame first), then DE (analyze)
 
 ### Pitfall 2: Skipping Inversion
 
-**Error:** Going straight to solution without challenging assumptions  
-**Symptom:** Conventional thinking, missing creative options  
+**Error:** Going straight to solution without challenging assumptions\
+**Symptom:** Conventional thinking, missing creative options\
 **Solution:** Always apply IN before finalizing approach
 
 ### Pitfall 3: Decomposition Without Recomposition
 
-**Error:** Breaking things down but never synthesizing  
-**Symptom:** Analysis paralysis, no actionable solution  
+**Error:** Breaking things down but never synthesizing\
+**Symptom:** Analysis paralysis, no actionable solution\
 **Solution:** DE must be followed by CO (analyze then build)
 
 ### Pitfall 4: Ignoring Feedback Loops
 
-**Error:** Linear thinking in dynamic system  
-**Symptom:** Interventions don't work as expected  
+**Error:** Linear thinking in dynamic system\
+**Symptom:** Interventions don't work as expected\
 **Solution:** Apply RE to understand dynamics
 
 ### Pitfall 5: Local Optimization
 
-**Error:** Optimizing parts without seeing whole  
-**Symptom:** Suboptimization, missing systemic issues  
+**Error:** Optimizing parts without seeing whole\
+**Symptom:** Suboptimization, missing systemic issues\
 **Solution:** Use SY (systems view) before optimizing
 
 ### Pitfall 6: Single-Model Thinking
 
-**Error:** Using only one model/transformation  
-**Symptom:** One-dimensional analysis, blind spots  
+**Error:** Using only one model/transformation\
+**Symptom:** One-dimensional analysis, blind spots\
 **Solution:** Combine multiple transformations (patterns above)
 
 ### Pitfall 7: Overcomplication
 
-**Error:** Applying all 6 when 2 would suffice  
-**Symptom:** Slow progress, diminishing returns  
+**Error:** Applying all 6 when 2 would suffice\
+**Symptom:** Slow progress, diminishing returns\
 **Solution:** Start simple (1-2 transformations), add if needed
 
 ## Transformation Selection Flowchart
@@ -688,13 +688,13 @@ START: What's your primary need?
 
 ### One-Page Strategy
 
-**Problem:** [1 sentence]  
-**Perspective:** [Key stakeholders, key lens]  
-**Inversion:** [What NOT to do]  
-**Decomposition:** [Critical components]  
-**Composition:** [How they integrate]  
-**Recursion:** [Key feedback loop]  
-**Systems:** [Leverage point]  
+**Problem:** [1 sentence]\
+**Perspective:** [Key stakeholders, key lens]\
+**Inversion:** [What NOT to do]\
+**Decomposition:** [Critical components]\
+**Composition:** [How they integrate]\
+**Recursion:** [Key feedback loop]\
+**Systems:** [Leverage point]\
 **Action:** [Next step]
 
 ## Resources

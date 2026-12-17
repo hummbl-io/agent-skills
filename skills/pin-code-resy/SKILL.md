@@ -9,7 +9,7 @@ execution-mode: advisory
 # PIN-CODE-RESY — The Semantic Wargame
 
 ## Charter
-A repeatable, adversarial dialectic protocol between an Operator (Human) and an Agent (Machine). The goal is to take a fuzzy, poetic, or ungrounded concept and collaboratively beat it into absolute, undeniable mechanical truth using the Base120 cognitive framework. 
+A repeatable, adversarial dialectic protocol between an Operator (Human) and an Agent (Machine). The goal is to take a fuzzy, poetic, or ungrounded concept and collaboratively beat it into absolute, undeniable mechanical truth using the Base120 cognitive framework.
 
 This protocol is strictly vendor-neutral and agent-agnostic. It relies on logic, combinatorics, information theory, and physical laws—not proprietary model behaviors or vendor-specific capabilities.
 
@@ -26,7 +26,7 @@ The Adversary attacks the frame. Applying **Family IN**, they must strip away th
 
 ### Turn 3: [DE] Decomposition (The Autopsy)
 **Played by: Instigator**
-The Instigator accepts the kill. Applying **Family DE**, they dissect the corpse of the concept. They must isolate the remaining valid variables into clean, orthogonal, emotionless parts (e.g., separating physical state space from probability distributions). 
+The Instigator accepts the kill. Applying **Family DE**, they dissect the corpse of the concept. They must isolate the remaining valid variables into clean, orthogonal, emotionless parts (e.g., separating physical state space from probability distributions).
 
 ### Turn 4: [CO] Composition (The Machine)
 **Played by: Adversary**
@@ -34,7 +34,7 @@ The Adversary takes the raw, dissected parts and applies **Family CO**. They mus
 
 ### Turn 5: [RE] Recursion (The Loop)
 **Played by: Instigator**
-The Instigator takes the assembled machine and applies **Family RE**. They put the pipeline into an infinite feedback loop. What happens when this cold mechanic is executed 1,000,000 times? Does it compound? Does it degrade into noise? 
+The Instigator takes the assembled machine and applies **Family RE**. They put the pipeline into an infinite feedback loop. What happens when this cold mechanic is executed 1,000,000 times? Does it compound? Does it degrade into noise?
 
 ### Turn 6: [SY] Systems (The Fallout)
 **Played by: Adversary**
