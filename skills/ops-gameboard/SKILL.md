@@ -471,10 +471,10 @@ Ingest adversarial security findings from `spectrum-wargame` or `wargame` markdo
 ### Usage
 ```bash
 # Ingest wargame report into GitHub repo
-ops-gameboard --ingest-wargame docs/wargame/krineia_v3_wargame_report.md hummbl-io/krineia (internal repo — fleet members only)
+ops-gameboard --ingest-wargame docs/wargame/krineia_v3_wargame_report.md hummbl-io/krineia
 
 # Ingest with dry-run preview (no issues created)
-ops-gameboard --ingest-wargame docs/wargame/krineia_v3_wargame_report.md hummbl-io/krineia (internal repo — fleet members only) --dry-run
+ops-gameboard --ingest-wargame docs/wargame/krineia_v3_wargame_report.md hummbl-io/krineia --dry-run
 ```
 
 ### Parsing Discipline & Mapping Rules

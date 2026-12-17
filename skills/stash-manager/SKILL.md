@@ -192,7 +192,8 @@ Every action posts to the coordination bus:
 ```
 from=<agent>  to=all  type=STASH-RECEIPT  ts=<ISO8601>
 body: {
-  "repo": "hummbl-io/hummbl-governance" (internal repo — fleet members only),
+  "repo": "hummbl-io/hummbl-governance",
+  "_note": "hummbl-io repos are internal — fleet members only",
   "stash_ref": "stash@{4}",
   "action": "PARK-BRANCH",
   "target_branch": "park/devin-exception-docs-20260601",

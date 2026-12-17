@@ -98,7 +98,7 @@ for the project. Templates per language:
 - `README.md` — project name, description, build (`zig build`), test (`zig build test`)
 
 **Go** (`go/<project>/`):
-- `go.mod` — `module github.com/hummbl-io/metal/go/ (internal repo — fleet members only)<project>` with go version
+- `go.mod` — `module github.com/hummbl-io/metal/go/<project>` with go version (hummbl-io/metal is internal — fleet members only)
 - `main.go` — minimal `package main; func main() {}`
 - `main_test.go` — `func TestBasic(t *testing.T) {}` stub
 - `README.md` — project name, description, build (`go build`), test (`go test`)

@@ -24,8 +24,8 @@ Codified failure mode: `rules/skill-quality.md` § PR body must accurately enume
 
 ```bash
 [pr-scope-check] <PR_NUMBER>                    # default repo from $REPO_API_URL or current Gitea/GitHub origin
-[pr-scope-check] <PR_NUMBER> hummbl-io/apex-nexus (internal repo — fleet members only)  # explicit repo
-[pr-scope-check] 2 hummbl-io/apex-nexus (internal repo — fleet members only) workstation      # Workstation-hosted Gitea
+[pr-scope-check] <PR_NUMBER> hummbl-io/apex-nexus  # explicit repo (internal — fleet members only)
+[pr-scope-check] 2 hummbl-io/apex-nexus workstation      # Workstation-hosted Gitea (internal — fleet members only)
 ```
 
 Host defaults:
@@ -40,7 +40,7 @@ Tool routing (per `runbooks/tea-gitea-operations.md`): prefer `tea` for interact
 ### 0. Quick PR overview (interactive triage — Gitea)
 
 ```bash
-tea pulls list --repo hummbl-io/hummbl-governance (internal repo — fleet members only) --limit 20
+tea pulls list --repo hummbl-io/hummbl-governance --limit 20  # internal repo — fleet members only
 ```
 Fallback: curl API (below) if `tea` hangs or output is ambiguous. Use API for specific-PR body/metadata capture in this skill.
 

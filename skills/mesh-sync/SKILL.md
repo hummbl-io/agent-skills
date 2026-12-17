@@ -111,7 +111,8 @@ git push -u origin HEAD
    ```
 3. **When onboarding a new machine**, clone the repo:
    ```bash
-   git clone https://github.com/hummbl-io/agents.git (internal repo — fleet members only) ~/.agents
+   # hummbl-io/agents is an internal repo — fleet members only
+   git clone https://github.com/hummbl-io/agents.git ~/.agents
    ```
 4. **Quarterly**, audit fleet alignment:
    ```bash

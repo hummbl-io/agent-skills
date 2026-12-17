@@ -180,8 +180,9 @@ Do not pull images, start test containers, restart Docker, or prune resources as
 This section requires the approved re-entry flag:
 
 ```bash
+# hummbl-governance is an internal repo — fleet members only
 for repo in \
-  /Users/Shared/hummbl-io/hummbl-governance (internal repo — fleet members only) \
+  /Users/Shared/hummbl-io/hummbl-governance \
   $REMOTE_HOST/hummbl-governance \
   $REMOTE_HOST/workspace/hummbl-governance
 do
