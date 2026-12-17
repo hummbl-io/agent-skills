@@ -168,6 +168,8 @@ MITIGATION STRATEGIES: <specific-actions>
 NEXT: Address concerns and re-run validation
 Estimated remediation effort: <S/M/L>
 
+```
+
 ## Base120 Context
 - Primary: **P9** (Cultural Adaptation - ensuring safe and equitable AI)
 - Related: **IN2** (Premortem - anticipating AI failure modes), **SY13** (Designing safe AI systems)

@@ -1,6 +1,6 @@
 ---
 name: metal-scaffold
-description: Scaffold a new project in the hummbl-io/metal repo under the correct language directory with build file, test stub, and README
+description: Scaffold a new project in the hummbl-io/metal (internal repo — fleet members only) repo under the correct language directory with build file, test stub, and README
 version: 0.1.0
 execution-mode: side_effecting
 argument-hint: "<language> <project-name> [--description <text>]"

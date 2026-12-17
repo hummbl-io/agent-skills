@@ -1,6 +1,6 @@
 ---
 name: mesh-sync
-description: Sync .agents/ content across the fleet via hummbl-io/agents GitHub remote. Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach.
+description: Sync .agents/ content across the fleet via hummbl-io/agents (internal repo — fleet members only) GitHub remote. Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach.
 version: 0.3.1
 execution-mode: side_effecting
 argument-hint: "[--status|--check]  # read-only Git alignment; mutations use explicitly authorized Git commands"

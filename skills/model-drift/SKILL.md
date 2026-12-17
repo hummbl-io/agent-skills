@@ -137,6 +137,8 @@ RETRAINING WINDOW: <estimated-time-for-retraining>
 NEXT: Set up automated drift detection with [ml-train] for retraining
 Estimated effort to address: <S/M/L>
 
+```
+
 ## Base120 Context
 - Primary: **CO7** (Growth Modeling - monitoring capability degradation)
 - Related: **IN16** (Worst case - anticipating failure modes), **SY13** (Designing self-correcting systems)

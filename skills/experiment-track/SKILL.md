@@ -146,6 +146,8 @@ NEXT: Use best experiment for [mlops-deploy] or continue experimentation
 Consider [ml-evaluate] for post-experiment validation
 Estimated effort to reproduce: <S/M/L>
 
+```
+
 ## Base120 Context
 - Primary: **CO7** (Growth Modeling - systematically improving through experimentation)
 - Related: **IN2** (Premortem - learning from experiment failures), **SY13** (Designing effective learning systems)
