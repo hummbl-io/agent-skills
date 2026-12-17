@@ -35,28 +35,28 @@ for f in py_files:
     try:
         source = f.read_text(encoding='utf-8')
         tree = ast.parse(source)
-        
+
         # Check 1: File-System Nesting / Path Fragmentation
         if len(f.parts) > 5:
             print(f'  [FS-DEPTH] {f} - Directory depth is {len(f.parts)-1} (deep nesting/fragmentation)')
-        
+
         # Check 2: Class and function analysis
         classes = [node for node in ast.walk(tree) if isinstance(node, ast.ClassDef)]
         functions = [node for node in ast.walk(tree) if isinstance(node, ast.FunctionDef)]
-        
+
         # Check 3: Comment density vs. AST logical node density
         lines = source.splitlines()
         comment_lines = sum(1 for line in lines if line.strip().startswith('#'))
         if len(lines) > 20 and (comment_lines / len(lines)) > 0.35:
             print(f'  [SLOP-RATIO] {f} - Comment density is {comment_lines/len(lines):.1%} (potential AI prose slop)')
-            
+
         for cls in classes:
             methods = [node for node in cls.body if isinstance(node, ast.FunctionDef)]
             # Check 4: Single-method classes (excluding __init__)
             non_init = [m for m in methods if m.name != '__init__']
             if len(methods) > 0 and len(non_init) == 1:
                 print(f'  [SINGLE-METHOD] {f}:{cls.lineno} - Class {cls.name} has only 1 functional method')
-            
+
             for m in methods:
                 # Check 5: Pass-through methods / redundant wrappers
                 body = [node for node in m.body if not isinstance(node, (ast.Expr, ast.Pass)) or isinstance(node.value, ast.Constant)]

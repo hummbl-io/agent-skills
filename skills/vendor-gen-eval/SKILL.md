@@ -234,7 +234,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
       - run: python -m benchmark vendor_gen_eval.benchmarks.all --compare
-  
+
   eval-text:
     runs-on: ubuntu-latest
     env:
@@ -244,14 +244,14 @@ jobs:
     steps:
       - run: python -m eval-suite run --suite eval-vendor-text-v1 --provider all
       - run: python -m eval-suite report --suite eval-vendor-text-v1 --gate 3.5
-  
+
   eval-image:
     runs-on: ubuntu-latest
     env: {same secrets}
     steps:
       - run: python -m eval-suite run --suite eval-vendor-image-v1 --provider all
       - run: python -m eval-suite report --suite eval-vendor-image-v1 --gate 3.0
-  
+
   integration:
     runs-on: ubuntu-latest
     # Requires 1P service account token for CI
@@ -259,7 +259,7 @@ jobs:
       OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
     steps:
       - run: python -m pytest vendor_gen_eval/integration/ -v
-  
+
   quota-check:
     runs-on: ubuntu-latest
     schedule: ['0 2 * * 1']  # Weekly Monday 2am

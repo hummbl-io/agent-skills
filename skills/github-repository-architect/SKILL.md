@@ -22,7 +22,7 @@ Expert in creating production-ready GitHub repositories from scratch with compre
 
 ### 2. Community Health Files
 - **README.md**: Project overview, quick start, badges, contributing links
-- **LICENSE**: License selection and proper copyright attribution  
+- **LICENSE**: License selection and proper copyright attribution
 - **CODE_OF_CONDUCT.md**: Community standards and enforcement
 - **CONTRIBUTING.md**: Contribution guidelines and development workflow
 - **SECURITY.md**: Security policy and vulnerability reporting
@@ -357,19 +357,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      
+
       - name: Setup Node.js
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
           node-version: '20'
           cache: 'npm'
-      
+
       - name: Install dependencies
         run: npm ci
-      
+
       - name: Run ESLint
         run: npm run lint
-      
+
       - name: Run Prettier
         run: npm run format:check
 ```
@@ -394,22 +394,22 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
         node-version: [18.x, 20.x]
-    
+
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      
+
       - name: Setup Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
           node-version: ${{ matrix.node-version }}
           cache: 'npm'
-      
+
       - name: Install dependencies
         run: npm ci
-      
+
       - name: Run tests
         run: npm test
-      
+
       - name: Upload coverage
         uses: codecov/codecov-action@fb8b3582c8e4def4969c97caa2f19720cb33a72f # v7.0.0
         with:
@@ -430,10 +430,10 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    
+
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      
+
       - name: Create Release
         # actions/create-release is archived; action-gh-release is maintained.
         uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
@@ -462,15 +462,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      
+
       - name: Setup Pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      
+
       - name: Build site
         run: |
           # Build commands here
           npm run build:docs
-      
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
@@ -701,23 +701,23 @@ gh release create v1.2.0 --title "v1.2.0" --notes-file RELEASE_NOTES.md
 ## Common Pitfalls
 
 ### Pitfall 1: Incomplete .gitignore
-**Problem:** Sensitive files or build artifacts committed  
+**Problem:** Sensitive files or build artifacts committed
 **Solution:** Use gitignore.io templates, review before first commit
 
 ### Pitfall 2: No Branch Protection
-**Problem:** Direct pushes to main, untested code in production  
+**Problem:** Direct pushes to main, untested code in production
 **Solution:** Enable branch protection immediately after repo creation
 
 ### Pitfall 3: Unclear Contributing Guidelines
-**Problem:** Poor quality PRs, inconsistent code style  
+**Problem:** Poor quality PRs, inconsistent code style
 **Solution:** Detailed CONTRIBUTING.md with examples and linting automation
 
 ### Pitfall 4: Missing CI/CD
-**Problem:** Broken code merged, manual deployment friction  
+**Problem:** Broken code merged, manual deployment friction
 **Solution:** Set up basic CI before accepting first PR
 
 ### Pitfall 5: Stale Documentation
-**Problem:** Docs out of sync with code  
+**Problem:** Docs out of sync with code
 **Solution:** Automate docs deployment, make docs updates part of PR checklist
 
 ## Resources

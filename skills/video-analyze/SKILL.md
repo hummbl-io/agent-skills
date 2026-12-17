@@ -42,57 +42,57 @@ from pathlib import Path
 class VideoAnalyzer:
     def __init__(self):
         self.whisper_model = whisper.load_model("base")
-        
+
     async def analyze_video(self, source, strategy="hybrid"):
         """
         Analyze video using hybrid audio-visual approach
-        
+
         Args:
             source: YouTube URL, local path, or video ID
             strategy: "audio-first", "visual-first", or "hybrid"
-            
+
         Returns:
             dict: Comprehensive analysis with timestamps
         """
         # 1. Extract video if needed
         video_path = await self._ensure_local(source)
-        
+
         # 2. Audio transcription
         transcript = await self._transcribe_audio(video_path)
-        
+
         # 3. Key frame extraction
         key_frames = await self._extract_key_frames(video_path, transcript)
-        
+
         # 4. Visual analysis
         frame_analyses = await self._analyze_frames(key_frames)
-        
+
         # 5. Temporal synthesis
         analysis = await self._synthesize_analysis(transcript, frame_analyses)
-        
+
         return analysis
-    
+
     async def _transcribe_audio(self, video_path):
         """Extract and transcribe audio with timestamps"""
         # Extract audio using ffmpeg
         audio_path = video_path.with_suffix('.mp3')
-        
+
         # Transcribe with Whisper
         result = self.whisper_model.transcribe(
             str(audio_path),
             word_timestamps=True,
             verbose=False
         )
-        
+
         return result
-    
+
     async def _extract_key_frames(self, video_path, transcript):
         """Intelligently select frames based on audio cues"""
         cap = cv2.VideoCapture(str(video_path))
         fps = cap.get(cv2.CAP_PROP_FPS)
-        
+
         # Detect scene changes and speaker changes
         key_timestamps = self._detect_key_moments(transcript)
-        
+
         frames = []
         for timestamp in key_timestamps:
             frame_num = int(timestamp * fps)
@@ -104,59 +104,59 @@ class VideoAnalyzer:
                     'frame': frame,
                     'context': self._get_audio_context(transcript, timestamp)
                 })
-        
+
         cap.release()
         return frames
-    
+
     def _detect_key_moments(self, transcript):
         """Identify important moments from audio"""
         moments = []
-        
+
         # Add frames at scene changes
         moments.extend([0])  # Start
-        
+
         # Add frames at speaker changes
         current_speaker = None
         for segment in transcript['segments']:
             # Simple heuristic: new topic every 30 seconds
             if segment['start'] > 0 and segment['start'] % 30 < 5:
                 moments.append(segment['start'])
-        
+
         # Ensure coverage
         duration = transcript['segments'][-1]['end']
         for i in range(0, int(duration), 60):  # Every minute
             moments.append(i)
-        
+
         return sorted(set(moments))
-    
+
     async def _analyze_frames(self, frames):
         """Analyze visual content of key frames"""
         analyses = []
-        
+
         for frame_data in frames:
             # Convert frame to base64
             _, buffer = cv2.imencode('.jpg', frame_data['frame'])
             image_b64 = base64.b64encode(buffer).decode()
-            
+
             # Analyze with vision model
             analysis = await self._vision_analysis(
                 image_b64,
                 context=frame_data['context']
             )
-            
+
             analyses.append({
                 'timestamp': frame_data['timestamp'],
                 'visual': analysis,
                 'audio_context': frame_data['context']
             })
-        
+
         return analyses
-    
+
     async def _synthesize_analysis(self, transcript, frame_analyses):
         """Combine audio and visual insights"""
         # Create timeline
         timeline = []
-        
+
         # Add transcript segments
         for segment in transcript['segments']:
             timeline.append({
@@ -165,7 +165,7 @@ class VideoAnalyzer:
                 'content': segment['text'],
                 'confidence': segment.get('avg_logprob', 0)
             })
-        
+
         # Add visual analyses
         for analysis in frame_analyses:
             timeline.append({
@@ -174,13 +174,13 @@ class VideoAnalyzer:
                 'content': analysis['visual'],
                 'context': analysis['audio_context']
             })
-        
+
         # Sort by timestamp
         timeline.sort(key=lambda x: x['timestamp'])
-        
+
         # Generate summary
         summary = await self._generate_summary(timeline)
-        
+
         return {
             'duration': transcript['segments'][-1]['end'],
             'timeline': timeline,
@@ -195,14 +195,14 @@ class VideoAnalyzer:
 ```python
 class VideoAnalysisAgent:
     """Specialized agent for video processing in the fleet"""
-    
+
     def __init__(self, agent_id="video-analyzer"):
         self.agent_id = agent_id
         self.analyzer = VideoAnalyzer()
-        
+
     async def process_video_request(self, request):
         """Handle video analysis requests from fleet"""
-        
+
         # Post to bus
         await self.bus_post(
             from_agent=self.agent_id,
@@ -210,17 +210,17 @@ class VideoAnalysisAgent:
             msg_type="STATUS",
             message=f"Starting video analysis: {request['source']}"
         )
-        
+
         try:
             # Analyze video
             result = await self.analyzer.analyze_video(
                 request['source'],
                 strategy=request.get('strategy', 'hybrid')
             )
-            
+
             # Store results
             await self._store_analysis(request['source'], result)
-            
+
             # Notify completion
             await self.bus_post(
                 from_agent=self.agent_id,
@@ -228,9 +228,9 @@ class VideoAnalysisAgent:
                 msg_type="MILESTONE",
                 message=f"Video analysis complete: {request['source']}"
             )
-            
+
             return result
-            
+
         except Exception as e:
             await self.bus_post(
                 from_agent=self.agent_id,
@@ -337,16 +337,16 @@ LOW_LATENCY=true     # Optimize for speed over accuracy
 ```python
 async def analyze_daily_videos():
     """Analyze videos from daily briefing sources"""
-    
+
     # Get video links from briefings
     videos = await get_briefing_videos()
-    
+
     # Process in parallel
     analyses = await asyncio.gather(*[
         video_analyzer.analyze_video(v['url'])
         for v in videos
     ])
-    
+
     # Add to briefing
     await add_to_briefing('video_insights', analyses)
 ```
@@ -356,17 +356,17 @@ async def analyze_daily_videos():
 ```python
 async def research_video_analysis(paper_videos):
     """Analyze video content for research papers"""
-    
+
     for video_url in paper_videos:
         analysis = await video_analyzer.analyze_video(
             video_url,
             strategy="visual-first"  # Focus on demonstrations
         )
-        
+
         # Extract methodology and results
         methodology = extract_methodology(analysis)
         results = extract_results(analysis)
-        
+
         await store_research_insights(video_url, {
             'methodology': methodology,
             'results': results,
@@ -381,13 +381,13 @@ async def research_video_analysis(paper_videos):
 ```python
 def validate_video_content(video_path):
     """Check for inappropriate content"""
-    
+
     # Audio scan for sensitive topics
     audio_check = scan_audio_content(video_path)
-    
+
     # Visual scan for NSFW content
     visual_check = scan_visual_content(video_path)
-    
+
     if audio_check.flagged or visual_check.flagged:
         raise ContentPolicyError("Video contains restricted content")
 ```
@@ -397,13 +397,13 @@ def validate_video_content(video_path):
 ```python
 def anonymize_video(video_path):
     """Blur faces and sensitive information"""
-    
+
     # Detect and blur faces
     anonymized = blur_faces(video_path)
-    
+
     # Detect and blur text/PII
     anonymized = blur_sensitive_text(anonymized)
-    
+
     return anonymized
 ```
 
@@ -412,17 +412,17 @@ def anonymize_video(video_path):
 ```python
 class VideoRateLimiter:
     """Prevent abuse of video processing"""
-    
+
     def __init__(self):
         self.daily_limit = 100  # Videos per day
         self.minute_limit = 5   # Videos per minute
-        
+
     async def check_limit(self, user_id):
         usage = await get_usage(user_id)
-        
+
         if usage.daily >= self.daily_limit:
             raise RateLimitError("Daily limit exceeded")
-            
+
         if usage.minute >= self.minute_limit:
             raise RateLimitError("Rate limit exceeded")
 ```
@@ -433,34 +433,34 @@ class VideoRateLimiter:
 @pytest.mark.asyncio
 async def test_video_analysis():
     """Test complete video analysis workflow"""
-    
+
     # Use test video
     test_video = "test_data/sample.mp4"
-    
+
     analyzer = VideoAnalyzer()
     result = await analyzer.analyze_video(test_video)
-    
+
     # Verify structure
     assert 'summary' in result
     assert 'timeline' in result
     assert 'key_insights' in result
-    
+
     # Verify content
     assert len(result['timeline']) > 0
     assert result['duration'] > 0
-    
+
 @pytest.mark.asyncio
 async def test_youtube_integration():
     """Test YouTube video processing"""
-    
+
     analyzer = VideoAnalyzer()
-    
+
     # Process short test video
     result = await analyzer.analyze_video(
         "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
         strategy="audio-first"
     )
-    
+
     assert result['summary'] is not None
 ```
 
@@ -550,14 +550,14 @@ metrics = {
 # Health check
 async def health_check():
     """Verify all components are working"""
-    
+
     checks = {
         'whisper_model': check_whisper(),
         'vision_api': check_openai(),
         'disk_space': check_disk_space(),
         'gpu_available': check_gpu()
     }
-    
+
     return all(checks.values()), checks
 ```
 

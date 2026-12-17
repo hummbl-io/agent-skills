@@ -89,17 +89,17 @@ for name, path in injected_files.items():
             content = fh.read()
         lines = content.count('\n') + (1 if content and not content.endswith('\n') else 0)
         chars = len(content)
-        
+
         # For MEMORY.md, cap at 200 lines
         if 'MEMORY' in name:
             actual_lines = lines
             lines = min(lines, 200)
             chars = len('\n'.join(content.split('\n')[:200]))
-        
+
         tokens_by_line = lines * TOKEN_PER_LINE
         tokens_by_char = int(chars * TOKEN_PER_CHAR)
         est_tokens = max(tokens_by_line, tokens_by_char)  # use higher estimate
-        
+
         results.append({
             'name': name,
             'lines': lines,
