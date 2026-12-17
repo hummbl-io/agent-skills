@@ -43,7 +43,7 @@ status: candidate
 
 ## Output Format
 
-```
+````
 workers-analytics-engine | <dataset-name>
 
 ## Action: <ingest|query|dashboard>
@@ -74,7 +74,7 @@ GROUP BY blob1
 
 ## Verdict
 READY / DATASET_NOT_FOUND / BINDING_MISSING / QUERY_FAILED / CARDINALITY_HIGH
-```
+````
 
 ## Skill Chains
 - After dataset setup -> `[cloudflare]` to verify Worker integration
