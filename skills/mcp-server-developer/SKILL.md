@@ -116,7 +116,7 @@ Expert implementation of Model Context Protocol (MCP) servers for Claude Desktop
 
 ### Phase 2: Documentation & Examples (Week 3)
 1. **Quick Start Guide** (5-minute setup)
-   ```markdown
+   ````markdown
    # Quick Start
    
    1. Install via npx:
@@ -139,6 +139,8 @@ Expert implementation of Model Context Protocol (MCP) servers for Claude Desktop
    
    3. Test in Claude:
       "Use the perspective transformation on this problem: [your problem]"
+   ````
+
    ```text
    (Expected: Structured analysis from multiple stakeholder perspectives)
    ```

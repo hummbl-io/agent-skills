@@ -46,17 +46,17 @@ Expert in military-style Situation Report (SITREP) generation for coordinating c
 ```markdown
 # 🎖️ SITREP: [PROJECT-NAME]-[PHASE]-[DATE]
 
-**DATE:** [ISO 8601 timestamp]  
-**OPERATOR:** [Agent/Human Name]  
-**AUTH CODE:** [UNIQUE-ID]  
+**DATE:** [ISO 8601 timestamp]
+**OPERATOR:** [Agent/Human Name]
+**AUTH CODE:** [UNIQUE-ID]
 **STATUS:** [🟢 GREEN / 🟡 YELLOW / 🔴 RED]
 
 ---
 
 ## SITUATION
 
-**MISSION:** [One-sentence mission statement]  
-**PHASE:** [Current phase/sprint/milestone]  
+**MISSION:** [One-sentence mission statement]
+**PHASE:** [Current phase/sprint/milestone]
 **PRIORITY:** [Priority level and context]
 
 ---
@@ -124,8 +124,8 @@ Expert in military-style Situation Report (SITREP) generation for coordinating c
 
 ## ASSESSMENT
 
-**Mission Status:** [Status summary]  
-**Quality:** [Quality indicator]  
+**Mission Status:** [Status summary]
+**Quality:** [Quality indicator]
 **Ready State:** [GREEN/YELLOW/RED - readiness for next phase]
 
 ---
@@ -143,8 +143,8 @@ Options:
 
 **SITREP ENDS**
 
-**Operator:** [Name]  
-**Next SITREP:** [When/Trigger]  
+**Operator:** [Name]
+**Next SITREP:** [When/Trigger]
 **Contact:** [How to reach]
 ```
 
@@ -227,12 +227,12 @@ UNIFIED-TIER-CLAUDE-DESK-012
 ```markdown
 ## HANDOFF TO [AGENT]
 
-**Task:** [Clear task statement]  
-**Context:** [All necessary background]  
-**Deliverables:** [Expected outputs]  
-**Timeline:** [Deadline or ETA]  
-**Resources:** [What receiver has access to]  
-**Success Criteria:** [How to know task is complete]  
+**Task:** [Clear task statement]
+**Context:** [All necessary background]
+**Deliverables:** [Expected outputs]
+**Timeline:** [Deadline or ETA]
+**Resources:** [What receiver has access to]
+**Success Criteria:** [How to know task is complete]
 **Auth Code:** [HANDOFF-CODE]
 
 **Receiving agent confirms:**
@@ -264,7 +264,7 @@ Agent A → SITREP → Agent B → SITREP → Agent C
 Coordinator → SITREP → Agent A
                      → Agent B
                      → Agent C
-         
+
 [All report back to Coordinator]
 ```
 
@@ -311,17 +311,17 @@ Agent A → Blocker → SITREP → Team Lead
 ```markdown
 # 🎖️ SITREP: HUMMBL-MCP-SPRINT1-NOV1
 
-**DATE:** 2025-11-01T22:00:00Z  
-**OPERATOR:** Windsurf Cascade  
-**AUTH CODE:** HUMMBL-MCP-CASCADE-001  
+**DATE:** 2025-11-01T22:00:00Z
+**OPERATOR:** Windsurf Cascade
+**AUTH CODE:** HUMMBL-MCP-CASCADE-001
 **STATUS:** 🟢 GREEN
 
 ---
 
 ## SITUATION
 
-**MISSION:** MCP Server Phase 0 implementation (29 days)  
-**PHASE:** Week 1 - Server scaffold and core endpoints  
+**MISSION:** MCP Server Phase 0 implementation (29 days)
+**PHASE:** Week 1 - Server scaffold and core endpoints
 **PRIORITY:** #2 (following GitHub framework completion)
 
 ---
@@ -403,8 +403,8 @@ Agent A → Blocker → SITREP → Team Lead
 
 ## ASSESSMENT
 
-**Mission Status:** On track for Week 1 completion  
-**Quality:** High (no technical debt accumulated)  
+**Mission Status:** On track for Week 1 completion
+**Quality:** High (no technical debt accumulated)
 **Ready State:** 🟢 GREEN - Week 2 prep underway
 
 ---
@@ -417,8 +417,8 @@ Agent A → Blocker → SITREP → Team Lead
 
 **SITREP ENDS**
 
-**Operator:** Windsurf Cascade  
-**Next SITREP:** Nov 2, 2025 @ 22:00Z  
+**Operator:** Windsurf Cascade
+**Next SITREP:** Nov 2, 2025 @ 22:00Z
 **Contact:** This session
 ```
 
@@ -427,17 +427,17 @@ Agent A → Blocker → SITREP → Team Lead
 ```markdown
 # 🎖️ SITREP: HUMMBL-API-BLOCKER-NOV5
 
-**DATE:** 2025-11-05T14:30:00Z  
-**OPERATOR:** Claude Desktop  
-**AUTH CODE:** HUMMBL-API-CLAUDE-ESCALATE-001  
+**DATE:** 2025-11-05T14:30:00Z
+**OPERATOR:** Claude Desktop
+**AUTH CODE:** HUMMBL-API-CLAUDE-ESCALATE-001
 **STATUS:** 🔴 RED (BLOCKER)
 
 ---
 
 ## SITUATION
 
-**MISSION:** HUMMBL API implementation  
-**PHASE:** Week 2 - Cloudflare Workers deployment  
+**MISSION:** HUMMBL API implementation
+**PHASE:** Week 2 - Cloudflare Workers deployment
 **PRIORITY:** Critical blocker requiring decision
 
 ---
@@ -505,8 +505,8 @@ Agent A → Blocker → SITREP → Team Lead
 
 **SITREP ENDS**
 
-**Operator:** Claude Desktop  
-**Next SITREP:** Upon decision or in 4 hours  
+**Operator:** Claude Desktop
+**Next SITREP:** Upon decision or in 4 hours
 **Contact:** This conversation
 ```
 
@@ -515,17 +515,17 @@ Agent A → Blocker → SITREP → Team Lead
 ```markdown
 # 🎖️ SITREP: UNIFIED-TIER-HANDOFF-NOV1
 
-**DATE:** 2025-11-01T18:00:00Z  
-**OPERATOR:** Windsurf Cascade  
-**AUTH CODE:** UNIFIED-TIER-CASCADE-HANDOFF-003  
+**DATE:** 2025-11-01T18:00:00Z
+**OPERATOR:** Windsurf Cascade
+**AUTH CODE:** UNIFIED-TIER-CASCADE-HANDOFF-003
 **STATUS:** 🟢 GREEN (HANDOFF)
 
 ---
 
 ## SITUATION
 
-**MISSION:** Unified Tier Framework GitHub publication  
-**PHASE:** Complete - Ready for handoff to Context Engineering  
+**MISSION:** Unified Tier Framework GitHub publication
+**PHASE:** Complete - Ready for handoff to Context Engineering
 **PRIORITY:** #1 Complete, transitioning to #2
 
 ---
@@ -571,8 +571,8 @@ Agent A → Blocker → SITREP → Team Lead
 
 **SITREP ENDS**
 
-**Operator:** Windsurf Cascade  
-**Handoff To:** Chief Engineer  
+**Operator:** Windsurf Cascade
+**Handoff To:** Chief Engineer
 **Awaiting:** Authorization for Priority #2 kickoff
 ```
 
@@ -606,23 +606,23 @@ Agent A → Blocker → SITREP → Team Lead
 ## Common Pitfalls & Solutions
 
 ### Pitfall 1: Information Overload
-**Problem:** SITREP too long, recipients skim and miss critical info  
+**Problem:** SITREP too long, recipients skim and miss critical info\
 **Solution:** Use "Executive Summary" section for key points, details below
 
 ### Pitfall 2: Unclear Status
-**Problem:** Status indicator doesn't match blocker severity  
+**Problem:** Status indicator doesn't match blocker severity\
 **Solution:** Follow strict color coding rules; default to more conservative
 
 ### Pitfall 3: Missing Context
-**Problem:** Handoff fails because receiver lacks necessary background  
+**Problem:** Handoff fails because receiver lacks necessary background\
 **Solution:** Include "Context" section with all assumptions and background
 
 ### Pitfall 4: No Clear Next Steps
-**Problem:** Recipients unsure what to do after reading SITREP  
+**Problem:** Recipients unsure what to do after reading SITREP\
 **Solution:** Always include "Next Actions" with specific, actionable items
 
 ### Pitfall 5: Stale Information
-**Problem:** SITREP outdated by the time stakeholders read it  
+**Problem:** SITREP outdated by the time stakeholders read it\
 **Solution:** Include timestamp and "Valid Until" field for time-sensitive reports
 
 ## Resources

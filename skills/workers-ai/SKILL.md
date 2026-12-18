@@ -50,7 +50,7 @@ Produce task-appropriate handler:
 
 ## Output Format
 
-```
+````
 workers-ai | <model-id>
 
 ## Binding
@@ -78,7 +78,7 @@ export default {
 
 ## Verdict
 READY / BINDING_MISSING / MODEL_UNAVAILABLE / DEPLOY_FAILED
-```
+````
 
 ## Skill Chains
 - After deployment -> `[cloudflare]` to verify Worker route

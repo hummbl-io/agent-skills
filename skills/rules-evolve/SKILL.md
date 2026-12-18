@@ -49,12 +49,12 @@ for path in rules_files:
     name = os.path.basename(path)
     with open(path) as f:
         content = f.read()
-    
+
     lines = content.count('\n') + 1
     chars = len(content)
     est_tokens = max(lines * 4, int(chars * 0.25))
     mtime = datetime.fromtimestamp(os.path.getmtime(path))
-    
+
     # Extract key terms (words 5+ chars, appearing 2+ times)
     words = re.findall(r'[a-z]{5,}', content.lower())
     word_freq = defaultdict(int)
@@ -62,22 +62,22 @@ for path in rules_files:
         word_freq[w] += 1
     keywords = {w for w, c in word_freq.items() if c >= 2}
     all_keywords[name] = keywords
-    
+
     # Check for agent status references
     status = 'UNKNOWN'
     if re.search(r'Status:?\s*RETIRED', content, re.IGNORECASE):
         status = 'RETIRED'
     elif re.search(r'SUSPENDED|suspended', content):
-        status = 'SUSPENDED'  
+        status = 'SUSPENDED'
     elif re.search(r'ACTIVE|active', content):
         status = 'ACTIVE'
-    
+
     # Check for specific agent names
     agents_mentioned = set()
     for agent in ['gemini', 'codex', 'kimi', 'sov', 'claude']:
         if agent in content.lower():
             agents_mentioned.add(agent)
-    
+
     results.append({
         'name': name,
         'lines': lines,
@@ -123,23 +123,23 @@ for r in results:
         relevance = 30
     else:
         relevance = 80
-    
+
     # Bus frequency (0.20) — how many of this file's keywords appear in recent bus
     if r['keywords'] and bus_keywords:
         bus_hits = len(r['keywords'] & bus_keywords) / len(r['keywords']) * 100
     else:
         bus_hits = 50  # neutral
-    
+
     # Size cost (0.25) — inverse: smaller = better
     max_lines = max(rr['lines'] for rr in results)
     size_score = max(0, 100 - (r['lines'] / max_lines * 100))
-    
+
     # Overlap penalty (0.25) — less overlap = better
     overlap_count = sum(1 for o in overlaps if r['name'] in (o[0], o[1]))
     overlap_score = max(0, 100 - overlap_count * 30)
-    
+
     r['score'] = int(relevance * 0.30 + bus_hits * 0.20 + size_score * 0.25 + overlap_score * 0.25)
-    
+
     if r['score'] >= 80:
         r['tier'] = 'ESSENTIAL'
     elif r['score'] >= 50:
