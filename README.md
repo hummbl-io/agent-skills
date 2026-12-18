@@ -644,7 +644,7 @@ Skills marked † contain references to the `~/.agents` runtime path in their `S
 | [`memory-evolve`](skills/memory-evolve/SKILL.md) | HUMMBL | Apache-2.0 | Score memory files for staleness, relevance, duplication — prune/update/consolidate recommendations |
 | [`memory-registry`](skills/memory-registry/SKILL.md) † | HUMMBL | Apache-2.0 | Manage the active Codex memory registry, rollout summaries, and explicit ad hoc update notes. |
 | [`meta-synthesis`](skills/meta-synthesis/SKILL.md) | HUMMBL | Apache-2.0 | Qualitative meta-synthesis - aggregate findings across qualitative studies using meta-ethnography or thematic synthesis |
-| [`metal-scaffold`](skills/metal-scaffold/SKILL.md) | HUMMBL | Apache-2.0 | Scaffold a new project in the hummbl-io/metal (internal repo — fleet members only) repo under the correct language directory with build file, test stub, and README |
+| [`metal-scaffold`](skills/metal-scaffold/SKILL.md) | HUMMBL | Apache-2.0 | Scaffold a new project in the internal hummbl-io/metal repo under the correct language directory with build file, test stub, and README |
 | [`migration-check`](skills/migration-check/SKILL.md) | HUMMBL | Apache-2.0 | Pre-migration validation — schema compatibility, data integrity, rollback plan |
 | [`ml-bias-audit`](skills/ml-bias-audit/SKILL.md) | HUMMBL | Apache-2.0 | Audit a model for demographic and performance bias. Tests for disparate impact across protected attributes with fairness metrics. |
 | [`ml-train`](skills/ml-train/SKILL.md) | HUMMBL | Apache-2.0 | Train and validate machine learning models with experiment tracking. [Maps to CO7.] |
@@ -1246,7 +1246,7 @@ Skills tagged `category: fleet-ops` in their `SKILL.md` frontmatter (coordinatio
 | [`meeting-review`](skills/meeting-review/SKILL.md) | HUMMBL | Apache-2.0 | Review meeting context, open action items, recent decisions, and last meeting summary. |
 | [`mental-model`](skills/mental-model/SKILL.md) | HUMMBL | Apache-2.0 | Catalog and apply mental models (Occam's razor, second-order thinking, inversion, etc.) to problems |
 | [`mesh-audit`](skills/mesh-audit/SKILL.md) | HUMMBL | Apache-2.0 | Audit local .agents Git provenance, cleanliness, and alignment with origin/main without changing files or contacting fleet hosts. |
-| [`mesh-sync`](skills/mesh-sync/SKILL.md) | HUMMBL | Apache-2.0 | Sync .agents/ content across the fleet via hummbl-io/agents (internal repo — fleet members only) GitHub remote. Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach. |
+| [`mesh-sync`](skills/mesh-sync/SKILL.md) | HUMMBL | Apache-2.0 | Sync .agents/ content across the fleet via the internal hummbl-io/agents GitHub remote (fleet members only). Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach. |
 | [`meta-analysis`](skills/meta-analysis/SKILL.md) | HUMMBL | Apache-2.0 | PRISMA-compliant systematic review pipeline — search, screen, extract, synthesize. Produces a full meta-analysis or scoping review paper draft. |
 | [`metric-define`](skills/metric-define/SKILL.md) | HUMMBL | Apache-2.0 | Define business and technical metrics with collection method, baseline, target, alert threshold, and dashboard placement |
 | [`migrate`](skills/migrate/SKILL.md) | HUMMBL | Apache-2.0 | Plan and execute data or schema migrations -- ledger format, bus format, config changes, database. |

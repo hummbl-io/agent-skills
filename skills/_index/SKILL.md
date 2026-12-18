@@ -869,10 +869,10 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | memory-registry | skills/memory-registry/ | side_effecting | 0.1.0 | Manage the active Codex memory registry, rollout summaries, and explicit ad hoc update notes. |
 | mental-model | skills/mental-model/ | advisory | 0.1.0 | Catalog and apply mental models (Occam's razor, second-order thinking, inversion, etc.) to problems |
 | mesh-audit | skills/mesh-audit/ | advisory | 0.2.0 | Audit local .agents Git provenance, cleanliness, and alignment with origin/main without changing files or contacting fleet hosts. |
-| mesh-sync | skills/mesh-sync/ | side_effecting | 0.3.1 | Sync .agents/ content across the fleet via hummbl-io/agents (internal repo — fleet members only) GitHub remote. Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach. |
+| mesh-sync | skills/mesh-sync/ | side_effecting | 0.3.1 | Sync .agents/ content across the fleet via the internal hummbl-io/agents GitHub remote (fleet members only). Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach. |
 | meta-analysis | skills/meta-analysis/ | advisory | 0.1.0 | PRISMA-compliant systematic review pipeline — search, screen, extract, synthesize. Produces a full meta-analysis or scoping review paper draft. |
 | meta-synthesis | skills/meta-synthesis/ | advisory | 0.1.0 | Qualitative meta-synthesis - aggregate findings across qualitative studies using meta-ethnography or thematic synthesis |
-| metal-scaffold | skills/metal-scaffold/ | side_effecting | 0.1.0 | Scaffold a new project in the hummbl-io/metal (internal repo — fleet members only) repo under the correct language directory with build file, test stub, and README |
+| metal-scaffold | skills/metal-scaffold/ | side_effecting | 0.1.0 | Scaffold a new project in the internal hummbl-io/metal repo under the correct language directory with build file, test stub, and README |
 | metric-define | skills/metric-define/ | advisory | 0.1.0 | Define business and technical metrics with collection method, baseline, target, alert threshold, and dashboard placement |
 | migrate | skills/migrate/ | side_effecting | 0.1.0 | Plan and execute data or schema migrations -- ledger format, bus format, config changes, database. |
 | migration-check | skills/migration-check/ | remedial | 1.0.0 | Pre-migration validation — schema compatibility, data integrity, rollback plan |
