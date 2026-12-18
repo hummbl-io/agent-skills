@@ -81,7 +81,7 @@ Sections: {list of sections rendered}
 Evidence docs included: {N}
 Opened in browser: YES
 
-Next: Review, then consider [send-email] dan to share the brief
+Next: Review, then consider [send-email] <person> to share the brief
 ```
 
 ## Skill Chains

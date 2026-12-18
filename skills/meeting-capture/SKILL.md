@@ -17,9 +17,9 @@ Post-meeting processing. Gemini takes notes → transcript lands in Drive → th
 
 ```bash
 [meeting-capture]                          # Auto-fetch most recent transcript from configured Drive folder
-[meeting-capture] dan                      # Filter to Dan meeting specifically
+[meeting-capture] alex                     # Filter to one participant
 [meeting-capture] <drive_url>              # Process a specific file by URL
-[meeting-capture] 2026-04-07 dan          # Date + participant
+[meeting-capture] 2026-04-07 alex         # Date + participant
 ```
 
 ## Configured Drive Folder
@@ -60,7 +60,7 @@ From the transcript header or speaker labels, identify:
 - Meeting type (internal / client / partner / coaching)
 
 Match participants to known people memory files:
-- "Dan" / "Daniel" / "Dan Matha" → `people_dan_matha.md`
+- "Alex" / "Alex Example" → `people_alex_example.md`
 - Unknown participant → create `people_[name].md` stub using the people template
 
 ### Step 3 — Extract with MTSMU rigor
@@ -98,12 +98,12 @@ Do NOT overwrite existing open items unless the transcript explicitly shows them
 
 Append to `_state/meetings/action_items.jsonl`:
 ```json
-{"id": "AI-YYYY-MM-DD-NNN", "owner": "reuben|dan|shared", "action": "...", "source": "YYYY-MM-DD meeting", "status": "OPEN", "due": "YYYY-MM-DD|TBD", "created": "ISO8601"}
+{"id": "AI-YYYY-MM-DD-NNN", "owner": "reuben|alex|shared", "action": "...", "source": "YYYY-MM-DD meeting", "status": "OPEN", "due": "YYYY-MM-DD|TBD", "created": "ISO8601"}
 ```
 
 Append to `_state/meetings/decisions.jsonl`:
 ```json
-{"id": "DEC-YYYY-MM-DD-NNN", "decision": "...", "participants": ["reuben", "dan"], "source": "YYYY-MM-DD meeting", "status": "ACTIVE", "created": "ISO8601"}
+{"id": "DEC-YYYY-MM-DD-NNN", "decision": "...", "participants": ["reuben", "alex"], "source": "YYYY-MM-DD meeting", "status": "ACTIVE", "created": "ISO8601"}
 ```
 
 Create these files if they don't exist.
@@ -130,7 +130,7 @@ MEETING CAPTURE | <date> | <participants> | <duration>
 
 ## Action Items (N)
 - [ACTION] Reuben: ...  due: TBD
-- [ACTION] Dan: ...  due: YYYY-MM-DD
+- [ACTION] Alex: ...  due: YYYY-MM-DD
 - [SHARED] ...
 
 ## Open Questions (N)
@@ -140,7 +140,7 @@ MEETING CAPTURE | <date> | <participants> | <duration>
 - [CONTEXT] ...
 
 ## Memory Updated
-- people_dan_matha.md — N changes
+- people_alex_example.md — N changes
 - _state/meetings/action_items.jsonl — N entries added
 - _state/meetings/decisions.jsonl — N entries added
 
@@ -148,7 +148,7 @@ MEETING CAPTURE | <date> | <participants> | <duration>
 ✓ Posted MILESTONE
 
 ---
-Next: [decision-log] (for major decisions) | [send-email] dan (if follow-up needed)
+Next: [decision-log] (for major decisions) | [send-email] <person> (if follow-up needed)
 ```
 
 ## Constraints

@@ -32,7 +32,7 @@ Hermes Discord bot apps are retired. Use webhooks only, not deleted Discord appl
 
 ## Shortcuts
 
-- `dan` → team Discord server (Forge channel)
+- `team-lead` → team Discord server (Forge channel)
 - `owner` → the owner's Discord server
 - `default` or empty → default webhook
 

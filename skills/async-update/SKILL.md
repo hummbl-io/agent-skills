@@ -3,7 +3,7 @@ name: async-update
 description: Quick 3-sentence async update for any stakeholder. Where things stand, what's next, what they need to know. Signal-ready, email-ready, Slack-ready. Not a formal stakeholder-update.
 version: 1.0.0
 execution-mode: side_effecting
-argument-hint: "<person> [topic]  — e.g., \"dan product\" or \"investor wave1\""
+argument-hint: "<person> [topic]  — e.g., \"advisor product\" or \"investor wave1\""
 category: fleet-ops
 status: tested
 providers:
@@ -16,7 +16,7 @@ providers:
 Different from `[stakeholder-update]` (formal monthly update with metrics, formatted document) — this is the **quick async ping**. Three sentences, right format for the channel, sent in 2 minutes.
 
 ## When to Use
-- "I should probably let Dan know where things stand"
+- "I should probably let the team know where things stand"
 - Investor asks "how's it going?" and you want to respond thoughtfully
 - After a week of heads-down work with no external comms
 - Pre-meeting quick-set (so they're oriented before the call)
@@ -80,7 +80,6 @@ Keep it honest. If things are behind, say so simply — "We're a week behind on 
 
 | Person | Channel | Typical topic | Tone |
 |--------|---------|--------------|------|
-| Dan Matha | Signal | Product direction, ATL strategy, onboarding timeline | Collegial, direct |
 | Investors | Email | Traction, pipeline, milestones | Confident, factual |
 | Travis Morrison | Email | Alpha testing, product updates | Founder-to-early-user |
 | Jenna | None / in person | N/A — not a work stakeholder | |
@@ -102,10 +101,10 @@ Ready to send: [send-email] <person> | [send-signal] <person>
 ```
 
 ## Chain
-- After drafting → `[send-signal] dan` or `[send-email] <person>`
+- After drafting → `[send-signal] <person>` or `[send-email] <person>`
 - If it turns into a longer update → `[stakeholder-update]`
 - After sending → note in `people_<name>.md` last-contact date
-- Weekly: async-update Dan + any investor who's been quiet > 2 weeks
+- Weekly: async-update any investor who's been quiet > 2 weeks
 
 ## Skill Chains
 

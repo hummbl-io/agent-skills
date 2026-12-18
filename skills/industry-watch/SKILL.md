@@ -378,7 +378,7 @@ After a **full** run with significant findings:
 - Update memory if a model release or deprecation affects our stack
 - Post to bus if findings are actionable for other agents
 - Suggest `[decision-log]` if findings change architecture direction
-- Suggest `[send-email] dan` if findings affect business strategy
+- Suggest `[send-email] <person>` if findings affect business strategy
 - Update `[anthropic-watch]` comparison if a competitor matches/exceeds Anthropic capability
 
 ## Skill Chains

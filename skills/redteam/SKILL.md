@@ -120,7 +120,7 @@ Apply when the target is a background-agent fleet, scheduled-task runner, or aut
 
 ```bash
 # Check for hardcoded identity-borrowing in target module:
-grep -rn "BUS_SENDER\s*=\|sender\s*=\s*['\"]\(claude-code\|codex\|gemini\|reuben\|dan\)" "$TARGET" 2>&1
+grep -rn "BUS_SENDER\s*=\|sender\s*=\s*['\"]\(claude-code\|codex\|gemini\|reuben\)" "$TARGET" 2>&1
 # Check whether fleet members are registered as distinct bus identities:
 grep -rn "synapse-\|<your-fleet-prefix>-" hummbl_governance/bus/ 2>&1 | head
 ```
