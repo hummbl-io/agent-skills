@@ -81,8 +81,7 @@ Keep it honest. If things are behind, say so simply — "We're a week behind on 
 | Person | Channel | Typical topic | Tone |
 |--------|---------|--------------|------|
 | Investors | Email | Traction, pipeline, milestones | Confident, factual |
-| Travis Morrison | Email | Alpha testing, product updates | Founder-to-early-user |
-| Jenna | None / in person | N/A — not a work stakeholder | |
+| Early user | Email | Alpha testing, product updates | Founder-to-early-user |
 
 ## Output Format
 

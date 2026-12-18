@@ -25,14 +25,12 @@ Hermes Discord bot apps are retired. Use webhooks only, not deleted Discord appl
 ## Usage
 
 ```
-[send-discord] team-lead "Forge update: all 37 tasks complete"
 [send-discord] owner "Morning briefing attached"
 [send-discord] default "System alert: kill switch engaged"
 ```
 
 ## Shortcuts
 
-- `team-lead` → team Discord server (Forge channel)
 - `owner` → the owner's Discord server
 - `default` or empty → default webhook
 
@@ -61,7 +59,7 @@ PYEOF
 ## Arguments
 
 - `$ARGUMENTS` is parsed as: `<server> "<message>"`
-- Server maps to a named webhook: `DISCORD_WEBHOOK_team`, `DISCORD_WEBHOOK_owner`, or `DISCORD_WEBHOOK_URL` (default)
+- Server maps to a named webhook: `DISCORD_WEBHOOK_owner` or `DISCORD_WEBHOOK_URL` (default)
 - If `$ARGUMENTS` is empty, ask the user for server and message
 
 ## Environment Variables
@@ -69,14 +67,13 @@ PYEOF
 | Variable | Purpose |
 |----------|---------|
 | `DISCORD_WEBHOOK_URL` | Default webhook URL |
-| `DISCORD_WEBHOOK_team` | team server webhook |
 | `DISCORD_WEBHOOK_owner` | the owner's server webhook |
 
 ## Setup
 
 1. In Discord: Server Settings → Integrations → Webhooks → New Webhook
 2. Copy the webhook URL
-3. Add to `~/.zshrc` or env: `export DISCORD_WEBHOOK_team="https://discord.com/api/webhooks/..."`
+3. Add to `~/.zshrc` or env: `export DISCORD_WEBHOOK_owner="https://discord.com/api/webhooks/..."`
 
 ## Features
 

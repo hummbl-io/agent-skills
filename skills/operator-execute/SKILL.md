@@ -68,7 +68,7 @@ Every DONE item gets a receipt line. Format:
 
 1. Check gate: "Finding/scheduling legal counsel — has this moved?"
 2. If yes (counsel scheduled): walk through prep — what to send counsel, what to ask, expected response time
-3. If no: surface gate status; ask if operator wants to take a gate-clearing action now (e.g., open call to GA bar referral, ask Travis Morrison for referral, etc.)
+3. If no: surface gate status; ask if operator wants to take a gate-clearing action now (e.g., open call to GA bar referral, ask a contact for a referral, etc.)
 4. Either way: capture progress in queue.md (don't transition to DONE until counsel review actually happens)
 
 ## When to skip
