@@ -357,7 +357,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | digital-health-clinical-asr-setup | skills/digital-health-clinical-asr-setup/ | side_effecting | 1.1.0 | Stage 1 of Clinical ASR Flywheel. Use when bootstrapping a cycle: NVCF+MW disclosure, NVIDIA_API_KEY check, deps install, TTS+ASR smoke test. |
 | dimension-reduce | skills/dimension-reduce/ | advisory | 0.1.0 | Simplify complex data by finding the few variables that matter most. Maps to DE5. |
 | disaster-recovery | skills/disaster-recovery/ | advisory | 0.1.0 | Define RTO/RPO objectives, design failover procedures, document recovery runbooks, and run DR drills. Use when planning for or testing disaster recovery. Distinct from backup-verify (which checks backup integrity) — this covers full recovery procedures including failover, data restoration, and service migration. |
-| discord-read | skills/discord-read/ | advisory | 0.1.0 | Read Discord channel history via Bot API — stdlib only, read-only, no writes |
 | discovery-call | skills/discovery-call/ | advisory | 0.1.0 | Pre-call research on prospect with question list, note template, and follow-up draft |
 | disk-check | skills/disk-check/ | advisory | 0.1.0 | Quick system health probe -- disk, memory, running agents, ports. |
 | dispatch | skills/dispatch/ | side_effecting | 0.1.0 | Spawn parallel subagents for decomposable work. |

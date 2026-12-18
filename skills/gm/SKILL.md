@@ -125,7 +125,7 @@ Check the following from memory and state:
 1. **Wave 1 / outreach**: Any emails due today? Check `_internal/outreach/wave1-drafts.md` and the send checklist.
 2. **LinkedIn**: Any view-first steps before outreach? (LinkedIn views before emails is the warm-signal protocol.)
 3. **Follow-ups**: Any leads that have been silent > 5 days? Check `_internal/crm/` or `[follow-up]` state.
-4. **ATL pipeline**: Any Atlanta-specific events, intros, or nudges due? Check `people_dan_matha.md` and ATL watch.
+4. **ATL pipeline**: Any Atlanta-specific events, intros, or nudges due? Check the ATL watch.
 5. **GA annual registration**: Overdue $75 — done yet?
 
 ```bash

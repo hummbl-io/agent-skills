@@ -43,7 +43,7 @@ Send email through the Codex Gmail connector by default. The legacy direct Gmail
 
 ### Standard Usage
 ```
-[send-email] team-lead@danmatha.com "Subject line" "Body text here"
+[send-email] partner@example.com "Subject line" "Body text here"
 [send-email] $USER_EMAIL "Test" "Quick test email"
 ```
 
@@ -62,7 +62,6 @@ Send email through the Codex Gmail connector by default. The legacy direct Gmail
 
 ## Shortcuts
 
-- `dan` → dan@danmatha.com
 - `owner` or `self` → $USER_EMAIL
 - `org` or `research` → $RESEARCH_EMAIL
 

@@ -30,7 +30,7 @@ Send a Signal message through the maintained `hummbl_governance.gateway.dispatch
 
 ## Shortcuts
 
-- `dan` or `team-lead` -> env `SIGNAL_DAN_NUMBER` or `SIGNAL_TEAM_LEAD`
+- `team-lead` -> env `SIGNAL_TEAM_LEAD`
 - `owner` or `self` -> env `SIGNAL_REUBEN_NUMBER` or `SIGNAL_OWNER_NUMBER`
 
 ## Implementation
@@ -45,8 +45,7 @@ import sys
 from hummbl_governance.gateway.dispatch import GatewayConfig, dispatch
 
 SHORTCUTS = {
-    "dan": os.environ.get("SIGNAL_DAN_NUMBER") or os.environ.get("SIGNAL_TEAM_LEAD", ""),
-    "team-lead": os.environ.get("SIGNAL_DAN_NUMBER") or os.environ.get("SIGNAL_TEAM_LEAD", ""),
+    "team-lead": os.environ.get("SIGNAL_TEAM_LEAD", ""),
     "owner": os.environ.get("SIGNAL_REUBEN_NUMBER") or os.environ.get("SIGNAL_OWNER_NUMBER", ""),
     "self": os.environ.get("SIGNAL_REUBEN_NUMBER") or os.environ.get("SIGNAL_OWNER_NUMBER", ""),
 }
@@ -86,7 +85,7 @@ PYEOF
 | --- | --- |
 | `SIGNAL_RPC_URL` | Optional signal-cli JSON-RPC endpoint. If empty, gateway default resolution applies. |
 | `SIGNAL_ACCOUNT` | Optional registered signal-cli account number. |
-| `SIGNAL_DAN_NUMBER` / `SIGNAL_TEAM_LEAD` | Team lead shortcut. |
+| `SIGNAL_TEAM_LEAD` | Team lead shortcut. |
 | `SIGNAL_REUBEN_NUMBER` / `SIGNAL_OWNER_NUMBER` | Owner/self shortcut. |
 
 ## Fallback

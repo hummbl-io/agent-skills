@@ -1,6 +1,6 @@
 # HUMMBL Universal Agent Skills (v1.0.0)
 
-A curated, open-source library of **1,283 AI agent skills** (1,062 universal + 221 fleet operations), workflows, evaluation harnesses, and cognitive tools.
+A curated, open-source library of **1,282 AI agent skills** (1,062 universal + 220 fleet operations), workflows, evaluation harnesses, and cognitive tools.
 
 Compatible with **Cursor, Claude Code, Antigravity CLI, OpenCode, and Codex**.
 
@@ -41,7 +41,7 @@ service-specific MCP adapters. Each entry includes its source and maturity
 boundary. It also identifies the Node Base120 technical canary and its release
 hold. The official skill above retains its own versioned offline snapshot.
 
-## Skills Catalog (1283 Total)
+## Skills Catalog (1282 Total)
 
 This catalog is generated from each skill's `SKILL.md` frontmatter by `scripts/build_catalog.py`. Regenerate with `python scripts/build_catalog.py` after adding or editing skills.
 
@@ -1114,7 +1114,7 @@ Skills marked † contain references to the `~/.agents` runtime path in their `S
 | [`yoda`](skills/yoda/SKILL.md) | HUMMBL | MIT | Mentor character: YODA, the Jedi Master. Ancient, patient, speaks in inverted syntax and aphorisms. Few words, each weighted. The order's wisest voice — has buried more students than anyone, still teaching. Use when writing dialog, scenes, or game content for a Jedi-mentor character: says "yoda", "write for the jedi master", "yoda dialog", "jedi mentor voice", or invokes /yoda. Distinct from yoda-mode (prose compression style) — yoda is a CHARACTER with personality, history, and emotional range, not a prose style. |
 | [`yoda-mode`](skills/yoda-mode/SKILL.md) † | HUMMBL | Apache-2.0 | Yoda voice adapter for HUMMBL communication profiles. Equivalent to --voice=yoda with defaults --brevity=full --language=terse --vocabulary=technical. Use when user says "yoda mode", "talk like yoda", "use yoda", or invokes /yoda-mode. Compresses by aphorism and fronting, not deletion — for deletion-style compression use /caveman-mode instead. Distinct from /yoda (Jedi Master character persona) — yoda-mode is a prose style, not a persona. |
 
-### Fleet operations skills (221)
+### Fleet operations skills (220)
 
 Skills tagged `category: fleet-ops` in their `SKILL.md` frontmatter (coordination bus, AARs, guardrails, mesh ops). Published for fleet reference; many assume the HUMMBL runtime environment (`~/.agents`, the coordination bus).
 
@@ -1179,7 +1179,6 @@ Skills tagged `category: fleet-ops` in their `SKILL.md` frontmatter (coordinatio
 | [`deprecation-track`](skills/deprecation-track/SKILL.md) | HUMMBL | Apache-2.0 | Track deprecated APIs, functions, and config with expiry dates, migration paths, and usage counts |
 | [`devin-cli-runtime`](skills/devin-cli-runtime/SKILL.md) | HUMMBL | Apache-2.0 | Complete Devin CLI runtime reference for agents — permission modes, agent modes, subagents, skills, rules, plugins, MCP, sandbox, ACP, model selection, slash commands, keybindings, and optimization patterns. Invoke when you need to understand the full surface area of the CLI you're running in. |
 | [`dialectical-analysis`](skills/dialectical-analysis/SKILL.md) | HUMMBL | Apache-2.0 | Sequential Hegelian dialectical analysis and debate using Thesis, Antithesis, and Synthesis sub-agents. Use when the user asks for Hegelian dialectic, thesis-antithesis-synthesis, contradiction-driven analysis, immanent critique, speculative synthesis, or a rigorous academic debate over a concept, text, strategy, or decision. |
-| [`discord-read`](skills/discord-read/SKILL.md) | HUMMBL | Apache-2.0 | Read Discord channel history via Bot API — stdlib only, read-only, no writes |
 | [`dispatch`](skills/dispatch/SKILL.md) | HUMMBL | Apache-2.0 | Spawn parallel subagents for decomposable work. |
 | [`doc-drift`](skills/doc-drift/SKILL.md) | HUMMBL | Apache-2.0 | Detect documentation drift — cross-reference canonical docs (AGENTS.md, rules-index.md, DOTFILE_MAP.md, TOPICS.md) against actual filesystem state. Surfaces stale claims, phantom references, and missing files. |
 | [`dual-agent`](skills/dual-agent/SKILL.md) | HUMMBL | Apache-2.0 | Structured two-agent workflow — Push-dominant agent (Claude) advises; Pull-dominant agent (Codex) investigates and fixes; human routes findings between them |

@@ -53,7 +53,6 @@ Domain-specific groupings. Standard set:
 - `cluster/signal-cli` — Signal CLI, mobile comms
 - `cluster/slack-mobile` — Slack mobile command
 - `cluster/routing-doctrine` — Repo presentation, routing standards
-- `cluster/dan-partner-dossier` — Dan dossier privacy
 
 Custom clusters: the skill discovers existing `cluster/*` labels and preserves them. New clusters can be added per-repo.
 

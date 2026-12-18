@@ -19,7 +19,7 @@ status: candidate
 ```bash
 [meeting-review]              # Full review (all open items)
 [meeting-review] 2026-03-24   # Review specific meeting
-[meeting-review] dan          # Filter to stakeholder-related items
+[meeting-review] alex         # Filter to stakeholder-related items
 ```
 
 ## Data Sources

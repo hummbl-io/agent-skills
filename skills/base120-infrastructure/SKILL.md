@@ -309,7 +309,7 @@ if args.hrsi:
     checkin.baseline(safety=4, mattering=3, connection=4)
     checkin.somatic(energy=3, sleep_hours=7.5)
     checkin.hule("Felt calm during review")
-    checkin.relational_note("Coffee with Dan")
+    checkin.relational_note("Coffee with a friend")
     checkin.render(days_logged=42, averages={"S": 4.0, "M": 3.5, "C": 4.0, "E": 3.2})
 ```
 
