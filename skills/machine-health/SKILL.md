@@ -177,10 +177,9 @@ Do not pull images, start test containers, restart Docker, or prune resources as
 
 ## 5. remote-node compare-only repository check
 
-This section requires the approved re-entry flag:
+This section requires the approved re-entry flag. The checked-out repositories are `hummbl-io/hummbl-governance` (internal repo — fleet members only):
 
 ```bash
-# hummbl-governance is an internal repo — fleet members only
 for repo in \
   /Users/Shared/hummbl-io/hummbl-governance \
   $REMOTE_HOST/hummbl-governance \

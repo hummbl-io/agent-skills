@@ -1,6 +1,6 @@
 ---
 name: mesh-sync
-description: Sync .agents/ content across the fleet via hummbl-io/agents (internal repo — fleet members only) GitHub remote. Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach.
+description: Sync .agents/ content across the fleet via the internal hummbl-io/agents GitHub remote. Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach.
 version: 0.3.1
 execution-mode: side_effecting
 argument-hint: "[--status|--check]  # read-only Git alignment; mutations use explicitly authorized Git commands"
@@ -50,13 +50,13 @@ git push -u origin HEAD
 
 ## Canonical Source
 
-**`hummbl-io/agents` (internal repo — fleet members only)** (private GitHub repo) is the canonical source for `.agents/` content across the fleet. Machines pull clean, fast-forward updates from `main`; changes are proposed on scoped branches and land through reviewed pull requests, never direct pushes to `main`.
+**`hummbl-io/agents`** (internal repo — fleet members only; private GitHub repo) is the canonical source for `.agents/` content across the fleet. Machines pull clean, fast-forward updates from `main`; changes are proposed on scoped branches and land through reviewed pull requests, never direct pushes to `main`.
 
 | Machine | .agents path | Remote | Branch |
 |---------|-------------|--------|--------|
-| Delta | `~/.agents` | `hummbl-io/agents` (internal repo — fleet members only) | `main` |
-| Workstation | `%USERPROFILE%\.agents` | `hummbl-io/agents` (internal repo — fleet members only) | `main` |
-| Huxley | `~/.agents` | `hummbl-io/agents` (internal repo — fleet members only) | `main` |
+| Delta | `~/.agents` | `hummbl-io/agents` | `main` |
+| Workstation | `%USERPROFILE%\.agents` | `hummbl-io/agents` | `main` |
+| Huxley | `~/.agents` | `hummbl-io/agents` | `main` |
 | remote-node | (dormant since 2026-07-01) | — | — |
 
 ## What syncs via git
@@ -109,9 +109,8 @@ git push -u origin HEAD
    ```bash
    cd ~/.agents && git pull --ff-only origin main
    ```
-3. **When onboarding a new machine**, clone the repo:
+3. **When onboarding a new machine**, clone the repo (`hummbl-io/agents` is internal — fleet members only):
    ```bash
-   # hummbl-io/agents is an internal repo — fleet members only
    git clone https://github.com/hummbl-io/agents.git ~/.agents
    ```
 4. **Quarterly**, audit fleet alignment:

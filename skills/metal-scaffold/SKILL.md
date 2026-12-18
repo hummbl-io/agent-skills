@@ -1,6 +1,6 @@
 ---
 name: metal-scaffold
-description: Scaffold a new project in the hummbl-io/metal (internal repo — fleet members only) repo under the correct language directory with build file, test stub, and README
+description: Scaffold a new project in the internal hummbl-io/metal repo under the correct language directory with build file, test stub, and README
 version: 0.1.0
 execution-mode: side_effecting
 argument-hint: "<language> <project-name> [--description <text>]"
@@ -10,7 +10,7 @@ status: candidate
 
 # [metal-scaffold]
 
-Scaffold a new project subdirectory inside the **hummbl-io/metal (internal repo — fleet members only)** repo.
+Scaffold a new project subdirectory inside the **hummbl-io/metal** repo (internal — fleet members only).
 Each language has its own top-level directory; projects live inside their
 language folder. No cross-language build coupling.
 
@@ -98,7 +98,7 @@ for the project. Templates per language:
 - `README.md` — project name, description, build (`zig build`), test (`zig build test`)
 
 **Go** (`go/<project>/`):
-- `go.mod` — `module github.com/hummbl-io/metal/go/<project>` with go version (hummbl-io/metal is internal — fleet members only)
+- `go.mod` — `module github.com/hummbl-io/metal/go/<project>` with go version
 - `main.go` — minimal `package main; func main() {}`
 - `main_test.go` — `func TestBasic(t *testing.T) {}` stub
 - `README.md` — project name, description, build (`go build`), test (`go test`)
