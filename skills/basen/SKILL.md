@@ -102,7 +102,7 @@ Preferred path: call basen-mcp tools
 
 If basen-mcp is NOT registered in `.mcp.json` (current state as of 2026-05-14):
 - Fallback A: try base120-mcp (external TS server, when wired) — `mcp__base120__*` tools
-- Fallback B: read canonical JSON registry directly: `skills/base120-infrastructure/registry/base120_registry.json` (repo-root-relative in `hummbl-io/agents`; that root is `~/.agents` on agent-node and Delta). The previously documented `PROJECTS/.agents/cognition/data/base120_registry.json` does not resolve — verified missing 2026-09-20 — which silently pushed callers to the 22-model Fallback C.
+- Fallback B: read canonical JSON registry directly: `skills/base120-infrastructure/registry/base120_registry.json` (repo-root-relative in `hummbl-io/agents` (internal repo — fleet members only); that root is `~/.agents` on agent-node and Delta). The previously documented `PROJECTS/.agents/cognition/data/base120_registry.json` does not resolve — verified missing 2026-09-20 — which silently pushed callers to the 22-model Fallback C.
 - Fallback C: built-in reference table (see `[base120]` skill's quick reference)
 
 Tag results explicitly:

@@ -75,7 +75,7 @@ pip install -e ".[tui]"
 
 ## Package
 
-- **Repo**: `hummbl-io/hummbl-dashboard`
+- **Repo**: `hummbl-io/hummbl-dashboard` (internal repo — fleet members only)
 - **Path**: `src/hummbl_dashboard/tui/`
 - **Dependencies**: textual, rich
 

@@ -207,6 +207,8 @@ body: {
 }
 ```
 
+The example `repo` above, `hummbl-io/hummbl-governance`, is an internal repo — fleet members only.
+
 ## Invocation
 
 ### Manual (operator-directed)

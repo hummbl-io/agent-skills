@@ -1,6 +1,6 @@
 ---
 name: metal-scaffold
-description: Scaffold a new project in the hummbl-io/metal repo under the correct language directory with build file, test stub, and README
+description: Scaffold a new project in the internal hummbl-io/metal repo under the correct language directory with build file, test stub, and README
 version: 0.1.0
 execution-mode: side_effecting
 argument-hint: "<language> <project-name> [--description <text>]"
@@ -10,7 +10,7 @@ status: candidate
 
 # [metal-scaffold]
 
-Scaffold a new project subdirectory inside the **hummbl-io/metal** repo.
+Scaffold a new project subdirectory inside the **hummbl-io/metal** repo (internal — fleet members only).
 Each language has its own top-level directory; projects live inside their
 language folder. No cross-language build coupling.
 
@@ -55,7 +55,7 @@ Message: [skill=metal-scaffold] [mode=side_effecting] [args_hash=<sha256>] [sess
    with `find $PROJECTS_DIR -maxdepth 2 -name AGENTS.md -path "*/metal/*"`)
 2. Verify `<lang>/` exists in the metal repo root
 3. Verify `<lang>/<project-name>/` does NOT already exist
-4. If the repo is not cloned, clone it: `gh repo clone hummbl-io/metal`
+4. If the repo is not cloned, clone it: `gh repo clone hummbl-io/metal` (internal repo — fleet members only)
 
 #### 2. Create Project Directory
 

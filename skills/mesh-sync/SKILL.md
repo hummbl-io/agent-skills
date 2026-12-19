@@ -1,6 +1,6 @@
 ---
 name: mesh-sync
-description: Sync .agents/ content across the fleet via hummbl-io/agents GitHub remote. Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach.
+description: Sync .agents/ content across the fleet via the internal hummbl-io/agents GitHub remote (fleet members only). Git-based — push from any machine, pull on any machine. Replaces the old tar-over-ssh approach.
 version: 0.3.1
 execution-mode: side_effecting
 argument-hint: "[--status|--check]  # read-only Git alignment; mutations use explicitly authorized Git commands"
@@ -50,7 +50,7 @@ git push -u origin HEAD
 
 ## Canonical Source
 
-**`hummbl-io/agents`** (private GitHub repo) is the canonical source for `.agents/` content across the fleet. Machines pull clean, fast-forward updates from `main`; changes are proposed on scoped branches and land through reviewed pull requests, never direct pushes to `main`.
+**`hummbl-io/agents`** (internal repo — fleet members only; private GitHub repo) is the canonical source for `.agents/` content across the fleet. Machines pull clean, fast-forward updates from `main`; changes are proposed on scoped branches and land through reviewed pull requests, never direct pushes to `main`.
 
 | Machine | .agents path | Remote | Branch |
 |---------|-------------|--------|--------|
@@ -109,7 +109,7 @@ git push -u origin HEAD
    ```bash
    cd ~/.agents && git pull --ff-only origin main
    ```
-3. **When onboarding a new machine**, clone the repo:
+3. **When onboarding a new machine**, clone the repo (`hummbl-io/agents` is internal — fleet members only):
    ```bash
    git clone https://github.com/hummbl-io/agents.git ~/.agents
    ```
@@ -161,12 +161,12 @@ as a routine sync operation.
 - **No SSH required** — git over HTTPS with `gh` auth. Works from any machine with `gh` CLI authenticated.
 - **No tar-over-ssh** — the old `mesh-sync.sh` script used tar-over-ssh to agent-node. This is deprecated. Git is the sync mechanism now.
 - **Runtime state is machine-local** — `goal-harness/state/`, `goal-harness/seeds/`, and `*.lock` are gitignored. They will not sync and will not conflict.
-- **`~/bin/` scripts are NOT synced via this repo** — `bus-global.py` and other bin scripts are tracked in `hummbl-io/apex-nexus` under `hosts/<machine>/bin/`. Update them there and deploy manually.
+- **`~/bin/` scripts are NOT synced via this repo** — `bus-global.py` and other bin scripts are tracked in `hummbl-io/apex-nexus` (internal repo — fleet members only) under `hosts/<machine>/bin/`. Update them there and deploy manually.
 - **Push before posting bus instructions** — when posting deploy instructions to the bus, always push first so the commit hash is available for verification.
 
 ## Migration from old mesh-sync
 
-The old `mesh-sync.sh` script (v0.1.0) used tar-over-ssh from agent-node as source of truth. The new approach (v0.3.0) uses reviewed GitHub pull-request updates to `hummbl-io/agents`. Key differences:
+The old `mesh-sync.sh` script (v0.1.0) used tar-over-ssh from agent-node as source of truth. The new approach (v0.3.0) uses reviewed GitHub pull-request updates to `hummbl-io/agents` (internal repo — fleet members only). Key differences:
 - Source of truth: GitHub repo (not a single machine)
 - Sync method: git (not tar-over-ssh)
 - Works from: any machine (not just Workstation)
