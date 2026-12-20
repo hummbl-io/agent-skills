@@ -6,7 +6,8 @@ Compatible with **Cursor, Claude Code, Antigravity CLI, OpenCode, and Codex**.
 
 ## Quick Install
 
-Start with one skill in one project. The Bash example below uses Base120.
+Use this recipe only for a self-contained skill like Base120. It copies one
+directory and checks for `SKILL.md`. It cannot resolve sibling dependencies.
 From the project root, clone the catalog into a temporary directory outside
 your agent's skill directories. Keep the same shell open for both steps.
 
@@ -43,8 +44,13 @@ Claude Code installation across projects, use `root="$HOME/.claude/skills"`.
 
 The second `mkdir` stops if the destination exists. The archive copies the
 selected directory from the recorded commit, including its references and
-scripts. To choose another skill, replace `base120` in both steps. Run examples
-below that use `skills/...` paths from the catalog checkout.
+scripts. Before substituting another skill for `base120` in both steps, verify
+that all required files are inside its directory. For example, some NVFLARE
+skills reference `../nvflare-shared/references/`. If a required file is missing,
+stop and choose a self-contained skill. A successful copy alone does not
+confirm that the skill can run.
+
+Run examples below that use `skills/...` paths from the catalog checkout.
 
 ## Official Base120 skill
 
