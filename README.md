@@ -6,15 +6,51 @@ Compatible with **Cursor, Claude Code, Antigravity CLI, OpenCode, and Codex**.
 
 ## Quick Install
 
-### Install for Claude Code (~/.claude/skills)
+Use this recipe only for a self-contained skill like Base120. It copies one
+directory and checks for `SKILL.md`. It cannot resolve sibling dependencies.
+From the project root, clone the catalog into a temporary directory outside
+your agent's skill directories. Keep the same shell open for both steps.
+
 ```bash
-git clone https://github.com/hummbl-io/agent-skills.git ~/.claude/skills/hummbl
+review=$(mktemp -d) &&
+  git clone --depth 1 https://github.com/hummbl-io/agent-skills.git "$review" &&
+  revision=$(git -C "$review" rev-parse HEAD) &&
+  git -C "$review" ls-tree -r --name-only "$revision" -- skills/base120 &&
+  git -C "$review" show "$revision:skills/base120/SKILL.md"
 ```
 
-### Install for Cursor (.cursor/skills)
+**Review before installing.** Inspect the instructions, referenced files and
+scripts in `$review/skills/base120`. Check what commands the skill asks to run,
+what data it reads and where it sends data. Stop if dependencies are missing
+or permissions exceed the task. Review any updates before replacing a copy.
+
+Choose one project directory for `root` below. Use `.claude/skills` for Claude
+Code, `.cursor/skills` for Cursor or `.agents/skills` for Codex. For a personal
+Claude Code installation across projects, use `root="$HOME/.claude/skills"`.
+
 ```bash
-git clone https://github.com/hummbl-io/agent-skills.git .cursor/skills/hummbl
+(
+  set -euo pipefail
+  root=.claude/skills
+  : "${review:?Run the review step first}" "${revision:?Missing revision}"
+  git -C "$review" cat-file -e "$revision:skills/base120/SKILL.md"
+  mkdir -p "$root"
+  mkdir "$root/base120"
+  git -C "$review" archive "$revision:skills/base120" | tar -x -C "$root/base120"
+  test -f "$root/base120/SKILL.md"
+  printf 'Installed base120 from %s\n' "$revision"
+)
 ```
+
+The second `mkdir` stops if the destination exists. The archive copies the
+selected directory from the recorded commit, including its references and
+scripts. Before substituting another skill for `base120` in both steps, verify
+that all required files are inside its directory. For example, some NVFLARE
+skills reference `../nvflare-shared/references/`. If a required file is missing,
+stop and choose a self-contained skill. A successful copy alone does not
+confirm that the skill can run.
+
+Run examples below that use `skills/...` paths from the catalog checkout.
 
 ## Official Base120 skill
 
