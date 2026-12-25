@@ -134,8 +134,8 @@ Survey the named role patterns:
 - `[apex]` — Strategic assessor pattern ("assess, plan, delegate — does not
   execute directly")
 - `[nexus]` — Knowledge keeper pattern ("canonical-surface scanner")
-- `[thoth]` — Scribe/historian pattern ("Scribe of the Gods, Weigher of
-  Knowledge")
+- `[end-session]` / `[handoff]` — Session closeout & continuity pattern
+  ("disciplined session closeout and structured handoff")
 - `[pet]` — Companion pattern (companion-relation axis profile)
 
 **Reflection questions:**
