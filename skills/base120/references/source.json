@@ -22,8 +22,8 @@
     {
       "upstream_path": "pyproject.toml",
       "bundle_path": "references/pyproject.toml",
-      "git_blob_sha1": "202f7ef49a5d595916761edbaab4c9a5add91552",
-      "sha256": "26c54d30f22fb36fe30c7eaadf4c982a0c25d29b425fc20761ebd9dca913cb32",
+      "git_blob_sha1": "2d1a806520b7b2c9114283e56f291445f979caff",
+      "sha256": "90a90ae4a408c07ad1918d043687692e4c5ffd112561ce347715d0461f0fbbdb",
       "url": "https://github.com/hummbl-io/base120/blob/8900d4d229da82974e9cca4dd1537d62b27c699a/pyproject.toml"
     },
     {

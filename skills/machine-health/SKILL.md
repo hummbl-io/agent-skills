@@ -3,7 +3,7 @@ name: machine-health
 description: Verify local and fleet health with layered SSH, Tailscale route, Docker, resource, and compare-only repository checks.
 version: 1.1.1
 execution-mode: advisory
-argument-hint: "[workstation|huxley|remote-node|all] [--include-dormant-remote-node] [--post-docker-update]"
+argument-hint: "[workstation|secondary-macos|remote-node|all] [--include-dormant-remote-node] [--post-docker-update]"
 category: fleet-ops
 status: tested
 providers:
@@ -19,7 +19,7 @@ Produce evidence for each layer. Do not reduce DNS, TCP, SSH negotiation, authen
 | Machine | Alias | Observed Tailscale IP | Role |
 |---|---|---|---|
 | Workstation | `workstation` | `[REDACTED_NODE_IP]` | Primary Windows/GPU host and canonical bus |
-| Huxley | `huxley` | `[REDACTED_NODE_IP]` | Secondary macOS host; may sleep |
+| Secondary macOS | `secondary-macos` | `[REDACTED_NODE_IP]` | Secondary macOS host; may sleep |
 | remote-node | `mini` / `remote-node` | `[REDACTED_NODE_IP]` (last observed; off tailnet 2026-09-20) | Dormant/receive-only service host; never bus authority |
 
 Treat IPs as observed values. Prefer the current `tailscale status` mapping and report drift.
@@ -104,7 +104,7 @@ function Test-FleetSsh {
     [pscustomobject]@{Alias=$Alias; Target=$hostName; User=$userName; State=$state; Detail=$detail}
 }
 
-Test-FleetSsh huxley
+Test-FleetSsh secondary-macos
 # Re-entry only:
 Test-FleetSsh mini
 ```

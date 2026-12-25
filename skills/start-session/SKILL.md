@@ -380,7 +380,7 @@ Posts `SESSION_START` to the bus, then renders a bounded summary.
 > # Windows PowerShell
 > $env:MACHINE_ID; hostname
 > ```
-> Map the raw hostname to a canonical host tag (`workstation`, `delta`, `huxley`,
+> Map the raw hostname to a canonical host tag (`workstation`, `delta`, `macos-host`,
 > `remote-node`, `remote-node`, `unknown`) — these are the only values `bus-global.py
 > _validate_host_tag` accepts. `bus-global.py` derives the same value from
 > `BUS_ORIGIN_MACHINE` env or `socket.gethostname()` and auto-appends

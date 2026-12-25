@@ -33,6 +33,8 @@ providers:
 
 # Base120 Infrastructure
 
+> **Distribution note:** This public skill provides the reference specification and usage patterns for `--base120` script mixins (`base120_mixin.py`, `krineia_mixin.py`, `mtsmu_mixin.py`, `aar_mixin.py`, `hrsi_mixin.py`, `base120_graph.py`, `base120_probe.py`). The Python helper scripts and derived registry JSON are not bundled in this public distribution; for the canonical offline Base120 operator reference (`120` operators + stdlib verifier), use [`skills/base120`](../base120/SKILL.md).
+
 Infrastructure for adding `--base120` cognitive structuring to skill scripts at fleet scale (1000+ skills).
 
 ## Why This Exists

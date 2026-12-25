@@ -108,7 +108,7 @@ Emit a structured block apex can consume directly. Default template:
 
 Scope: <which surfaces scanned, which skipped + why>
 Scan time: <wall-clock>
-Canonical host: Workstation (primary) / Delta and remote-node (active execution hosts) / Huxley (retired) / remote-node (OFF-FLEET 2026-09-17)
+Canonical host: Workstation (primary) / Delta and remote-node (active execution hosts) / secondary macOS host (retired) / remote-node (OFF-FLEET 2026-09-17)
 
 ### Rules in scope
 - <rule-name>.md — <1-line relevance> [SoT: profile|repo]
@@ -281,8 +281,8 @@ The concept of NEXUS was implicit across multiple canonical surfaces (`~/.agents
 
 v0.1.0 was the first cut. v0.2.0 added inventory mode, bounded parallel scanning, receipts, promotion-ripe checks, remote-node dormancy handling, agent-specific memory, and explicit mirror matching. v0.2.1 added resident-agent and scoping-rule cross-references. v0.2.2 reconciles the profile as SoT, replaces dead `hummbl-governance` paths, makes receipts bus-availability-aware, and makes the execution model runtime/context-aware.
 
-v0.2.3 corrects the inventory output template after Huxley retired: Workstation is
-canonical, Delta and remote-node are active execution hosts, Huxley is retired, and
+v0.2.3 corrects the inventory output template after the secondary macOS host retired: Workstation is
+canonical, Delta and remote-node are active execution hosts, the secondary macOS host is retired, and
 remote-node remains offline indefinitely. The scan contract is unchanged.
 
 v0.2.4 (2026-09-18) adds verification steps after an inventory scan overreported

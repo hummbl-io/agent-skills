@@ -20,7 +20,7 @@ Hardware and software inventory across all machines with diff capability to spot
 ## Execution
 1. Parse `$ARGUMENTS` for `--machine` (default: `local`) and `--diff-since` (optional date)
    Resolve fleet roles from `~/.agents/rules/machine-roster.md` and
-   `~/.agents/ROSTER.md`. `all` means active hosts only: Huxley is retired,
+   `~/.agents/ROSTER.md`. `all` means active hosts only: retired hosts are skipped,
    remote-node is dormant and requires a separately approved re-entry lane.
 2. Collect inventory for specified machines:
    - **Hardware**: CPU (model, cores), RAM (total, available), GPU (model, VRAM), disk (total, free), OS version

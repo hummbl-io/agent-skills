@@ -9,7 +9,7 @@
   "files": [
     {
       "path": "SKILL.md",
-      "sha256": "73766a8976f4233143ab06692dcc38e6549a73f81bf347956d0995393e839a9b"
+      "sha256": "ab90e8975878b4dbf7f1c2e7b780120cc259464bd325e1970a0b4a0728385587"
     },
     {
       "path": "hummbl.skill.json",
@@ -29,7 +29,7 @@
     },
     {
       "path": "references/pyproject.toml",
-      "sha256": "26c54d30f22fb36fe30c7eaadf4c982a0c25d29b425fc20761ebd9dca913cb32"
+      "sha256": "90a90ae4a408c07ad1918d043687692e4c5ffd112561ce347715d0461f0fbbdb"
     },
     {
       "path": "references/LICENSE",
@@ -49,7 +49,7 @@
     },
     {
       "path": "references/source.json",
-      "sha256": "95a81682e9de3fa9096703c84afeee9f4b42d0cbe24334372d5fa58e8252b376"
+      "sha256": "c1d69378d38cce6680261abe87ab8e2ceaf806cfedba68d4d0f77e1fe454fecb"
     }
   ]
 }

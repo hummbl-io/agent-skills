@@ -64,7 +64,7 @@ If unexpected WIP exists: stash or commit before proceeding. Never build on anot
 - No Ollama on MBP (CPU constraint)
 - Never compromise security or data integrity
 - Ship the simplest thing that works — avoid the infrastructure loop
-- **Remote destructive ops**: Before `sed -i`, `rm`, or any mutating command on a remote host's profile/config, run the read-only equivalent first (e.g. `grep` the target line, `ls` the file, `cat` the content). Verify what you're about to mutate. Never sed-delete without confirming the line exists and is what you think it is. (Origin: 2026-05-13 — nuked GH_TOKEN from huxley .zshrc with sed -i before verifying it was safely stored elsewhere)
+- **Remote destructive ops**: Before `sed -i`, `rm`, or any mutating command on a remote host's profile/config, run the read-only equivalent first (e.g. `grep` the target line, `ls` the file, `cat` the content). Verify what you're about to mutate. Never sed-delete without confirming the line exists and is what you think it is. (Origin: 2026-05-13 — accidentally deleted a token from a remote macOS host's `.zshrc` with `sed -i` before verifying backup)
 
 ## Output Contract
 End every session with:

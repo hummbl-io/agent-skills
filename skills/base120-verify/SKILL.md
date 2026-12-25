@@ -1,7 +1,7 @@
 ---
 name: base120-verify
 description: Grade Base120 alignment reports as draft or receipt using artifact evidence fields — rejected-set log, teeth field, external trace — never self-report.
-version: 0.1.0
+version: 0.1.1
 execution-mode: advisory
 argument-hint: '<base120 report or framed problem to grade>'
 triggers:
@@ -16,9 +16,9 @@ chains:
   - evidence-grade
   - aar
 base120:
-  - base120-evidence-002
-  - base120-inversion-018
-  - base120-feedback-003
+  - RE17: Versioning & Diff
+  - IN18: Kill-Criteria & Stop Rules
+  - RE2: Feedback Loops
 status: candidate
 category: reasoning
 ---
@@ -29,7 +29,7 @@ Grades a Base120 application by inspecting its artifact, not its author's self-r
 
 ## Workflow
 
-1. **DECLARE** — capture the frame, the owned observer, and the provenance tag (`[DERIVED]` / `[IMPORTED]`). Self-reported confidence is capped at 0.5 when no external artifact was touched.
+1. **DECLARE** — capture the frame, the owned observer, and the provenance tag (`[DERIVED]` / `[IMPORTED]`). Self-reported confidence is capped at 0.5 when no external artifact was touched. Record the Base120 registry version and content hash when operator definitions are cited (check against `skills/base120/references/operators.json` verified via `skills/base120/scripts/verify_reference.py`, or a serving surface verified against it).
 2. **TEST** — the report MUST carry a rejected-set log: operators considered and not run, with one-line reasons. Reasons should be ragged (fit, overlap, coin-flip). A rejected set that uniformly points at the conclusion is fabricated suspicion — count it against, not for.
 3. **GATE** — the frame MUST name a teeth field: one observation that would kill it, checkable within the review horizon. "Dies if cosmology changes" is decoration, not teeth.
 4. **STAMP** — the verdict is derived, never chosen:
@@ -48,7 +48,9 @@ Grades a Base120 application by inspecting its artifact, not its author's self-r
 - MUST NOT self-stamp receipt without an external trace — same-entity write-and-stamp is a variety violation by construction.
 - MUST NOT choose the verdict word; the stamp is derived from the fields, not asserted by the author.
 - MUST NOT let the audited agent own its audit trigger or sampling rate — author-initiated audits do not count as audits.
-- MUST NOT paraphrase Base120 operator definitions — exact text from the MCP server or "unable to verify".
+- MUST NOT paraphrase Base120 operator definitions — use exact text from the pinned canonical reference (`skills/base120/references/operators.json`) or a verified serving surface, or say "unable to verify".
+- MUST distinguish an exact registry definition from an inference, analogy, dependency, or proposed application. An analogy does not establish a mathematical dependency or proof.
+- MUST NOT stamp a report `receipt` solely because several agents agree; require the external trace specified above.
 - SHOULD treat a protocol change that loosens a gate under which the change itself would fail as rejected — no voting to lower the bar that stops you.
 
 ## Examples
