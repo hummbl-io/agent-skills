@@ -77,7 +77,7 @@ SURFACE: rules-index.md
 
 SURFACE: AGENTS.md §1.2
   DRIFT: 1 task status mismatch
-    - FounderMode-SpokeHeartbeat: doc says "Disabled", Task Scheduler says "Ready"
+    - Fleet-SpokeHeartbeat: doc says "Disabled", Task Scheduler says "Ready"
   OK: 5 other tasks match
 
 SUMMARY

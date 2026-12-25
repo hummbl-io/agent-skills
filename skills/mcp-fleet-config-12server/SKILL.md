@@ -102,7 +102,7 @@ and performs automated health checks.
     },
     "filesystem": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/reuben"]
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/workspace"]
     },
     "memory": {
       "command": "npx",

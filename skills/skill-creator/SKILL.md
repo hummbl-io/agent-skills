@@ -193,7 +193,7 @@ For each test case, spawn two subagents in the same turn — one with the skill,
 
 ```
 Before writing any file, scan the content for these sensitive data patterns:
-- Internal hostnames: hummbl-vps, workstation, remote-node, remote-node, remote-node, tail093e19, tail16e16c, ts.net
+- Internal hostnames and tailnet domains: private hostnames, VPS names, and tailnet suffixes (*.ts.net)
 - Tailscale IPs: 100.x.x.x
 - Token patterns: gho_, sk-or-v1, sk-ant-, DASHBOARD_TOKEN, BUS_TOKEN
 - Internal port numbers in context (e.g., :18790, :8080 with hostnames)

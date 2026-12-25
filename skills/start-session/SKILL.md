@@ -241,7 +241,7 @@ On Windows PowerShell:
 python $HOME/bin/bus-global.py cogstate --json
 ```
 
-This reads from the live hummbl-vps bridge (with mirror fallback) and resolves
+This reads from the live remote bus bridge (with mirror fallback) and resolves
 the operator's current cogstate from today's HRSI_CHECKIN, SESSION_START, or
 HYPERFOCUS transition posts. Any agent on any machine can run this at any time —
 not just start-session.
@@ -255,7 +255,7 @@ Pass `--explicit <STATE>` when the current invocation declares Cogstate. The res
 
 > **Architecture note**: `bus-global.py cogstate` is the fleet-wide cogstate query.
 > It reads from the live bridge, not stale local files. The prior approach (reading
-> a local TSV) broke when the bus moved to remote-first (hummbl-vps bridge) — local
+> a local TSV) broke when the bus moved to remote-first (remote bus bridge) — local
 > mirrors go stale between syncs and miss same-day posts. (Bug origin: 2026-08-15,
 > resolver returned `NOT_DECLARED` despite a same-day HRSI_CHECKIN because it read a
 > stale local TSV.)
@@ -673,5 +673,5 @@ non-atomic and does not replace worktree coordination or establish session liven
 | Env var | Default | Purpose |
 |---------|---------|---------|
 | `BUS_AGENT_ID` | (none) | Canonical bus identity to post as (`claude-code`, `codex`, `devin`, `agy`, `gemini`, `opencode`, `hermes`, `kai`, `pi`, `grok-build`). `--agent` overrides it; legacy `DEVIN_AGENT_ID` is honoured. No default — unresolved identity refuses to post. |
-| `BUS_ORIGIN_MACHINE` / `MACHINE_ID` | hostname | Canonical `host=` value for the SKILL_INVOKE and SESSION_START posts (`workstation`, `delta`, `huxley`, `remote-node`, `remote-node`, `remote-node`, `hummbl-vps`, `unknown`). |
+| `BUS_ORIGIN_MACHINE` / `MACHINE_ID` | hostname | Canonical `host=` value for the SKILL_INVOKE and SESSION_START posts (configured host name or `unknown`). |
 | `START_SESSION_FILE_RECENCY_MINUTES` | `30` | Files modified within this many minutes of "now" are classified as "recent" (possibly active work). Files older are "stale" (inherited). Set to `5` for fast-iteration workflows, `60` for long-running agents. |

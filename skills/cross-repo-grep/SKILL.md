@@ -55,7 +55,7 @@ Searched: 15 repos | Pattern: circuit_breaker
   tests/test_circuit_breaker.py:5: from hummbl_governance import circuit_breaker
   ...
 
-## foundermode-app (0 matches)
+## example-app (0 matches)
 
 Summary: 15 matches across 2/15 repos
 ------------------------------------------------------------

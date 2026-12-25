@@ -39,7 +39,7 @@ be reached through WSL with the full Windows-mounted path (WSL's `~` resolves
 to the Linux home, not `~/`):
 
 ```bash
-ssh -o ConnectTimeout=10 workstation "wsl bash /mnt/c/Users/Owner/.agents/scripts/mesh-audit.sh --status"
+ssh -o ConnectTimeout=10 workstation 'wsl bash "/mnt/c/Users/<username>/.agents/scripts/mesh-audit.sh" --status'
 ```
 
 `ssh workstation "bash ~/.agents/scripts/mesh-audit.sh"` does not work for the same

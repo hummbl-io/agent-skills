@@ -32,7 +32,7 @@ Codified failure mode: `rules/skill-quality.md` § PR body must accurately enume
 
 Host defaults:
 - `github` — uses `gh api repos/<owner>/<repo>/pulls/<n>/files`
-- `workstation` (default for `HUMMBL/*` repos) — uses `https://workstation.tail093e19.ts.net/api/v1/repos/<owner>/<repo>/pulls/<n>/files` with `$GITEA_TOKEN`
+- `workstation` (default for internal repos) — uses `${GITEA_BASE_URL}/api/v1/repos/<owner>/<repo>/pulls/<n>/files` with `$GITEA_TOKEN`
 - `gitea-other` — explicit base URL via `$GITEA_BASE_URL`
 
 Tool routing (per `runbooks/tea-gitea-operations.md`): prefer `tea` for interactive PR inspection; use HTTPS API for scripted/CI evidence paths.
@@ -52,7 +52,7 @@ Fallback: curl API (below) if `tea` hangs or output is ambiguous. Use API for sp
 **Gitea (Workstation)**:
 ```bash
 curl -s -H "Authorization: token $GITEA_TOKEN" \
-  "https://workstation.tail093e19.ts.net/api/v1/repos/<owner>/<repo>/pulls/<n>/files?limit=50" \
+  "${GITEA_BASE_URL}/api/v1/repos/<owner>/<repo>/pulls/<n>/files?limit=50" \
   -o /tmp/pr-files.json
 ```
 
@@ -66,7 +66,7 @@ gh api repos/<owner>/<repo>/pulls/<n>/files --paginate > /tmp/pr-files.json
 ```bash
 # Gitea
 curl -s -H "Authorization: token $GITEA_TOKEN" \
-  "https://workstation.tail093e19.ts.net/api/v1/repos/<owner>/<repo>/pulls/<n>" \
+  "${GITEA_BASE_URL}/api/v1/repos/<owner>/<repo>/pulls/<n>" \
   -o /tmp/pr-meta.json
 # GitHub
 gh pr view <n> --json title,body > /tmp/pr-meta.json

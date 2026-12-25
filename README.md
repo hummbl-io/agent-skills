@@ -1,6 +1,6 @@
 # HUMMBL Universal Agent Skills (v1.0.0)
 
-A curated, open-source library of **1,282 AI agent skills** (1,062 universal + 220 fleet operations), workflows, evaluation harnesses, and cognitive tools.
+A curated, open-source library of **1,281 AI agent skills** (1,061 universal + 220 fleet operations), workflows, evaluation harnesses, and cognitive tools.
 
 Compatible with **Cursor, Claude Code, Antigravity CLI, OpenCode, and Codex**.
 
@@ -77,11 +77,11 @@ service-specific MCP adapters. Each entry includes its source and maturity
 boundary. It also identifies the Node Base120 technical canary and its release
 hold. The official skill above retains its own versioned offline snapshot.
 
-## Skills Catalog (1282 Total)
+## Skills Catalog (1281 Total)
 
 This catalog is generated from each skill's `SKILL.md` frontmatter by `scripts/build_catalog.py`. Regenerate with `python scripts/build_catalog.py` after adding or editing skills.
 
-### Universal skills (1062)
+### Universal skills (1061)
 
 Skills marked † contain references to the `~/.agents` runtime path in their `SKILL.md`; they are published for reference but assume the HUMMBL runtime environment.
 
@@ -586,7 +586,6 @@ Skills marked † contain references to the `~/.agents` runtime path in their `S
 | [`interpro-database`](skills/interpro-database/SKILL.md) | HUMMBL | Apache-2.0 | Identify domains, families, and sites in proteins; find all proteins in a family or sharing a domain; explore species distribution for a domain; annotate genomes with protein families and GO terms. InterPro combines 14 databases (e.g., Pfam, CDD) into one searchable resource. InterPro-N significantly expands annotation and sequence coverage with deep learning. Includes domain architecture (IDA) search. |
 | [`investor-update`](skills/investor-update/SKILL.md) | HUMMBL | Apache-2.0 | Draft monthly investor/stakeholder update from metrics, milestones, and roadmap. |
 | [`invoice-generate`](skills/invoice-generate/SKILL.md) | HUMMBL | Apache-2.0 | Generate invoice from hours, rate, and client details with sequence tracking. |
-| [`ip-valuation`](skills/ip-valuation/SKILL.md) † | HUMMBL | Apache-2.0 | Find all IP assets (repositories, packages, domains) and rank them by estimated market value. |
 | [`isaac-mission-control-showcase`](skills/isaac-mission-control-showcase/SKILL.md) | NVIDIA Isaac Team <info@nvidia.com> | CC-BY-4.0 AND Apache-2.0 | Run and validate an end-to-end Mission Control showcase with a locally installed Isaac Sim launched in its GUI window, driven through the isaac-sim-remote Python server, with Nova Carter SIL. Use for demos, showcase replays, Mission Control driving a simulated robot, or diagnosing the integrated small-warehouse scenario. Detect existing Isaac Sim installations without modifying them, automatically select a usable runtime without prompting whenever compatibility can be confirmed, and delegate requested installation or version changes to isaac-sim-installation. Defaults to a canonical Isaac 6.1 warehouse and deterministic circular route when the user does not specify another scenario. |
 | [`iso-crosswalk`](skills/iso-crosswalk/SKILL.md) | HUMMBL | Apache-2.0 | Cross-reference controls across ISO 27001, ISO 42001, NIST CSF, SOC 2 |
 | [`jaspar-database`](skills/jaspar-database/SKILL.md) | HUMMBL | Apache-2.0 | Query the JASPAR database for Transcription Factor (TF) binding profiles. Use when retrieving Position Frequency Matrices (PFMs) or Position Weight Matrices (PWMs) for specific TFs, resolving gene symbols to JASPAR Matrix IDs, or getting TF metadata. Supports multiple output formats (MEME, TRANSFAC, PFM, JASPAR, YAML). |

@@ -130,7 +130,7 @@ if ($routeEvidence -match 'direct connection not established|via DERP') {
 If remote-node SSH is `SSH_OK`, collect a reciprocal sample:
 
 ```powershell
-ssh -o ConnectTimeout=10 mini 'tailscale ping --c 10 workstation.tail16e16c.ts.net'
+ssh -o ConnectTimeout=10 mini 'tailscale ping --c 10 <workstation>.<tailnet>.ts.net'
 ```
 
 Report each direction separately. A DERP route is degraded but does not mean SSH authentication failed. If direct routing returns after bilateral pings, report the transition as observed; do not claim the pings caused it.
@@ -181,7 +181,7 @@ This section requires the approved re-entry flag. The checked-out repositories a
 
 ```bash
 for repo in \
-  /Users/Shared/hummbl-io/hummbl-governance \
+  $SHARED_ROOT/hummbl-io/hummbl-governance \
   $REMOTE_HOST/hummbl-governance \
   $REMOTE_HOST/workspace/hummbl-governance
 do
