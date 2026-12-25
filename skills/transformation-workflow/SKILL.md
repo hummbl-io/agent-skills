@@ -1,6 +1,6 @@
 ---
 name: transformation-workflow
-description: Practical application guide for HUMMBL's 6 transformations (Perspective, Inversion, Composition, Decomposition, Recursion, Meta-Systems). Includes when to use each transformation, combination patterns, analysis templates, output formats, real-world examples, and common pitfalls. Essential for applying mental models effectively in problem-solving and analysis.
+description: Practical application guide for HUMMBL's 6 transformations (Perspective, Inversion, Composition, Decomposition, Recursion, Systems). Includes when to use each transformation, combination patterns, analysis templates, output formats, real-world examples, and common pitfalls. Essential for applying mental models effectively in problem-solving and analysis.
 version: 0.1.0
 execution-mode: advisory
 category: hummbl-research
@@ -20,7 +20,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 3. **Composition (CO):** Combine parts into wholes
 4. **Decomposition (DE):** Break wholes into components
 5. **Recursion (RE):** Iterate, feedback, self-reference
-6. **Meta-Systems (SY):** Coordinate systems-of-systems
+6. **Systems (SY):** Coordinate systems-of-systems
 
 ## When to Use Each Transformation
 
@@ -134,7 +134,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 - Iterative development
 - Feedback management
 
-### Meta-Systems (SY) - Use When:
+### Systems (SY) - Use When:
 
 **Problem Indicators:**
 - ✅ Strategic decision needed
@@ -461,7 +461,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 - **Iteration:** Weekly releases, measure NPS, improve top complaint
 - **Output:** Strategy to amplify virtuous, break vicious cycles
 
-### Workflow 6: Meta-Systems Strategy
+### Workflow 6: Systems Strategy
 
 **Input:** Strategic question or complex system
 
@@ -484,7 +484,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 
 **Output Format:**
 ```markdown
-## Meta-Systems Strategy
+## Systems Strategy
 
 **Strategic Question:** [Question]
 
@@ -553,7 +553,7 @@ The 6 HUMMBL transformations represent different cognitive operations:
 **Steps:**
 1. **Perspective:** Frame the situation
 2. **Inversion:** Challenge assumptions
-3. **Meta-Systems:** Strategic synthesis
+3. **Systems:** Strategic synthesis
 
 **Example:** Business model pivot
 - P: Current model's perspective, customer viewpoint
@@ -671,7 +671,7 @@ START: What's your primary need?
 │  → Then consider: SY (systemic) or DE (analyze loops)
 
 └─ "Strategic/systemic decision"
-   → Use META-SYSTEMS (SY)
+   → Use SYSTEMS (SY)
    → Then consider: P (perspectives) + IN (challenge)
 ```
 

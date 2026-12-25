@@ -396,7 +396,7 @@ The user may pick any ARCANA archetype available as a subagent profile (see the 
 
 Common additions for peer review:
 - **bostrom**: existential risk, superintelligence, the control problem (for AI safety work)
-- **schmitt**: friend/enemy, the exception, sovereignty (for political/governance work)
+- **schmitt**: friend/enemy, the exception, constitutional authority (for political/governance work)
 - **foucault**: power/knowledge, discourse, discipline (for institutional work)
 - **habermas**: communicative rationality, the public sphere (for deliberative work)
 - **nietzsche**: genealogy, will to power, ressentiment (for moral/ethical work)
