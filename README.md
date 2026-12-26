@@ -1,6 +1,6 @@
 # HUMMBL Universal Agent Skills (v1.0.0)
 
-A curated, open-source library of **1,279 AI agent skills** (1,059 universal + 220 fleet operations), workflows, evaluation harnesses, and cognitive tools.
+A curated, open-source library of **1,278 AI agent skills** (1,058 universal + 220 fleet operations), workflows, evaluation harnesses, and cognitive tools.
 
 Compatible with **Cursor, Claude Code, Antigravity CLI, OpenCode, and Codex**.
 
@@ -77,11 +77,11 @@ service-specific MCP adapters. Each entry includes its source and maturity
 boundary. It also identifies the Node Base120 technical canary and its release
 hold. The official skill above retains its own versioned offline snapshot.
 
-## Skills Catalog (1279 Total)
+## Skills Catalog (1278 Total)
 
 This catalog is generated from each skill's `SKILL.md` frontmatter by `scripts/build_catalog.py`. Regenerate with `python scripts/build_catalog.py` after adding or editing skills.
 
-### Universal skills (1059)
+### Universal skills (1058)
 
 Skills marked † contain references to the `~/.agents` runtime path in their `SKILL.md`; they are published for reference but assume the HUMMBL runtime environment.
 
@@ -322,7 +322,6 @@ Skills marked † contain references to the `~/.agents` runtime path in their `S
 | [`disaster-recovery`](skills/disaster-recovery/SKILL.md) | Not listed | Apache-2.0 | Define RTO/RPO objectives, design failover procedures, document recovery runbooks, and run DR drills. Use when planning for or testing disaster recovery. Distinct from backup-verify (which checks backup integrity) — this covers full recovery procedures including failover, data restoration, and service migration. |
 | [`discovery-call`](skills/discovery-call/SKILL.md) | Not listed | Apache-2.0 | Pre-call research on prospect with question list, note template, and follow-up draft |
 | [`dns-check`](skills/dns-check/SKILL.md) | Not listed | Apache-2.0 | Verify DNS records (A, AAAA, MX, SPF, DKIM, DMARC, CNAME) and propagation status |
-| [`doc-coauthoring`](skills/doc-coauthoring/SKILL.md) | Anthropic | Not stated by the original author | Guide collaborative writing of docs, proposals, specs, RFCs, or decision docs through context gathering, iterative structure/refinement, and reader testing. |
 | [`doc-harden`](skills/doc-harden/SKILL.md) † | Not listed | Apache-2.0 | Harden research markdown by extracting claims, suggesting evidence grades, and generating verification appendices. |
 | [`doc-self-check`](skills/doc-self-check/SKILL.md) | Not listed | Apache-2.0 | Pre-publish self-check for research docs — contradiction scan, pip-show verification, ledger validate. Run before publishing any doc with quantitative claims, package characterizations, or chain-status assertions. |
 | [`doca-aes-gcm`](skills/doca-aes-gcm/SKILL.md) | NVIDIA <doca-feedback@nvidia.com> | Apache-2.0 | Use this skill when the user is doing hands-on DOCA AES-GCM work on a BlueField DPU or ConnectX NIC — configuring `doca_aes_gcm_task_encrypt` / `_task_decrypt`, querying `doca_aes_gcm_cap_*` for per-key-type (only `DOCA_AES_GCM_KEY_128` / `_256` — AES-192 not supported) and per-task support, sizing plaintext against the max-buf cap, setting source / destination mmap permissions, validating with a NIST GCMVS or RFC 5288 vector, or debugging DOCA_ERROR_* including the security-critical tag-verification-failed outcome on decrypt. Trigger even when the user does not explicitly mention "DOCA AES-GCM" or "AEAD" — typical implicit phrasings: "decrypt completion IO_FAILED", "auth tag isn't verifying", "NOT_PERMITTED on my encrypt buffer", "is AES-192-GCM on this BlueField" (no), or "encrypted record came back tampered". Refuse and route elsewhere for non-GCM AES modes (CBC / CTR / XTS — CPU OpenSSL), key management (KMS / HSM / rotation), SHA (doca-sha), or general AEAD background. |

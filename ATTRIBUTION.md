@@ -119,9 +119,7 @@ Source: [NVIDIA/skills](https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e
 
 ### Copied from Anthropic
 
-**License:** Apache License 2.0 (see `LICENSE.txt` in each skill folder), except
-`doc-coauthoring`. No license was found for that skill in the original
-repository.
+**License:** Apache License 2.0 (see `LICENSE.txt` in each skill folder).
 **Copyright:** Copyright 2026 Anthropic, PBC.
 
 Source: [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) at commit `719bc4d770751e89b8937629f83a2f87bcdef070`.
@@ -129,7 +127,6 @@ Source: [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770
 | Skill | Original | Text |
 |:---|:---|:---|
 | `canvas-design` | [`skills/canvas-design`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/canvas-design) | Differs |
-| `doc-coauthoring` | [`skills/doc-coauthoring`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/doc-coauthoring) | Differs |
 | `internal-comms` | [`skills/internal-comms`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/internal-comms) | Differs |
 | `mcp-builder` | [`skills/mcp-builder`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder) | Differs |
 | `skill-creator` | [`skills/skill-creator`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator) | Differs |

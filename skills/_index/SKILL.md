@@ -5,13 +5,13 @@ version: 0.3.0
 execution-mode: advisory
 ---
 
-# Skill Index (1376 skills)
+# Skill Index (1375 skills)
 
 Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. This file is intentionally exhaustive: every directory with a `SKILL.md` is listed so fleet agents can discover all preserved skills.
 
 ## Inventory
 
-- Total local skills: 1376
+- Total local skills: 1375
 - Source root: `~/.agents/skills`
 - Inclusion rule: one row per immediate child directory containing `SKILL.md` (`_index` excluded -- self-reference)
 - Regenerate: `python _regen_index.py` from `~/.agents/skills`
@@ -361,7 +361,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | disk-check | skills/disk-check/ | advisory | 0.1.0 | Quick system health probe -- disk, memory, running agents, ports. |
 | dispatch | skills/dispatch/ | side_effecting | 0.1.0 | Spawn parallel subagents for decomposable work. |
 | dns-check | skills/dns-check/ | advisory | 0.1.0 | Verify DNS records (A, AAAA, MX, SPF, DKIM, DMARC, CNAME) and propagation status |
-| doc-coauthoring | skills/doc-coauthoring/ | advisory | 0.1.0 | Guide collaborative writing of docs, proposals, specs, RFCs, or decision docs through context gathering, iterative structure/refinement, and reader testing. |
 | doc-drift | skills/doc-drift/ | advisory | 0.1.0 | Detect documentation drift — cross-reference canonical docs (AGENTS.md, rules-index.md, DOTFILE_MAP.md, TOPICS.md) against actual filesystem state. Surfaces stale claims, phantom references, and missing files. |
 | doc-harden | skills/doc-harden/ | side_effecting | 1.1.0 | Harden research markdown by extracting claims, suggesting evidence grades, and generating verification appendices. |
 | doc-self-check | skills/doc-self-check/ | advisory | 0.1.0 | Pre-publish self-check for research docs — contradiction scan, pip-show verification, ledger validate. Run before publishing any doc with quantitative claims, package characterizations, or chain-status assertions. |
