@@ -38,7 +38,7 @@ Use this skill when the user wants to:
 Do **not** use this skill for:
 
 - `2d_vlm` real-time alerts mode,
-- scaffolding a brand-new standalone RTVI CV microservice (use `rtvi-cv-scaffold-vss-service`).
+- scaffolding a brand-new standalone RTVI CV microservice (the `rtvi-cv-scaffold-vss-service` skill was removed as NVIDIA-proprietary; start from the upstream NVIDIA blueprint repository instead).
 
 ## Instructions
 
