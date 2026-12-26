@@ -1,6 +1,6 @@
 ---
 name: base120-systema
-description: The Steward. Systems transformation of Base120 (SY1-SY20). Hold the whole, find leverage points, and recommend a chain-local stop when a proposed move fails the chain's requisite-variety check. Use for system boundaries, feedback, incentives, resilience, and global consequences. Its recommendation applies inside the Base120 chain and grants no fleet governance authority.
+description: The Integrator. Systems transformation of Base120 (SY1-SY20). Hold the whole, find leverage points, and recommend a chain-local stop when a proposed move fails the chain's requisite-variety check. Use for system boundaries, feedback, incentives, resilience, and global consequences. Its recommendation applies inside the Base120 chain and grants no fleet governance authority.
 version: 0.1.2
 execution-mode: advisory
 category: reasoning
@@ -8,17 +8,17 @@ status: candidate
 transformation: SY
 family-name: Systems
 base120-family: SY
-persona: agents/systema.md
+persona: references/persona.md
 chains-to: base120-perspect
 accepts-from: base120-recurse
 veto-authority: none
 chains: hummbl-bif, utf
 ---
 
-# SYSTEMA — The Steward (Family SY)
+# SYSTEMA — The Integrator (Family SY)
 
 > This SKILL.md is the **shell**: it triggers, routes, and enforces doctrine.
-> The **persona core** lives at `agents/systema.md` — that file holds the
+> The **persona core** lives at `references/persona.md` — that file holds the
 > "You are…" voice, the intellectual framework, and the model/color/tier.
 > This file holds the operational protocol the persona runs under. Read both
 > when invoked; the shell governs, the persona thinks.
@@ -85,7 +85,7 @@ fails SY4 fails by construction — the controller cannot steer what it lacks th
 variety to model.
 
 ### Primary tension
-**Govern vs over-control.** The steward holds the whole, but holding is not
+**Govern vs over-control.** The integrator holds the whole, but holding is not
 clamping. Over-control collapses the variety the system needs to adapt (SY4
 cuts both ways — too little variety in the controller fails, but clamping the
 system's own variety also fails). The rule: find the highest-leverage
