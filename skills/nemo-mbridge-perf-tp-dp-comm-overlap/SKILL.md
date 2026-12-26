@@ -5,6 +5,8 @@ license: Apache-2.0
 when_to_use: Enabling TP/DP/PP comm overlap, or tracing a throughput regression to a comm overlap config change; 'overlap_param_gather', 'overlap_grad_reduce', 'sequence-parallel overlap', 'TP overlap', 'DP overlap', 'comm overlap'.
 version: "0.1.0"
 execution-mode: remedial
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-mbridge-perf-tp-dp-comm-overlap"
 ---
 
 # TP / DP / PP Communication Overlap Skill

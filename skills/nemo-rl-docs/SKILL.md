@@ -5,6 +5,8 @@ description: "Documentation conventions for NeMo-RL. Covers docs/index.md update
 when_to_use: Adding or updating documentation; adding a new markdown file; reviewing docstrings; 'docs/index.md', 'docstring format', 'Sphinx', 'where do I add docs', during code review.
 version: "0.1.0"
 execution-mode: remedial
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-rl-docs"
 ---
 
 # Documentation Conventions

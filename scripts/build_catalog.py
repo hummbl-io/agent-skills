@@ -16,6 +16,20 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILLS = os.path.join(ROOT, "skills")
 README = os.path.join(ROOT, "README.md")
+NOT_LISTED = "Not listed"
+
+# Credited in ATTRIBUTION.md, not in the skill itself. The document skills are
+# unmodified copies, so their files must not be edited to add an author.
+CREDITED = {name: "Anthropic" for name in ("docx", "pdf", "pptx", "xlsx")}
+
+
+def author(name, fm):
+    """Never assume HUMMBL wrote a skill that doesn't name its author."""
+    if fm.get("author"):
+        return cell(fm["author"])
+    if name.startswith("aws-"):
+        return "Amazon Web Services"
+    return CREDITED.get(name, NOT_LISTED)
 
 
 def frontmatter(path):
@@ -104,7 +118,7 @@ def collect():
             "dir": name,
             "name": fm.get("name") or name,
             "desc": cell(fm.get("description")) or "—",
-            "author": cell(fm.get("author")) or "HUMMBL",
+            "author": author(name, fm),
             "license": cell(fm.get("license")) or "Apache-2.0",
             "fleet": fm.get("category") == "fleet-ops",
             "internal": "~/.agents" in raw,
@@ -129,7 +143,7 @@ def table(rows):
 def catalog_section(rows):
     universal = [r for r in rows if not r["fleet"]]
     fleet = [r for r in rows if r["fleet"]]
-    upstream = sorted({r["author"] for r in rows if r["author"] != "HUMMBL"})
+    upstream = sorted({r["author"] for r in rows if r["author"] not in ("HUMMBL", NOT_LISTED)})
     parts = [
         f"## Skills Catalog ({len(rows)} Total)",
         "",
@@ -156,12 +170,14 @@ def catalog_section(rows):
         "",
         "## Upstream Licensing & Attribution",
         "",
-        "This repository aggregates HUMMBL-authored skills and skills carrying "
-        "upstream author/license metadata in their `SKILL.md` frontmatter. "
-        "HUMMBL-authored skills are licensed under [Apache-2.0](LICENSE) "
-        "unless a skill's own `license` frontmatter field states otherwise; "
-        "skills with an `author` field retain their upstream license and "
-        "copyright per [ATTRIBUTION.md](ATTRIBUTION.md).",
+        "This repository contains HUMMBL's own skills and skills copied from "
+        "other authors. Skills that list HUMMBL as the author are licensed "
+        "under [Apache-2.0](LICENSE) unless their own `license` field says "
+        "otherwise. Skills by other authors keep their original license and "
+        "copyright, as recorded in [ATTRIBUTION.md](ATTRIBUTION.md).",
+        "",
+        f"\"{NOT_LISTED}\" means the skill doesn't name its author and nobody "
+        "has confirmed who wrote it. Check where it came from before reusing it.",
         "",
     ]
     if upstream:

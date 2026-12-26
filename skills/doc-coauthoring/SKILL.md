@@ -5,6 +5,9 @@ version: 0.1.0
 execution-mode: advisory
 category: data-science
 status: candidate
+author: "Anthropic"
+license: "Not stated by the original author"
+source: "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/doc-coauthoring"
 ---
 # Doc Co-Authoring Workflow
 

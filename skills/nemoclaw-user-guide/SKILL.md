@@ -4,6 +4,8 @@ description: "Guides human users' AI agents to the NemoClaw docs MCP server and 
 license: "Apache-2.0"
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemoclaw-user-guide"
 ---
 
 # NemoClaw Docs for AI Agents

@@ -5,6 +5,8 @@ description: "Manage durable working-session memory for coding agents. Use when 
 when_to_use: Preserving or recovering coding-agent context; creating checkpoints for long-running work, handoffs, disconnects, VS Code restarts, branch switches, or nontrivial edits.
 version: "0.1.0"
 execution-mode: remedial
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-rl-session-memory"
 ---
 
 # Session Memory

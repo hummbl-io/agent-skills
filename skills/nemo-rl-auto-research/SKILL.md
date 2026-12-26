@@ -5,6 +5,8 @@ description: "Autonomous NeMo-RL research agent workflow for directed hypothesis
 when_to_use: auto research; run experiments; test these hypotheses; find a better recipe; improve accuracy; long-running NeMo-RL or NeMo-gym research campaigns; autonomous discovery; directed execution.
 version: "0.1.0"
 execution-mode: side_effecting
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-rl-auto-research"
 ---
 
 # Auto Research

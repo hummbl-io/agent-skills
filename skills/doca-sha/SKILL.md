@@ -26,6 +26,8 @@ compatibility: >
   /opt/mellanox/doca/{lib,include,samples,applications}.
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA <doca-feedback@nvidia.com>"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/plugins/nvidia-doca/skills/doca-sha"
 ---
 
 # DOCA SHA
