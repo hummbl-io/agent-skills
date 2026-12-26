@@ -181,14 +181,62 @@ Source: [cloudflare/skills](https://github.com/cloudflare/skills/tree/632f781b4a
 
 **License:** Apache License 2.0 for software, and
 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) for everything else.
+**Copyright:** Copyright 2026 Google LLC.
+
+Many of these skills use outside databases that have their own terms. Google lists
+them in [SKILL_LICENSES.md](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/SKILL_LICENSES.md).
 
 Source: [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce) at commit `370f8f33e5bb27dffe8289ea9bdec436686613ce`.
 
 | Skill | Original | Text |
 |:---|:---|:---|
+| `alphafold-database-fetch-and-analyze` | [`skills/alphafold_database_fetch_and_analyze`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/alphafold_database_fetch_and_analyze) | Same |
+| `alphagenome-single-variant-analysis` | [`skills/alphagenome_single_variant_analysis`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/alphagenome_single_variant_analysis) | Differs |
+| `chembl-database` | [`skills/chembl_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/chembl_database) | Same |
+| `clinical-trials-database` | [`skills/clinical_trials_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/clinical_trials_database) | Same |
+| `clinvar-database` | [`skills/clinvar_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/clinvar_database) | Same |
+| `dbsnp-database` | [`skills/dbsnp_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/dbsnp_database) | Same |
+| `embl-ebi-ols` | [`skills/embl_ebi_ols`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/embl_ebi_ols) | Same |
+| `encode-ccres-database` | [`skills/encode_ccres_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/encode_ccres_database) | Same |
+| `ensembl-database` | [`skills/ensembl_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/ensembl_database) | Same |
+| `foldseek-structural-search` | [`skills/foldseek_structural_search`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/foldseek_structural_search) | Differs |
+| `gnomad-database` | [`skills/gnomad_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/gnomad_database) | Same |
+| `gtex-database` | [`skills/gtex_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/gtex_database) | Differs |
+| `human-protein-atlas-database` | [`skills/human_protein_atlas_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/human_protein_atlas_database) | Same |
+| `interpro-database` | [`skills/interpro_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/interpro_database) | Same |
+| `jaspar-database` | [`skills/jaspar_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/jaspar_database) | Same |
+| `literature-search-arxiv` | [`skills/literature_search_arxiv`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_arxiv) | Same |
+| `literature-search-biorxiv` | [`skills/literature_search_biorxiv`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_biorxiv) | Same |
+| `literature-search-europepmc` | [`skills/literature_search_europepmc`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_europepmc) | Same |
+| `ncbi-sequence-fetch` | [`skills/ncbi_sequence_fetch`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/ncbi_sequence_fetch) | Differs |
+| `openfda-database` | [`skills/openfda_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/openfda_database) | Differs |
+| `opentargets-database` | [`skills/opentargets_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/opentargets_database) | Differs |
+| `pdb-database` | [`skills/pdb_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pdb_database) | Differs |
 | `predictingthepast` | [`skills/predictingthepast`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/predictingthepast) | Same |
+| `protein-sequence-msa` | [`skills/protein_sequence_msa`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/protein_sequence_msa) | Differs |
+| `protein-sequence-similarity-search` | [`skills/protein_sequence_similarity_search`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/protein_sequence_similarity_search) | Differs |
+| `pubchem-database` | [`skills/pubchem_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pubchem_database) | Same |
+| `pubmed-database` | [`skills/pubmed_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pubmed_database) | Differs |
 | `pymol` | [`skills/pymol`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pymol) | Differs |
+| `quickgo-database` | [`skills/quickgo_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/quickgo_database) | Same |
+| `reactome-database` | [`skills/reactome_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/reactome_database) | Same |
+| `string-database` | [`skills/string_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/string_database) | Same |
+| `ucsc-conservation-and-tfbs` | [`skills/ucsc_conservation_and_tfbs`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/ucsc_conservation_and_tfbs) | Same |
+| `unibind-database` | [`skills/unibind_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/unibind_database) | Same |
+| `uniprot-database` | [`skills/uniprot_database`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/uniprot_database) | Differs |
 | `uv` | [`skills/uv`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/uv) | Same |
+| `workflow-skill-creator` | [`skills/workflow_skill_creator`](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/workflow_skill_creator) | Differs |
+
+### Copied from GitHub Awesome Copilot
+
+**License:** MIT License (see `LICENSE.txt` in the skill folder).
+**Copyright:** Copyright GitHub, Inc.
+
+Source: [github/awesome-copilot](https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74) at commit `72b50b3a8e3730d0d4f715cb8202740894414f74`.
+
+| Skill | Original | Text |
+|:---|:---|:---|
+| `postgresql-optimization` | [`skills/postgresql-optimization`](https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/postgresql-optimization) | Differs |
 
 ## HUMMBL
 
