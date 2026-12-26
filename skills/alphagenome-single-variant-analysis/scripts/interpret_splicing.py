@@ -145,7 +145,8 @@ def analyze_splicing(
 
   if ss_ref and ss_alt:
     start = pred_interval.start
-    idx = pos - start
+    # Changed by HUMMBL: pos counts from 1 but the interval counts from 0.
+    idx = pos - 1 - start
 
     for offset in range(-2, 3):
       position = pos + offset

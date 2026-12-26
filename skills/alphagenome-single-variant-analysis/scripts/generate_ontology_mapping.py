@@ -139,7 +139,8 @@ def generate_mapping_file(output_path: str) -> dict:
   mapping = create_biological_mapping(df)
   logger.info('Created %d entries.', len(mapping))
 
-  os.makedirs(os.path.dirname(output_path), exist_ok=True)
+  # Changed by HUMMBL: also accept a file name without a folder.
+  os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
   with open(output_path, 'w') as f:
     json.dump(mapping, f, indent=2)
   logger.info('Wrote mapping to %s', output_path)

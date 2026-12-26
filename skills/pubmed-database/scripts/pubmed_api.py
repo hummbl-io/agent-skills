@@ -261,6 +261,10 @@ def fetch_article_abstracts(
         abstract_parts.append(text)
     abstract = "\n".join(abstract_parts) if abstract_parts else None
 
+    # Changed by HUMMBL: keep text inside italics and other markup.
+    title_elem = art.find("ArticleTitle")
+    title = "".join(title_elem.itertext()) if title_elem is not None else None
+
     doi = None
     for eid in art.findall("ELocationID"):
       if eid.get("EIdType") == "doi":
@@ -282,7 +286,7 @@ def fetch_article_abstracts(
 
     results.append({
         "pmid": pmid_elem.text,
-        "title": art.findtext("ArticleTitle"),
+        "title": title,
         "authors": authors,
         "journal": journal,
         "pubdate": pubdate,

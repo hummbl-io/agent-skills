@@ -159,7 +159,10 @@ def merge_results(
       region_result["tracks"][track] = track_items
 
       if analyze and track.startswith("phyloP"):
-        scores = [i.get("value") for i in track_items if i.get("value")]
+        # Changed by HUMMBL: a score of zero is a real value, so keep it.
+        scores = [
+            i["value"] for i in track_items if i.get("value") is not None
+        ]
         if scores:
           mean_score = sum(scores) / len(scores)
           min_score = min(scores)

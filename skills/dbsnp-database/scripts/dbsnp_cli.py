@@ -121,11 +121,11 @@ def _fetch_json(
   Raises:
     RateLimitError: On HTTP 429.
   """
+  shown_url = url  # Changed by HUMMBL: the address without the key, for errors.
   api_key = os.environ.get("NCBI_API_KEY")
   if api_key:
     sep = "&" if "?" in url else "?"
     url = f"{url}{sep}api_key={urllib.parse.quote(api_key)}"
-  shown_url = _hide_key(url, url)
 
   if client_type == "eutils" or url.startswith(_EUTILS_BASE_URL):
     client = get_eutils_client()

@@ -101,7 +101,8 @@ def search_variants_gene(
     data["data"]["gene"]["variants"] = variants
 
   result = json.dumps(data, indent=2)
-  os.makedirs(os.path.dirname(output_path), exist_ok=True)
+  # Changed by HUMMBL: also accept a file name without a folder.
+  os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
   with open(output_path, "w") as f:
     f.write(result)
     f.write("\n")
@@ -168,7 +169,8 @@ def search_variants_region(
       url, method="POST", json_body={"query": query, "variables": variables}
   )
   result = json.dumps(response_data, indent=2)
-  os.makedirs(os.path.dirname(output_path), exist_ok=True)
+  # Changed by HUMMBL: also accept a file name without a folder.
+  os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
   with open(output_path, "w") as f:
     f.write(result)
     f.write("\n")

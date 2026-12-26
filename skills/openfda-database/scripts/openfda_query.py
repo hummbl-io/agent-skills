@@ -351,6 +351,7 @@ def cmd_download(args: argparse.Namespace) -> None:
     max_pages = args.max_pages
     max_records = max_pages * limit
 
+  failure = None
   for page in range(max_pages):
     url = _build_url(
         category=args.category,
@@ -365,6 +366,7 @@ def cmd_download(args: argparse.Namespace) -> None:
 
     if result.get("status") == "error" or "error" in result:
       print(json.dumps(result, indent=2), file=sys.stderr)
+      failure = result
       break
 
     results = result.get("results", [])
@@ -390,7 +392,20 @@ def cmd_download(args: argparse.Namespace) -> None:
       "results_count": len(all_results),
       "results": all_results,
   }
+  # Changed by HUMMBL: report a failed page instead of calling it a success.
+  if failure is not None:
+    output_data["status"] = "incomplete" if all_results else "error"
+    output_data["error"] = failure
   _write_output(output_data, args.output)
+  if failure is not None:
+    _print_json({
+        "status": output_data["status"],
+        "message": (
+            f"Download stopped early. Saved {len(all_results)} records to"
+            f" {args.output}"
+        ),
+    })
+    sys.exit(1)
 
   _print_json({
       "status": "success",

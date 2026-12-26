@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from typing import Any
 import urllib.parse
@@ -116,6 +117,17 @@ def _summarize_result(result_text: str, limit: int = 100) -> str:
     return result_text
 
 
+# Changed by HUMMBL: bool("false") is True, so read the word instead.
+def _parse_bool(value: str) -> bool:
+  """Parses true/false words from the command line."""
+  word = value.strip().lower()
+  if word in ("true", "1", "yes"):
+    return True
+  if word in ("false", "0", "no"):
+    return False
+  raise argparse.ArgumentTypeError(f"expected true or false, got {value!r}")
+
+
 def _build_params(
     args: argparse.Namespace,
 ) -> dict[str, str]:
@@ -140,7 +152,8 @@ def _build_params(
       "include_disease": "includeDisease",
   }
   for arg_name, param_name in lower_map.items():
-    if value := getattr(args, arg_name, None):
+    value = getattr(args, arg_name, None)
+    if value is not None:  # Changed by HUMMBL: keep an explicit false.
       params[param_name] = str(value).lower()
   return params
 
@@ -168,10 +181,12 @@ def _build_multipart(
   with open(filepath, "rb") as f:
     file_data = f.read()
   boundary = "----ReactomeBoundary"
+  # Changed by HUMMBL: form fields need double quotes, and only the file name is sent.
+  filename = os.path.basename(filepath).replace('"', "%22")
   body = (
       f"--{boundary}\r\n"
       "Content-Disposition: form-data; "
-      f"name='file'; filename='{filepath}'\r\n"
+      f'name="file"; filename="{filename}"\r\n'
       f"Content-Type: {mime}\r\n\r\n"
   ).encode("utf-8")
   body += file_data
@@ -979,7 +994,7 @@ def _add_common_flags(
   )
   p.add_argument(
       "--interactors",
-      type=bool,
+      type=_parse_bool,
       default=None,
       help="Include interactors",
   )
@@ -991,7 +1006,7 @@ def _add_common_flags(
   )
   p.add_argument(
       "--include-disease",
-      type=bool,
+      type=_parse_bool,
       default=None,
       help="Include disease pathways",
   )

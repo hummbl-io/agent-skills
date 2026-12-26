@@ -749,6 +749,15 @@ def cmd_locus_protein(args: argparse.Namespace) -> None:
     )
     if xml_data:
       cds_list = extract_cds_translations(xml_data, identifier=locus)
+      # Changed by HUMMBL: keep only the requested locus. An accession names a
+      # whole record, so it still returns every protein in that record.
+      accession = locus.split('.')[0].upper()
+      if f'<GBSeq_primary-accession>{accession}<' not in xml_data:
+        cds_list = [
+            cds
+            for cds in cds_list
+            if locus.lower() in (cds['locus_tag'].lower(), cds['gene'].lower())
+        ]
       for cds in cds_list:
         results.append({
             'header': f'>{cds["gene"]}|{cds["product"]}|{cds["protein_id"]}',
