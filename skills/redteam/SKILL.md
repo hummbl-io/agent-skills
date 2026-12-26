@@ -149,7 +149,7 @@ Use Workstation-aware Python invocation (per `~/.agents/rules/skill-quality.md` 
 ```bash
 # Workstation — canonical wrapper, falls back to repo venv if installed there:
 PY=$HOME/bin/python.cmd
-[ -x "$PY" ] || PY=python3   # huxley / remote-node (dormant since 2026-07-01)
+[ -x "$PY" ] || PY=python3   # macOS / remote-node (dormant since 2026-07-01)
 
 # Bandit (security issues in target module)
 "$PY" -m bandit -r $PROJECT_ROOT/ -ll -q 2>&1 | tail -20 || \

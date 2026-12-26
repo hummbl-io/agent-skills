@@ -63,7 +63,7 @@ ssh -o ConnectTimeout=5 mini "cd ~/.agents && git status --short 2>/dev/null | w
   echo " dirty files on remote-node" || echo "remote-node: unreachable (dormant since 2026-07-01)"
 
 # 5. HRSI daily check — reads from the canonical cognition state dir.
-# Bug fix 2026-05-19: prior version used ~/hummbl_governance (Huxley path, doesn't exist on agent-node)
+# Bug fix 2026-05-19: prior version used legacy macOS path that didn't exist on agent-node
 # and queried ledger.jsonl (empty for hrsi tags). Operator logged HRSI to PROJECTS/...
 # and agents reported DUE → false-negative accountability gap.
 python3 -c "

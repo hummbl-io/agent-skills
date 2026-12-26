@@ -178,7 +178,7 @@ Current branch: `docs/claude/proposal-002-fleet-coherence`
 
 ## Cross-machine note
 
-Stashes are local-only — they don't replicate across the mesh. This skill must run on each machine independently. Sync the skill via `[mesh-sync]` to install on remote-node (dormant since 2026-07-01 — skip) + huxley.
+Stashes are local-only — they don't replicate across the mesh. This skill must run on each machine independently. Sync the skill via `[mesh-sync]` to install on secondary hosts (skip dormant hosts).
 
 ## See also
 

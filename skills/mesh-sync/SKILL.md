@@ -56,7 +56,7 @@ git push -u origin HEAD
 |---------|-------------|--------|--------|
 | Delta | `~/.agents` | `hummbl-io/agents` | `main` |
 | Workstation | `%USERPROFILE%\.agents` | `hummbl-io/agents` | `main` |
-| Huxley | `~/.agents` | `hummbl-io/agents` | `main` |
+| Secondary macOS | `~/.agents` | `hummbl-io/agents` | `main` |
 | remote-node | (dormant since 2026-07-01) | — | — |
 
 ## What syncs via git

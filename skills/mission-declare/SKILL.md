@@ -62,7 +62,7 @@ result = declare_mission(
 | `mission_type` | `ops`, `build`, `research`, `govern`, `ship`, `recovery` | `ops` |
 | `expected_duration_minutes` | Max 480 (8h session ceiling) | `30` |
 | `risk` | `P0`, `P1`, `P2`, `P3` | `P1` |
-| `host` | `workstation`, `huxley`, `remote-node` (dormant since 2026-07-01), `unknown` | `huxley` |
+| `host` | `workstation`, `secondary-macos`, `remote-node` (dormant since 2026-07-01), `unknown` | `workstation` |
 
 ## Optional Fields
 

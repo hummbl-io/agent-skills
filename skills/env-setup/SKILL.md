@@ -165,7 +165,7 @@ fi
 HOSTNAME=$(hostname)
 
 # local machine-specific: verify no Ollama running (CPU constraint)
-if echo "$HOSTNAME" | grep -qi "macbook\|huxley"; then
+if echo "$HOSTNAME" | grep -qi "macbook"; then
     pgrep -x ollama >/dev/null 2>&1 && echo "WARN: Ollama running on local machine (CPU hog)" || echo "PASS: No Ollama on local machine"
 fi
 

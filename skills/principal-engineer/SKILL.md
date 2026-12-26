@@ -45,7 +45,7 @@ else
 fi
 ```
 
-On **Windows (Workstation)**, most bash utilities are available via git-bash. Use PowerShell equivalents only when bash tools are insufficient. On **macOS/Linux (remote-node, Huxley)**, use bash commands as written. SSH to remote machines always runs in the remote shell (bash on remote-node, zsh on Huxley). **Note: remote-node dormant since 2026-07-01 — SSH to remote-node expected UNREACHABLE.**
+On **Windows (Workstation)**, most bash utilities are available via git-bash. Use PowerShell equivalents only when bash tools are insufficient. On **macOS/Linux (remote-node, secondary macOS host)**, use bash commands as written. SSH to remote machines always runs in the remote shell (bash on Linux, zsh on macOS). **Note: remote-node dormant since 2026-07-01 — SSH to remote-node expected UNREACHABLE.**
 
 ### 1. Assess Swarm State (always)
 

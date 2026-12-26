@@ -67,7 +67,7 @@ Check available MCPs - if useful for research (searching docs, finding similar s
 
 ### Step 0: Read the authoring checklist
 
-Before writing any SKILL.md, read `~/.agents/rules/skill-authoring-checklist.md`. This rule is **required** and ensures your skill works across the fleet's heterogeneous platforms (Windows Workstation + macOS Huxley/remote-node).
+Before writing any SKILL.md, read `~/.agents/rules/skill-authoring-checklist.md`. This rule is **required** and ensures your skill works across the fleet's heterogeneous platforms (Windows Workstation + macOS/Linux hosts).
 
 Key requirements:
 1. **Platform detection preamble** — detect `platform.system()` before choosing commands
