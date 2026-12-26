@@ -1,6 +1,6 @@
 # HUMMBL Universal Agent Skills (v1.0.0)
 
-A curated, open-source library of **1,281 AI agent skills** (1,061 universal + 220 fleet operations), workflows, evaluation harnesses, and cognitive tools.
+A curated, open-source library of **1,279 AI agent skills** (1,059 universal + 220 fleet operations), workflows, evaluation harnesses, and cognitive tools.
 
 Compatible with **Cursor, Claude Code, Antigravity CLI, OpenCode, and Codex**.
 
@@ -77,11 +77,11 @@ service-specific MCP adapters. Each entry includes its source and maturity
 boundary. It also identifies the Node Base120 technical canary and its release
 hold. The official skill above retains its own versioned offline snapshot.
 
-## Skills Catalog (1281 Total)
+## Skills Catalog (1279 Total)
 
 This catalog is generated from each skill's `SKILL.md` frontmatter by `scripts/build_catalog.py`. Regenerate with `python scripts/build_catalog.py` after adding or editing skills.
 
-### Universal skills (1061)
+### Universal skills (1059)
 
 Skills marked † contain references to the `~/.agents` runtime path in their `SKILL.md`; they are published for reference but assume the HUMMBL runtime environment.
 
@@ -759,11 +759,9 @@ Skills marked † contain references to the `~/.agents` runtime path in their `S
 | [`nist-map`](skills/nist-map/SKILL.md) | HUMMBL | Apache-2.0 | Map controls to NIST CSF 2.0 and AI RMF categories with gap analysis |
 | [`nsight-frame-profiler`](skills/nsight-frame-profiler/SKILL.md) † | HUMMBL | Apache-2.0 | Profiles D3D12/Vulkan/CUDA executables using NVIDIA Nsight CLI (nsys/ncu), isolates GPU vs CPU bottlenecks, and reports SM occupancy and memory throughput. |
 | [`nv-generate-ct-rflow`](skills/nv-generate-ct-rflow/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for generating synthetic CT volumes and masks with NV-Generate-CTMR rflow-ct. Not for production training data without review. |
-| [`nv-generate-mr`](skills/nv-generate-mr/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for generating synthetic body MRI volumes with NV-Generate-CTMR rflow-mr. Not for paired masks or production training data. |
 | [`nv-generate-mr-brain`](skills/nv-generate-mr-brain/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for generating synthetic T1, T2, FLAIR, SWI, or MRA brain MRI volumes with NV-Generate-CTMR MR-Brain v1. Not for production training data. |
 | [`nv-generate-mr-brain-finetune`](skills/nv-generate-mr-brain-finetune/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for finetuning NV-Generate-CTMR MR-Brain v1 for T1, T2, FLAIR, SWI, or MRA data from a NIfTI datalist. Not for clinical or production data approval. |
 | [`nv-generate-vae-finetune`](skills/nv-generate-vae-finetune/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for finetuning the NV-Generate-CTMR MAISI VAE from CT/MRI NIfTI datalists. Not for clinical or production data approval. |
-| [`nv-reason-cxr`](skills/nv-reason-cxr/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for command-shape or live NV-Reason-CXR chest X-ray reasoning smoke tests. Not for diagnosis or clinical reporting. |
 | [`nv-segment-ct`](skills/nv-segment-ct/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for running NV-Segment-CT VISTA3D on CT NIfTI volumes and recording label-map evidence. |
 | [`nv-segment-ct-finetune`](skills/nv-segment-ct-finetune/SKILL.md) | NVIDIA MedTech <noreply@nvidia.com> | Apache-2.0 | Runs standard or fixed-channel softmax finetuning of NV-Segment-CT VISTA3D on CT NIfTI image/label datasets, with optional MONAI-native MLflow tracking and checkpoint evidence. Uses softmax for predefined, mutually exclusive classes; keeps the standard workflow when point prompts or runtime-variable classes are needed. Not for clinical validation. |
 | [`nv-segment-ctmr`](skills/nv-segment-ctmr/SKILL.md) | NVIDIA MedTech Team | Apache-2.0 | Used for running NV-Segment-CTMR on CT or MRI NIfTI volumes and recording label-map evidence. Not for clinical interpretation. |
