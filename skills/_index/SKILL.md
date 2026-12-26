@@ -5,13 +5,13 @@ version: 0.3.0
 execution-mode: advisory
 ---
 
-# Skill Index (1379 skills)
+# Skill Index (1377 skills)
 
 Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. This file is intentionally exhaustive: every directory with a `SKILL.md` is listed so fleet agents can discover all preserved skills.
 
 ## Inventory
 
-- Total local skills: 1379
+- Total local skills: 1377
 - Source root: `~/.agents/skills`
 - Inclusion rule: one row per immediate child directory containing `SKILL.md` (`_index` excluded -- self-reference)
 - Regenerate: `python _regen_index.py` from `~/.agents/skills`
@@ -974,11 +974,9 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | novelty-surge | skills/novelty-surge/ | advisory | 0.1.2 | Bounded external intelligence sweep (Intel Surge) feeding divergent hypothesis generation (Novelty Quest). Gathers fresh sourced data, then reframes it across multiple axes to produce novel, testable hypotheses with real-world provenance. Maps to IN17, IN6, IN8, IN18. |
 | nsight-frame-profiler | skills/nsight-frame-profiler/ | advisory | 1.0.0 | Profiles D3D12/Vulkan/CUDA executables using NVIDIA Nsight CLI (nsys/ncu), isolates GPU vs CPU bottlenecks, and reports SM occupancy and memory throughput. |
 | nv-generate-ct-rflow | skills/nv-generate-ct-rflow/ | side_effecting | 0.1.0 | Used for generating synthetic CT volumes and masks with NV-Generate-CTMR rflow-ct. Not for production training data without review. |
-| nv-generate-mr | skills/nv-generate-mr/ | side_effecting | 0.1.0 | Used for generating synthetic body MRI volumes with NV-Generate-CTMR rflow-mr. Not for paired masks or production training data. |
 | nv-generate-mr-brain | skills/nv-generate-mr-brain/ | side_effecting | 0.1.0 | Used for generating synthetic T1, T2, FLAIR, SWI, or MRA brain MRI volumes with NV-Generate-CTMR MR-Brain v1. Not for production training data. |
 | nv-generate-mr-brain-finetune | skills/nv-generate-mr-brain-finetune/ | advisory | 0.1.0 | Used for finetuning NV-Generate-CTMR MR-Brain v1 for T1, T2, FLAIR, SWI, or MRA data from a NIfTI datalist. Not for clinical or production data approval. |
 | nv-generate-vae-finetune | skills/nv-generate-vae-finetune/ | side_effecting | 0.1.0 | Used for finetuning the NV-Generate-CTMR MAISI VAE from CT/MRI NIfTI datalists. Not for clinical or production data approval. |
-| nv-reason-cxr | skills/nv-reason-cxr/ | side_effecting | 0.1.0 | Used for command-shape or live NV-Reason-CXR chest X-ray reasoning smoke tests. Not for diagnosis or clinical reporting. |
 | nv-segment-ct | skills/nv-segment-ct/ | side_effecting | 0.1.0 | Used for running NV-Segment-CT VISTA3D on CT NIfTI volumes and recording label-map evidence. |
 | nv-segment-ct-finetune | skills/nv-segment-ct-finetune/ | side_effecting | 0.1.0 | Runs standard or fixed-channel softmax finetuning of NV-Segment-CT VISTA3D on CT NIfTI image/label datasets, with optional MONAI-native MLflow tracking and checkpoint evidence. Uses softmax for predefined, mutually exclusive classes; keeps the standard workflow when point prompts or runtime-variable classes are needed. Not for clinical validation. |
 | nv-segment-ctmr | skills/nv-segment-ctmr/ | side_effecting | 0.1.0 | Used for running NV-Segment-CTMR on CT or MRI NIfTI volumes and recording label-map evidence. Not for clinical interpretation. |
