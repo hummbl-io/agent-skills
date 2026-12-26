@@ -5,13 +5,13 @@ version: 0.3.0
 execution-mode: advisory
 ---
 
-# Skill Index (1377 skills)
+# Skill Index (1376 skills)
 
 Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. This file is intentionally exhaustive: every directory with a `SKILL.md` is listed so fleet agents can discover all preserved skills.
 
 ## Inventory
 
-- Total local skills: 1377
+- Total local skills: 1376
 - Source root: `~/.agents/skills`
 - Inclusion rule: one row per immediate child directory containing `SKILL.md` (`_index` excluded -- self-reference)
 - Regenerate: `python _regen_index.py` from `~/.agents/skills`
@@ -1180,7 +1180,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | rsi-dashboard | skills/rsi-dashboard/ | advisory | 0.1.0 | Recursive self-improvement metrics and system compounding signals. |
 | rtk | skills/rtk/ | advisory | 0.1.1 | > CLI proxy that compresses bash command outputs before agent reads them. Single Rust binary, zero dependencies, <10ms overhead, 60-90% fewer tokens on common dev commands. 100+ supported commands (git, grep, ls, cat, test runners, build tools, linters, package managers). Hook-based: auto-rewrites `git status` -> `rtk git status` before execution. Agent receives compact output without calling rtk explicitly. Use when user says "rtk", "rust token killer", "compress command output", "compact bash output", or wants CLI-level token compression (vs caveman-mode for prose, vs ponytail for code, vs headroom for full proxy). |
 | rtvi-cv-customize-model | skills/rtvi-cv-customize-model/ | side_effecting | 0.1.0 | How to swap the DeepStream CV detection model in the VSS Alerts Blueprint verification (2d_cv) mode - covers ONNX export, custom bbox parsers, compose mount gotchas, nvinfer config, runtime TRT engine build, deployment, and a segmentation-capable model addendum handoff. |
-| rtvi-cv-scaffold-vss-service | skills/rtvi-cv-scaffold-vss-service/ | remedial | 0.1.0 | > Scaffold a standalone RTVI CV microservice that plugs into VSS Search and Alerts profiles via Kafka mdx-raw. The shipped scaffold script is a YOLO26 reference implementation (ONNX, labels, custom parser required). Use when building a new perception microservice repo, validating the VSS integration contract, extending that scaffold for segmentation frame-mask payloads, or scaffolding with placeholders before customer YOLO26 assets exist. For swapping the detector in the stock vss-rt-cv container, use rtvi-cv-customize-model instead. Live DeepStream integration cannot run until the customer-supplied ONNX, labels file, and parser library exist. |
 | rtvi-vlm-customize-model | skills/rtvi-vlm-customize-model/ | advisory | 0.1.0 | How to swap the VLM in the VSS Alerts Blueprint — covers RTVI-VLM microservice deployment methods, all three VLM consumers (rtvi-vlm, vlm-as-verifier, vss-agent), and health checks. |
 | rtx-remix-modding | skills/rtx-remix-modding/ | side_effecting | 0.1.0 | Mod or remaster a game with RTX Remix - open and edit projects, swap textures and models. Connect to the Remix Toolkit App via MCP. Not for non-Remix game interaction. |
 | rules-evolve | skills/rules-evolve/ | advisory | 0.1.0 | Score .claude/rules/ files for relevance, overlap, and context budget cost — archive/compress/merge recommendations |
