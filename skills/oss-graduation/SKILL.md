@@ -37,9 +37,10 @@ Run the sensitive data scanner against the package source:
 python scripts/scan-sensitive-pre-commit.py --path <package-root>
 ```
 
-If no scanner exists, run manual grep:
+If no scanner exists, run manual grep (optionally export `TAILNET_ID` to also match a custom standalone tailnet ID):
 ```bash
-grep -rE "[a-zA-Z0-9-]+\.ts\.net|100\.[0-9]+\.[0-9]+\.[0-9]+|gho_|sk-or-v1|DASHBOARD_TOKEN|BUS_TOKEN|/c/Users/[^/[:space:]\"']+|/home/[^/[:space:]\"']+|~|_state/|_internal/" <package-root>/
+grep -rE "[a-zA-Z0-9-]+\.ts\.net|(^|[^[:alnum:]_])tail[0-9a-f]{6,}([^[:alnum:]_]|$)|100\.[0-9]+\.[0-9]+\.[0-9]+|gho_|sk-or-v1|DASHBOARD_TOKEN|BUS_TOKEN|/c/Users/[^/[:space:]\"']+|/home/[^/[:space:]\"']+|~|_state/|_internal/" <package-root>/
+if [ -n "${TAILNET_ID:-}" ]; then grep -rF -- "$TAILNET_ID" <package-root>/; fi
 ```
 
 **FAIL if**: any internal hostnames, IPs, tokens, operator names, internal paths, or fleet infrastructure details are found.

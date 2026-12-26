@@ -177,10 +177,10 @@ Do not pull images, start test containers, restart Docker, or prune resources as
 
 ## 5. remote-node compare-only repository check
 
-This section requires the approved re-entry flag. The checked-out repositories are `hummbl-io/hummbl-governance` (internal repo — fleet members only). Set `SHARED_ROOT` to the absolute path of the shared checkout and `REMOTE_HOST` to the remote-node path prefix before running; the loop skips unset or nonexistent roots:
+This section requires the approved re-entry flag. The checked-out repositories are `hummbl-io/hummbl-governance` (internal repo — fleet members only). Set `SHARED_ROOT` to the parent directory containing `hummbl-io/hummbl-governance` and `REMOTE_HOST` to the remote-node path prefix before running; the loop fails fast if either variable is unset and skips nonexistent paths:
 
 ```bash
-: "${SHARED_ROOT:?set SHARED_ROOT to the shared checkout path}"
+: "${SHARED_ROOT:?set SHARED_ROOT to the parent directory containing hummbl-io/hummbl-governance}"
 : "${REMOTE_HOST:?set REMOTE_HOST to the remote-node path prefix}"
 for repo in \
   "$SHARED_ROOT/hummbl-io/hummbl-governance" \
