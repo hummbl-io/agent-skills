@@ -35,6 +35,7 @@ Usage:
 import inspect
 import json
 import os
+import re
 import sys
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -89,6 +90,19 @@ def _env_params():
   return params
 
 
+# Changed by HUMMBL: this function, and the calls to it, keep the user's API key
+# out of error messages.
+def _hide_key(text, url):
+  """Returns text without the API key that is part of url."""
+  text = str(text)
+  match = re.search(r"[?&]api_key=([^&]+)", url)
+  if match:
+    key = match.group(1)
+    for form in (key, urllib.parse.unquote(key), urllib.parse.unquote_plus(key)):
+      text = text.replace(form, "[API key hidden]")
+  return text
+
+
 def _get(url, params=None, *, raw=False, client=None):
   """GET request with retry logic and rate limiting."""
   if client is None:
@@ -102,6 +116,7 @@ def _get(url, params=None, *, raw=False, client=None):
       return client.fetch_text(url)
     return client.fetch_json(url)
   except http_client.HttpError as e:
+    e.args = (_hide_key(e, url),)
     if e.status_code == 404:
       return {
           "error": "Record not found (HTTP 404).",

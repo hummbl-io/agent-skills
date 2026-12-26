@@ -33,6 +33,7 @@ Usage examples:
 import argparse
 import json
 import os
+import re
 import sys
 import urllib.parse
 
@@ -86,6 +87,19 @@ class ReferenceMismatchError(Exception):
   """Raised when the NCBI API reports a reference allele mismatch."""
 
 
+# Changed by HUMMBL: this function, and the calls to it, keep the user's API key
+# out of error messages.
+def _hide_key(text, url):
+  """Returns text without the API key that is part of url."""
+  text = str(text)
+  match = re.search(r"[?&]api_key=([^&]+)", url)
+  if match:
+    key = match.group(1)
+    for form in (key, urllib.parse.unquote(key), urllib.parse.unquote_plus(key)):
+      text = text.replace(form, "[API key hidden]")
+  return text
+
+
 def _fetch_json(
     url,
     client_type="variation",
@@ -111,6 +125,7 @@ def _fetch_json(
   if api_key:
     sep = "&" if "?" in url else "?"
     url = f"{url}{sep}api_key={urllib.parse.quote(api_key)}"
+  shown_url = _hide_key(url, url)
 
   if client_type == "eutils" or url.startswith(_EUTILS_BASE_URL):
     client = get_eutils_client()
@@ -120,6 +135,7 @@ def _fetch_json(
   try:
     return client.fetch_json(url)
   except http_client.HttpError as exc:
+    exc.args = (_hide_key(exc, url),)
     if exc.status_code == 429:
       raise RateLimitError(
           "HTTP 429 Too Many Requests from NCBI.\n"
@@ -134,6 +150,7 @@ def _fetch_json(
       error_msg = exc.json().get("error", {}).get("message", "")
     except (ValueError, AttributeError, KeyError, TypeError):
       error_msg = str(exc)
+    error_msg = _hide_key(error_msg, url)
 
     if exc.status_code == 404 and allow_not_found:
       return None
@@ -147,17 +164,17 @@ def _fetch_json(
       if allow_ref_mismatch:
         raise ReferenceMismatchError(error_msg) from exc
       _die(
-          f"HTTP 500 from {url}: {error_msg}\n"
+          f"HTTP 500 from {shown_url}: {error_msg}\n"
           "AGENT INSTRUCTION: This error indicates the reference allele does "
           "not match the sequence at this position. DO NOT RETRY the same "
           "query mechanically. Verify if the coordinates belong to a different "
           "assembly (e.g., GRCh38 vs GRCh37)."
       )
 
-    _die(f"HTTP {exc.status_code} from {url}: {error_msg}")
+    _die(f"HTTP {exc.status_code} from {shown_url}: {error_msg}")
   except Exception as exc:
-    _die(f"Request failed for {url}: {exc}")
-  _die(f"All retries failed for {url}")
+    _die(f"Request failed for {shown_url}: {_hide_key(exc, url)}")
+  _die(f"All retries failed for {shown_url}")
 
 
 def _die(message):

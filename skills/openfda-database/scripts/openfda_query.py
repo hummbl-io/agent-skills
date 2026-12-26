@@ -33,8 +33,10 @@ import argparse
 import gzip
 import json
 import os
+import re
 import sys
 from typing import Any
+import urllib.parse
 
 import dotenv
 from polite_http import http_client
@@ -180,6 +182,19 @@ def _build_url(
   return url + "&".join(params)
 
 
+# Changed by HUMMBL: this function, and the calls to it, keep the user's API key
+# out of error messages.
+def _hide_key(text, url):
+  """Returns text without the API key that is part of url."""
+  text = str(text)
+  match = re.search(r"[?&]api_key=([^&]+)", url)
+  if match:
+    key = match.group(1)
+    for form in (key, urllib.parse.unquote(key), urllib.parse.unquote_plus(key)):
+      text = text.replace(form, "[API key hidden]")
+  return text
+
+
 def _fetch(url: str) -> dict[str, Any]:
   """Fetches JSON data from the given URL and handles errors."""
 
@@ -192,6 +207,7 @@ def _fetch(url: str) -> dict[str, Any]:
       body = gzip.decompress(body)
     return json.loads(body.decode(resp.encoding))
   except http_client.HttpError as e:
+    e.args = (_hide_key(e, url),)
     if e.status_code == 429:
       return {
           "status": "error",
@@ -206,7 +222,7 @@ def _fetch(url: str) -> dict[str, Any]:
     if e.status_code is not None:
       body = ""
       if e.body:
-        body = e.body.decode("utf-8", errors="replace")
+        body = _hide_key(e.body.decode("utf-8", errors="replace"), url)
       try:
         error_json = json.loads(body)
         return {"status": "error", "http_code": e.status_code, **error_json}

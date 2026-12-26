@@ -27,6 +27,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from typing import Any
 import urllib.parse
@@ -47,6 +48,19 @@ class _Response:
 
 class RateLimitError(Exception):
   """Raised when the NCBI API rate limit is exceeded."""
+
+
+# Changed by HUMMBL: this function, and the calls to it, keep the user's API key
+# out of error messages.
+def _hide_key(text, url):
+  """Returns text without the API key that is part of url."""
+  text = str(text)
+  match = re.search(r'[?&]api_key=([^&]+)', url)
+  if match:
+    key = match.group(1)
+    for form in (key, urllib.parse.unquote(key), urllib.parse.unquote_plus(key)):
+      text = text.replace(form, '[API key hidden]')
+  return text
 
 
 class ClinVarClient:
@@ -97,6 +111,7 @@ class ClinVarClient:
       resp = self.client.fetch(full_url, timeout=DEFAULT_TIMEOUT_SECONDS)
       return _Response(resp.status_code, resp.data)
     except http_client.HttpError as exc:
+      exc.args = (_hide_key(exc, full_url),)
       if exc.status_code == 429:
         raise RateLimitError(
             'HTTP 429 Too Many Requests hit on NCBI E-utilities.\nAGENT'
@@ -110,6 +125,7 @@ class ClinVarClient:
           f'HTTP {exc.status_code} error from NCBI E-utilities: {exc}'
       ) from exc
     except Exception as exc:
+      exc.args = (_hide_key(exc, full_url),)
       raise RuntimeError(
           f'Failed to fetch data from NCBI E-utilities: {exc}'
       ) from exc

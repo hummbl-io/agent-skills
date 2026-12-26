@@ -128,6 +128,19 @@ def get_api_client():
   return _CLIENT
 
 
+# Changed by HUMMBL: this function, and the calls to it, keep the user's API key
+# out of error messages.
+def _hide_key(text, url):
+  """Returns text without the API key that is part of url."""
+  text = str(text)
+  match = re.search(r'[?&]api_key=([^&]+)', url)
+  if match:
+    key = match.group(1)
+    for form in (key, urllib.parse.unquote(key), urllib.parse.unquote_plus(key)):
+      text = text.replace(form, '[API key hidden]')
+  return text
+
+
 def _eutils_get(endpoint: str, params: dict[str, str | int]) -> str | None:
   """Sends a GET request to an NCBI E-utilities endpoint.
 
@@ -161,7 +174,8 @@ def _eutils_get(endpoint: str, params: dict[str, str | int]) -> str | None:
     encoding = getattr(res, 'encoding', None) or 'utf-8'
     return data.decode(encoding, errors='replace')
   except http_client.HttpError as e:
-    print(f'{endpoint} error after all retries: {e}', file=sys.stderr)
+    message = _hide_key(e, full_url)
+    print(f'{endpoint} error after all retries: {message}', file=sys.stderr)
     return None
 
 
