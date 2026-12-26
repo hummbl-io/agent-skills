@@ -47,7 +47,7 @@ Produce a decision-ready internal proposal for a technical, operational, or gove
 
 ## Examples
 
-**Example 1:** "Stabilize the hummbl-vps bus tunnel." Current state: cloudflared runs as an ad-hoc process with an ephemeral `trycloudflare.com` URL. Thesis: a named tunnel + systemd unit eliminates reboot-rotation risk. Alternatives: keep quick tunnel, move bridge to a different host. Decision gate: operator approves Cloudflare account setup; kill if tunnel config requires paid plan features not in budget.
+**Example 1:** "Stabilize the remote bus tunnel." Current state: cloudflared runs as an ad-hoc process with an ephemeral `trycloudflare.com` URL. Thesis: a named tunnel + systemd unit eliminates reboot-rotation risk. Alternatives: keep quick tunnel, move bridge to a different host. Decision gate: operator approves Cloudflare account setup; kill if tunnel config requires paid plan features not in budget.
 
 **Example 2:** "Adopt a canonical internal-proposal template." Current state: proposals are ad hoc, borrowing AAR or ADR structure inconsistently. Thesis: a schema-validated skill produces consistent, evidence-backed proposals. Alternatives: keep ad hoc, reuse ADR shape only, author a new skill. Decision gate: operator confirms proposals recur enough to justify a skill; kill if this is a one-off.
 

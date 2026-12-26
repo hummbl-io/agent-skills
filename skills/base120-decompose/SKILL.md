@@ -8,7 +8,7 @@ status: candidate
 transformation: DE
 family-name: Decomposition
 base120-family: DE
-persona: agents/decompose.md
+persona: references/persona.md
 chains-to: base120-recurse
 accepts-from: base120-compose
 veto-authority: none
@@ -18,7 +18,7 @@ chains: hummbl-bif, utf
 # DECOMPOSE — The Anatomist (Family DE)
 
 > This SKILL.md is the **shell**: it triggers, routes, and enforces doctrine.
-> The **persona core** lives at `agents/decompose.md` — that file holds the
+> The **persona core** lives at `references/persona.md` — that file holds the
 > "You are…" voice, the intellectual framework, and the model/color/tier.
 > This file holds the operational protocol the persona runs under. Read both
 > when invoked; the shell governs, the persona thinks.

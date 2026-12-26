@@ -72,7 +72,7 @@ Before writing the AAR, gather receipts:
 2. **Bus entries**: Use `bus-global.py` to read the canonical global hub — NOT the local `_state/coordination/messages.tsv` file. The local file is not synced to the hub and reading it produces false findings (e.g., missing posts that are visible fleet-wide).
    - Recent entries: `python ~/bin/bus-global.py tail 50`
    - Search for specific terms: `python ~/bin/bus-global.py search "<term>"`
-   - The canonical bus lives on hummbl-vps and is accessed exclusively through `bus-global.py`. Never `cat`, `tail`, or `Add-Content` the local `messages.tsv` as an evidence source.
+   - The canonical bus lives on the configured remote bus host and is accessed exclusively through `bus-global.py`. Never `cat`, `tail`, or `Add-Content` the local `messages.tsv` as an evidence source.
 3. **CI status**: `gh run list --limit 5` if CI was involved
 4. **File changes**: collect both tracked and untracked scope receipts:
    - tracked committed range: `git diff --stat <before>..<after>`
@@ -147,11 +147,11 @@ Posting form (canonical identity, no parenthetical, host tag first in message):
 <timestamp_utc>	<canonical-identity>	all	SITREP	host=<machine> AAR: <operation> -- <1-line key finding> + <1-line top recommendation>
 ```
 
-`<machine>` MUST be one of `workstation`, `delta`, `remote-node`, `remote-node`, `hummbl-vps`, `huxley`, `remote-node`, or `unknown`. Before
+`<machine>` MUST be one of the configured canonical host names (e.g., `workstation`, `remote-node`, `bus-hub`, or `unknown`). Before
 posting, validate that the message body begins with:
 
 ```text
-host=(workstation|delta|remote-node|remote-node|hummbl-vps|huxley|remote-node|unknown)
+host=<canonical-machine>
 ```
 
 If the bus accepts a post but emits a host-tag warning, post one corrected

@@ -135,7 +135,7 @@ Next:         [dream] (if erosion pattern found) | [hrsi-checkin] (update scores
 
 For the reframed activity, score each factor:
 
-- **S (Sovereignty)**: Did you choose this freely? (1-5)
+- **S (Self-Agency)**: Did you choose this freely? (1-5)
 - **T (Trust)**: Do you trust the environment/people? (1-5)
 - **I (Integration)**: Are mind and body aligned on this? (1-5)
 - **C (Clarity)**: Is the purpose clear? (1-5)

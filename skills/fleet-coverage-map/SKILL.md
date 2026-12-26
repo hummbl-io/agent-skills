@@ -95,7 +95,7 @@ CATEGORIES = {
     'security-compliance': ['scan', 'threat', 'legal', 'nist', 'soc2', 'gdpr', 'hipaa', 'security', 'redteam', 'blueteam', 'wargame'],
     'architecture': ['api', 'mcp', 'diagram', 'dependency', 'design', 'arch', 'rfc', 'adr', 'concept-map'],
     'cognition-memory': ['ledger', 'memory', 'decision', 'rsi', 'learning', 'note', 'insight', 'cognitive'],
-    'session-meta': ['tempo', 'context', 'handoff', 'start', 'end', 'gm', 'session', 'sitrep', 'thoth', 'seshat'],
+    'session-meta': ['tempo', 'context', 'handoff', 'start', 'end', 'gm', 'session', 'sitrep'],
     'content-marketing': ['blog', 'social', 'newsletter', 'seo', 'copy', 'content', 'thread', 'press', 'changelog-post'],
     'data-ml': ['dataset', 'model', 'train', 'evaluate', 'rag', 'embedding', 'ml', 'bias', 'quantize', 'distill'],
     'cloudflare': ['worker', 'kv', 'r2', 'd1', 'pages', 'dns', 'email', 'turnstile', 'wrangler', 'cloudflare'],

@@ -69,7 +69,7 @@ python scripts/estate_probe.py history --lot hummbl.dev
   "authority": "observation-not-source-of-truth",
   "lots": [{"kind": "lot", "key": "hummbl.io", "fields": {"role": "Product catalog", "dns": "...", "a": "1.1.1.1"}, "live": false, "status": "match|drift|unlisted|stale|unprobed|expected-absent|excluded-dormant", "evidence": {}}],
   "improvements": [], "buildings": [], "offroster": [], "deeds": [], "interior": ["#eng"],
-  "street": {"url": "https://bus.hummbl-dev.com", "live": false},
+  "street": {"url": "https://bus.example.com", "live": false},
   "identities": [{"agent": "claude-code", "email_candidate": "claude-code@agents.hummbl.io", "mailbox_observed": false, "mailbox_evidence": null, "email_gateway_in_ledger": true, "surfaces": ["bus-sender", "gpg-key"]}],
   "ledger_observed_at": "2026-09-06T03:03:09Z",
   "prospective": [],

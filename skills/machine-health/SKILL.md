@@ -127,10 +127,10 @@ if ($routeEvidence -match 'direct connection not established|via DERP') {
 }
 ```
 
-If remote-node SSH is `SSH_OK`, collect a reciprocal sample:
+If remote-node SSH is `SSH_OK`, collect a reciprocal sample. Resolve `<workstation>` from `tailscale status` on the workstation (its MagicDNS name) and substitute both placeholders with the actual workstation and tailnet values before running:
 
 ```powershell
-ssh -o ConnectTimeout=10 mini 'tailscale ping --c 10 workstation.tail16e16c.ts.net'
+ssh -o ConnectTimeout=10 mini 'tailscale ping --c 10 <workstation>.<tailnet>.ts.net'
 ```
 
 Report each direction separately. A DERP route is degraded but does not mean SSH authentication failed. If direct routing returns after bilateral pings, report the transition as observed; do not claim the pings caused it.
@@ -177,14 +177,17 @@ Do not pull images, start test containers, restart Docker, or prune resources as
 
 ## 5. remote-node compare-only repository check
 
-This section requires the approved re-entry flag. The checked-out repositories are `hummbl-io/hummbl-governance` (internal repo — fleet members only):
+This section requires the approved re-entry flag. The checked-out repositories are `hummbl-io/hummbl-governance` (internal repo — fleet members only). Set `SHARED_ROOT` to the parent directory containing `hummbl-io/hummbl-governance` and `REMOTE_HOST` to the remote-node path prefix before running; the loop fails fast if either variable is unset and skips nonexistent paths:
 
 ```bash
+: "${SHARED_ROOT:?set SHARED_ROOT to the parent directory containing hummbl-io/hummbl-governance}"
+: "${REMOTE_HOST:?set REMOTE_HOST to the remote-node path prefix}"
 for repo in \
-  /Users/Shared/hummbl-io/hummbl-governance \
-  $REMOTE_HOST/hummbl-governance \
-  $REMOTE_HOST/workspace/hummbl-governance
+  "$SHARED_ROOT/hummbl-io/hummbl-governance" \
+  "$REMOTE_HOST/hummbl-governance" \
+  "$REMOTE_HOST/workspace/hummbl-governance"
 do
+  [ -d "$repo" ] || { echo "SKIP:$repo (missing)"; continue; }
   echo "REPO:$repo"
   git -c safe.directory="$repo" -C "$repo" branch --show-current
   git -c safe.directory="$repo" -C "$repo" rev-parse HEAD

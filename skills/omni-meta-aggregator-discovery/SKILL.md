@@ -1,9 +1,9 @@
 ---
 name: omni-meta-aggregator-discovery
 description: >
-  Phase -1 Discovery skill for the HUMMBL Omni-Meta Sovereign Mesh (HUAOMP ⊗ MTSMU).
+  Phase -1 Discovery skill for the HUMMBL Omni-Meta Independent Mesh (HUAOMP ⊗ MTSMU).
   Formalizes the epistemic architecture for an Aggregator-of-Aggregators across 20 global domains,
-  establishes the 12-cell sovereign epistemic matrix, and produces the Phase -1 specification
+  establishes the 12-cell independent epistemic matrix, and produces the Phase -1 specification
   with 5-pillar ingestion boundaries, CER normalization, MTSMU invariant extraction, and MCP interface.
 version: 0.1.0
 execution-mode: advisory
@@ -22,15 +22,15 @@ status: candidate
 
 # Omni-Meta Aggregator Discovery (Phase -1)
 
-Discovery skill for the **HUMMBL Omni-Meta Sovereign Mesh** — an epistemic **Aggregator-of-Aggregators**
+Discovery skill for the **HUMMBL Omni-Meta Independent Mesh** — an epistemic **Aggregator-of-Aggregators**
 designed to ingest, de-bias, normalize, and synthesize heterogeneous data streams across media,
 financial markets, legal dockets, scientific research, and crowd prediction platforms.
 
 ## When to Use
 
-- Initiating Phase -1 Discovery for a new sovereign epistemic architecture
+- Initiating Phase -1 Discovery for a new independent epistemic architecture
 - Formalizing an Aggregator-of-Aggregators across heterogeneous domains
-- Establishing HUAOMP ⊗ MTSMU tensor architecture with 12-cell sovereign matrix
+- Establishing HUAOMP ⊗ MTSMU tensor architecture with 12-cell independent matrix
 - Defining 5-pillar ingestion boundaries (Inform, Capital, Lex, Scientia, Vox)
 - Specifying Canonical Event Record (CER) normalization and Bayesian evidence tensors
 - Designing MCP server interfaces for cross-domain ground-truth queries
@@ -95,7 +95,7 @@ Every aggregator classified as: ⟨Domain, Mechanism, TrustTier, LatencyClass, I
 17. Reviews, Critics & Sentiment
 18. Global News & Fact-Checkers
 19. Prediction Markets & Open Data
-20. **Epistemic Meta-Tier** (HUMMBL Omni-Meta Sovereign Mesh)
+20. **Epistemic Meta-Tier** (HUMMBL Omni-Meta Independent Mesh)
 
 ## Execution Procedure
 
@@ -112,7 +112,7 @@ Every aggregator classified as: ⟨Domain, Mechanism, TrustTier, LatencyClass, I
 ## Deliverables
 
 - Phase -1 specification document (Markdown)
-- 12-cell sovereign epistemic matrix (HUAOMP ⊗ MTSMU)
+- 12-cell independent epistemic matrix (HUAOMP ⊗ MTSMU)
 - 20-domain pillar catalog with canonical aggregators
 - 5-pillar ingestion boundary specification
 - CER structure + Bayesian evidence tensor schema
