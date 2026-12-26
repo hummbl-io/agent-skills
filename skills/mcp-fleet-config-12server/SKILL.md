@@ -102,7 +102,7 @@ and performs automated health checks.
     },
     "filesystem": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/workspace"]
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "${HOME}"]
     },
     "memory": {
       "command": "npx",
@@ -207,7 +207,7 @@ done
 
 - Config writes are `AGENT_LOCAL_CONFIG` mutations (permitted)
 - No credential values in config (only paths and public URLs)
-- Filesystem server restricted to `$HOME` scope
+- Filesystem server restricted to `$HOME` scope — resolve `${HOME}` to the operator's existing absolute home path when writing both configs; never write the literal placeholder
 
 ## Related Skills
 

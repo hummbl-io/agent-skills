@@ -49,9 +49,12 @@ Fallback: curl API (below) if `tea` hangs or output is ambiguous. Use API for sp
 
 ### 1. Fetch the file list (canonical source of truth — machine evidence)
 
-**Gitea (Workstation)**:
+**Gitea (Workstation)** — requires `GITEA_BASE_URL` and `GITEA_TOKEN` to be set; stop the check if either is unset or the request fails (a stale `/tmp/pr-files.json` must never produce a PASS):
 ```bash
-curl -s -H "Authorization: token $GITEA_TOKEN" \
+: "${GITEA_BASE_URL:?set GITEA_BASE_URL to the Gitea base URL}"
+: "${GITEA_TOKEN:?set GITEA_TOKEN}"
+rm -f /tmp/pr-files.json
+curl -sf -H "Authorization: token $GITEA_TOKEN" \
   "${GITEA_BASE_URL}/api/v1/repos/<owner>/<repo>/pulls/<n>/files?limit=50" \
   -o /tmp/pr-files.json
 ```
@@ -64,8 +67,10 @@ gh api repos/<owner>/<repo>/pulls/<n>/files --paginate > /tmp/pr-files.json
 ### 2. Fetch the PR body (machine evidence)
 
 ```bash
-# Gitea
-curl -s -H "Authorization: token $GITEA_TOKEN" \
+# Gitea — same preconditions as step 1; fail rather than reuse a stale file
+: "${GITEA_BASE_URL:?set GITEA_BASE_URL to the Gitea base URL}"
+rm -f /tmp/pr-meta.json
+curl -sf -H "Authorization: token $GITEA_TOKEN" \
   "${GITEA_BASE_URL}/api/v1/repos/<owner>/<repo>/pulls/<n>" \
   -o /tmp/pr-meta.json
 # GitHub

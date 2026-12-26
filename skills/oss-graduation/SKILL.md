@@ -39,7 +39,7 @@ python scripts/scan-sensitive-pre-commit.py --path <package-root>
 
 If no scanner exists, run manual grep:
 ```bash
-grep -rE "<internal-host>|<tailnet-id>\.ts\.net|100\.[0-9]+\.[0-9]+\.[0-9]+|gho_|sk-or-v1|DASHBOARD_TOKEN|BUS_TOKEN|/c/Users/<username>|_state/|_internal/" <package-root>/
+grep -rE "[a-zA-Z0-9-]+\.ts\.net|100\.[0-9]+\.[0-9]+\.[0-9]+|gho_|sk-or-v1|DASHBOARD_TOKEN|BUS_TOKEN|/c/Users/[^/[:space:]\"']+|/home/[^/[:space:]\"']+|~|_state/|_internal/" <package-root>/
 ```
 
 **FAIL if**: any internal hostnames, IPs, tokens, operator names, internal paths, or fleet infrastructure details are found.
@@ -51,7 +51,7 @@ grep -rE "<internal-host>|<tailnet-id>\.ts\.net|100\.[0-9]+\.[0-9]+\.[0-9]+|gho_
 Check for references to fleet-internal concepts that have no place in a public package:
 
 ```bash
-grep -rE "<host-1>|<host-2>|fleet|bus-global|coordination bus|HUMMBL fleet|operator|<operator-name>" <package-root>/
+grep -rE "fleet|bus-global|coordination bus|HUMMBL fleet|operator|[a-zA-Z0-9-]+\.ts\.net|_state/|_internal/" <package-root>/
 ```
 
 **Exceptions**: the word "fleet" in generic documentation (e.g., "multi-agent fleet") is acceptable. References to specific machines, operators, or internal tools are not.
