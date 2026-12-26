@@ -5,6 +5,8 @@ license: Apache-2.0
 when_to_use: Enabling EP overlap to hide dispatch/combine latency, or tracing a throughput regression to an EP overlap config change; 'overlap_moe_expert_parallel_comm', 'delay_wgrad_compute', 'flex dispatcher', 'DeepEP overlap', 'HybridEP overlap'.
 version: "0.1.0"
 execution-mode: side_effecting
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-mbridge-perf-expert-parallel-overlap"
 ---
 
 # MoE Expert-Parallel Overlap Skill

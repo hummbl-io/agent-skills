@@ -6,6 +6,7 @@ execution-mode: side_effecting
 argument-hint: "<commit-or-pr> [--dry-run]"
 category: backend-infra
 status: candidate
+author: "HUMMBL"
 ---
 # [rollback] | Structured Rollback
 

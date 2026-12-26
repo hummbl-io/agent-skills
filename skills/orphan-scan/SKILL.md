@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "[DIRECTORY] [INDEX_FILE]"
 category: cognitive
 status: candidate
+author: "HUMMBL"
 ---
 # Orphan Scan
 

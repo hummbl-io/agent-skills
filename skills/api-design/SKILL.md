@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "\"API_NAME or RESOURCE\" (e.g., \"governance API\", \"agent registry API\")"
 category: backend-infra
 status: candidate
+author: "HUMMBL"
 ---
 # API Design
 

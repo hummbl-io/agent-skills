@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "<source-file> [--format csv|json|markdown] [--filter EXPR] [--limit N]"
 category: data-science
 status: candidate
+author: "HUMMBL"
 ---
 # Data Export
 

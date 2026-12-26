@@ -9,6 +9,7 @@ argument-hint: "[repo | diff | history]"
 category: security
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 ## Context Gathering
 

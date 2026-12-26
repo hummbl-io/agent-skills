@@ -5,6 +5,8 @@ license: Apache-2.0
 when_to_use: Training MoE at long sequence lengths, or investigating a commit that caused long-context MoE OOM or degraded throughput; 'long context MoE', '128k tokens', 'CP sizing for long sequences', 'selective recompute long context', 'MoE long-context OOM'.
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-mbridge-perf-moe-long-context"
 ---
 
 # MoE Long-Context Training

@@ -6,6 +6,7 @@ execution-mode: remedial
 argument-hint: "<test_path::test_name or -k \"pattern\">"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Debug Test Command
 

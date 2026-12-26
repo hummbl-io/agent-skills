@@ -6,6 +6,9 @@ version: 0.1.0
 execution-mode: advisory
 category: dev-tools
 status: candidate
+author: "Anthropic"
+license: "Apache-2.0"
+source: "https://github.com/anthropics/skills/tree/5128e1865d670f5d6c9cef000e6dfc4e951fb5b9/skills/claude-api"
 ---
 # Building LLM-Powered Applications with Claude
 

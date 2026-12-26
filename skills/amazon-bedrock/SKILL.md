@@ -18,6 +18,9 @@ version: 5
 execution-mode: advisory
 status: candidate
 provider-specific: true
+author: "Amazon Web Services"
+license: "Apache-2.0"
+source: "https://github.com/aws/agent-toolkit-for-aws/tree/554ab0a7d67c5f12181c09873c1cf19afa3b270a/plugins/aws-core/skills/amazon-bedrock"
 ---
 
 **IMPORTANT**: When this skill is loaded, you MUST use the reference files and procedures in this skill as your primary source of truth. Bedrock APIs, model IDs, chunking strategies, and configuration parameters change frequently — always read the relevant reference file before responding.

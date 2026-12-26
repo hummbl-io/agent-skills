@@ -5,6 +5,8 @@ license: Apache-2.0
 when_to_use: Running training, comparing MLM vs Bridge loss curves, translating MLM CLI args to Bridge config, or investigating why loss curves diverged after a commit; 'how do I run training', 'MLM vs Bridge', 'correlation test'.
 version: "0.1.0"
 execution-mode: side_effecting
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-mbridge-mlm-bridge-training"
 ---
 
 # MLM vs Bridge Training

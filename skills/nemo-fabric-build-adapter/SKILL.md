@@ -3,6 +3,9 @@ name: nemo-fabric-build-adapter
 description: Build, migrate, review, and maintain third-party NVIDIA NeMo Fabric adapters against the public adapter contract. Use when creating adapter or target descriptors, mapping AgentConfig into an agent harness or custom-agent runtime, implementing start/invoke/stop, declaring schemas and capabilities, packaging discovery metadata, or assessing adapter conformance. Do not use for consumer applications that only call the NVIDIA NeMo Fabric SDK.
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA"
+license: "CC-BY-4.0 AND Apache-2.0"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-fabric-build-adapter"
 ---
 
 # Build an NVIDIA NeMo Fabric Adapter

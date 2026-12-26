@@ -17,6 +17,7 @@ version: 0.2.0
 execution-mode: advisory
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 
 # Goldplate-Bespoke

@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: <color1> <color2> or <file-or-url>
 category: governance-compliance
 status: candidate
+author: "HUMMBL"
 ---
 # Color Contrast Checker Command
 

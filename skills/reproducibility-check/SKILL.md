@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "<paper-or-repo> [--level full|partial|computational]"
 category: fleet-ops
 status: candidate
+author: "HUMMBL"
 ---
 # reproducibility-check | Research Reproducibility Verification
 

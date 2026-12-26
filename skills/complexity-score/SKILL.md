@@ -9,6 +9,7 @@ argument-hint: "[PATH] [--threshold N] [--top N]"
 category: dev-tools
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 # Complexity Score
 

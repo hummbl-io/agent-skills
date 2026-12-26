@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "<url_or_file> [--level A|AA|AAA] [--format summary|detailed]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Accessibility Audit
 

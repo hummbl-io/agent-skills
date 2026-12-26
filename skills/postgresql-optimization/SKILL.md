@@ -3,6 +3,9 @@ name: postgresql-optimization
 description: 'PostgreSQL-specific development assistant focusing on unique PostgreSQL features, advanced data types, and PostgreSQL-exclusive capabilities. Covers JSONB operations, array types, custom types, range/geometric types, full-text search, window functions, and PostgreSQL extensions ecosystem.'
 version: "0.1.0"
 execution-mode: advisory
+author: "GitHub Awesome Copilot contributors"
+license: "MIT"
+source: "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/postgresql-optimization"
 ---
 
 # PostgreSQL Development Assistant

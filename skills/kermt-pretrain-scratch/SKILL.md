@@ -12,6 +12,8 @@ metadata:
 # shared with kermt-continue-pretrain; the differences are documented below.
 version: "0.1.0"
 execution-mode: side_effecting
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/plugins/nvidia-bionemo/skills/kermt-pretrain-scratch"
 ---
 
 # kermt-pretrain-scratch

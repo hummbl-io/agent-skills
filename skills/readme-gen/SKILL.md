@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "[repo-path] [--refresh]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # [readme-gen]
 

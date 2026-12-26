@@ -5,6 +5,7 @@ version: 0.1.0
 execution-mode: advisory
 category: governance-compliance
 status: candidate
+author: "HUMMBL"
 ---
 
 # HUMMBL Business Review

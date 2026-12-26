@@ -6,6 +6,7 @@ execution-mode: remedial
 argument-hint: <description of feature or fix>
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # TDD Command
 

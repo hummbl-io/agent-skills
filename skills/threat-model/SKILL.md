@@ -8,6 +8,7 @@ status: tested
 category: security
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 # Threat Model Command
 

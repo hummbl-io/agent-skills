@@ -14,6 +14,9 @@ version: 3
 argument-hint: '[app directory path or GitHub URL]'
 execution-mode: advisory
 status: candidate
+author: "Amazon Web Services"
+license: "Apache-2.0"
+source: "https://github.com/aws/agent-toolkit-for-aws/tree/554ab0a7d67c5f12181c09873c1cf19afa3b270a/plugins/aws-core/skills/launch-with-aws"
 ---
 
 # Launch with AWS

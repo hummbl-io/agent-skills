@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "[triage | investigate DESCRIPTION] [--repo owner/repo]"
 category: security
 status: candidate
+author: "HUMMBL"
 ---
 
 # Incident Command
