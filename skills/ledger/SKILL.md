@@ -6,6 +6,7 @@ execution-mode: side_effecting
 argument-hint: "[post \"CONTENT\" | query [--type lesson] | search \"TERM\" | reindex | boot | status]"
 category: fleet-ops
 status: candidate
+author: "HUMMBL"
 ---
 ## Context Gathering
 

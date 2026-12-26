@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "<from-ref> [<to-ref>]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Changelog Command
 

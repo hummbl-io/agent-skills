@@ -143,7 +143,7 @@ def table(rows):
 def catalog_section(rows):
     universal = [r for r in rows if not r["fleet"]]
     fleet = [r for r in rows if r["fleet"]]
-    upstream = sorted({r["author"] for r in rows if r["author"] not in ("HUMMBL", NOT_LISTED)})
+    upstream = sorted({r["author"] for r in rows if r["author"] != NOT_LISTED and not r["author"].startswith("HUMMBL")})
     parts = [
         f"## Skills Catalog ({len(rows)} Total)",
         "",

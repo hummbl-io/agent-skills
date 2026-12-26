@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: <directory or file to scan>
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Dead Code Finder
 

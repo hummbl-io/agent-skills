@@ -5,6 +5,9 @@ version: 0.1.0
 execution-mode: advisory
 category: dev-tools
 status: candidate
+author: "Anthropic"
+license: "Apache-2.0"
+source: "https://github.com/anthropics/skills/tree/00756142ab04c82a447693cf373c4e0c554d1005/skills/frontend-design"
 ---
 # Frontend Design
 

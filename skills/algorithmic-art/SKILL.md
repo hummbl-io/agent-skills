@@ -7,6 +7,9 @@ category: dev-tools
 status: candidate
 providers:
   optional: [node(emitted)]
+author: "HUMMBL, adapted from Anthropic"
+license: "Apache-2.0"
+source: "https://github.com/anthropics/skills/tree/ef740771ac901e03fbca3ce4e1c453a96010f30a/skills/algorithmic-art"
 ---
 
 # Algorithmic Art

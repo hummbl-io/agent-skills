@@ -9,6 +9,7 @@ status: tested
 category: security
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 ## Context Gathering
 

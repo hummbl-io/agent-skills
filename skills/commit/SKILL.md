@@ -6,6 +6,7 @@ execution-mode: side_effecting
 argument-hint: "[-m \"message\"] (or auto-generate from diff)"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Commit Command
 

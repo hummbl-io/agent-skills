@@ -6,6 +6,7 @@ execution-mode: side_effecting
 argument-hint: "[status | engage <mode> --reason \"...\"]"
 category: security
 status: candidate
+author: "HUMMBL"
 ---
 ## Context Gathering
 

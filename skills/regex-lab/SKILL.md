@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "<pattern_or_description> [--action build|test|explain|optimize]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Regex Lab
 

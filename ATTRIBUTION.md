@@ -122,11 +122,16 @@ Source: [NVIDIA/skills](https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e
 **License:** Apache License 2.0 (see `LICENSE.txt` in each skill folder).
 **Copyright:** Copyright 2026 Anthropic, PBC.
 
+`claude-api` and `frontend-design` link to the older versions they were copied
+from.
+
 Source: [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) at commit `719bc4d770751e89b8937629f83a2f87bcdef070`.
 
 | Skill | Original | Text |
 |:---|:---|:---|
 | `canvas-design` | [`skills/canvas-design`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/canvas-design) | Differs |
+| `claude-api` | [`skills/claude-api`](https://github.com/anthropics/skills/tree/5128e1865d670f5d6c9cef000e6dfc4e951fb5b9/skills/claude-api) | Differs |
+| `frontend-design` | [`skills/frontend-design`](https://github.com/anthropics/skills/tree/00756142ab04c82a447693cf373c4e0c554d1005/skills/frontend-design) | Differs |
 | `internal-comms` | [`skills/internal-comms`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/internal-comms) | Differs |
 | `mcp-builder` | [`skills/mcp-builder`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder) | Differs |
 | `skill-creator` | [`skills/skill-creator`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator) | Differs |
@@ -134,6 +139,18 @@ Source: [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770
 | `theme-factory` | [`skills/theme-factory`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/theme-factory) | Same |
 | `web-artifacts-builder` | [`skills/web-artifacts-builder`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder) | Same |
 | `webapp-testing` | [`skills/webapp-testing`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing) | Differs |
+
+### Adapted from Anthropic
+
+HUMMBL rewrote these skills from Anthropic's originals. Little of the original
+wording remains.
+**License:** Apache License 2.0 (see `LICENSE.txt` in each skill folder).
+**Copyright of the originals:** Copyright 2026 Anthropic, PBC.
+
+| Skill | Original |
+|:---|:---|
+| `algorithmic-art` | [`skills/algorithmic-art`](https://github.com/anthropics/skills/tree/ef740771ac901e03fbca3ce4e1c453a96010f30a/skills/algorithmic-art) |
+| `brand-guidelines` | [`skills/brand-guidelines`](https://github.com/anthropics/skills/tree/ef740771ac901e03fbca3ce4e1c453a96010f30a/skills/brand-guidelines) |
 
 ### Copied from Amazon Web Services
 
@@ -176,6 +193,9 @@ Source: [google-deepmind/science-skills](https://github.com/google-deepmind/scie
 ## HUMMBL
 
 Skills that list HUMMBL as their author are HUMMBL's own work.
+`caveman-ponytail` builds on ideas from
+[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) and
+[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail).
 **License:** Apache License 2.0 (see [LICENSE](LICENSE)), unless the skill's own `license` field says otherwise.
 **Copyright:** © 2026 Reuben Bowlby. All rights reserved.
 
