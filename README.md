@@ -1,6 +1,6 @@
 # HUMMBL Universal Agent Skills (v1.0.0)
 
-A curated, open-source library of **1,280 AI agent skills** (1,062 universal + 218 fleet operations), workflows, evaluation harnesses, and cognitive tools.
+A curated, open-source library of **1,279 AI agent skills** (1,061 universal + 218 fleet operations), workflows, evaluation harnesses, and cognitive tools.
 
 Compatible with **Cursor, Claude Code, Antigravity CLI, OpenCode, and Codex**.
 
@@ -77,11 +77,11 @@ service-specific MCP adapters. Each entry includes its source and maturity
 boundary. It also identifies the Node Base120 technical canary and its release
 hold. The official skill above retains its own versioned offline snapshot.
 
-## Skills Catalog (1280 Total)
+## Skills Catalog (1279 Total)
 
 This catalog is generated from each skill's `SKILL.md` frontmatter by `scripts/build_catalog.py`. Regenerate with `python scripts/build_catalog.py` after adding or editing skills.
 
-### Universal skills (1062)
+### Universal skills (1061)
 
 Skills marked † contain references to the `~/.agents` runtime path in their `SKILL.md`; they are published for reference but assume the HUMMBL runtime environment.
 
@@ -903,7 +903,6 @@ Skills marked † contain references to the `~/.agents` runtime path in their `S
 | [`routing-gap`](skills/routing-gap/SKILL.md) † | HUMMBL | Apache-2.0 | Find skills with no routing entries in skill-routing.md, and routing entries pointing to skills that don't exist. Detects invisible skills and phantom routes. |
 | [`rtk`](skills/rtk/SKILL.md) | HUMMBL | Apache-2.0 | CLI proxy that compresses bash command outputs before agent reads them. Single Rust binary, zero dependencies, <10ms overhead, 60-90% fewer tokens on common dev commands. 100+ supported commands (git, grep, ls, cat, test runners, build tools, linters, package managers). Hook-based: auto-rewrites `git status` -> `rtk git status` before execution. Agent receives compact output without calling rtk explicitly. Use when user says "rtk", "rust token killer", "compress command output", "compact bash output", or wants CLI-level token compression (vs caveman-mode for prose, vs ponytail for code, vs headroom for full proxy). Source: rtk-ai/rtk (74K stars, Apache 2.0) — github.com/rtk-ai/rtk |
 | [`rtvi-cv-customize-model`](skills/rtvi-cv-customize-model/SKILL.md) | NVIDIA CORPORATION <info@nvidia.com> | Apache-2.0 | How to swap the DeepStream CV detection model in the VSS Alerts Blueprint verification (2d_cv) mode - covers ONNX export, custom bbox parsers, compose mount gotchas, nvinfer config, runtime TRT engine build, deployment, and a segmentation-capable model addendum handoff. |
-| [`rtvi-cv-scaffold-vss-service`](skills/rtvi-cv-scaffold-vss-service/SKILL.md) | NVIDIA CORPORATION <info@nvidia.com> | NVIDIA Proprietary | Scaffold a standalone RTVI CV microservice that plugs into VSS Search and Alerts profiles via Kafka mdx-raw. The shipped scaffold script is a YOLO26 reference implementation (ONNX, labels, custom parser required). Use when building a new perception microservice repo, validating the VSS integration contract, extending that scaffold for segmentation frame-mask payloads, or scaffolding with placeholders before customer YOLO26 assets exist. For swapping the detector in the stock vss-rt-cv container, use rtvi-cv-customize-model instead. Live DeepStream integration cannot run until the customer-supplied ONNX, labels file, and parser library exist. |
 | [`rtvi-vlm-customize-model`](skills/rtvi-vlm-customize-model/SKILL.md) | NVIDIA CORPORATION <info@nvidia.com> | Apache-2.0 | How to swap the VLM in the VSS Alerts Blueprint — covers RTVI-VLM microservice deployment methods, all three VLM consumers (rtvi-vlm, vlm-as-verifier, vss-agent), and health checks. |
 | [`rtx-remix-modding`](skills/rtx-remix-modding/SKILL.md) | scfitzpatric <scfitzpatric@nvidia.com> | Apache-2.0 | Mod or remaster a game with RTX Remix - open and edit projects, swap textures and models. Connect to the Remix Toolkit App via MCP. Not for non-Remix game interaction. |
 | [`rules-evolve`](skills/rules-evolve/SKILL.md) † | HUMMBL | Apache-2.0 | Score .claude/rules/ files for relevance, overlap, and context budget cost — archive/compress/merge recommendations |
