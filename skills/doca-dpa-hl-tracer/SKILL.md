@@ -52,7 +52,7 @@ capture → decode → render pipeline. Open
 events does it expose*, *what is the trace-overhead vs
 fidelity tradeoff*, or *how does it slot into a DPA debug
 loop alongside [`doca-dpa`](../../libs/doca-dpa/SKILL.md)
-and [`doca-debug`](../../doca-debug/SKILL.md)*. If DPA is not
+and [`doca-debug`](../doca-debug/SKILL.md)*. If DPA is not
 the right surface for the user's question (e.g. the bug is
 host-side, the bug is in the DPACC-produced image, the user
 wants raw cycle counts), the path-selection rule in
@@ -114,7 +114,7 @@ the load-bearing piece; the worked example is one instance.
   produced?"*. Answered by the version-overlay in
   [`CAPABILITIES.md ## Version compatibility`](CAPABILITIES.md#version-compatibility),
   which redirects to the canonical
-  [`doca-version`](../../doca-version/SKILL.md) chain and
+  [`doca-version`](../doca-version/SKILL.md) chain and
   adds the *tracer ↔ `doca-dpa` library ↔ DPACC compiler*
   match rule.
 - **"The capture file looks empty / decode failed — is the
@@ -161,7 +161,7 @@ write a DPA kernel (that audience belongs in
 DOCA DPA / DPACC / DPA-Comms / DPA-Verbs guides), and **not**
 the right place for raw per-instruction cycle profiling
 (different surface, different tool — route via
-[`doca-public-knowledge-map ## DOCA tools`](../../doca-public-knowledge-map/SKILL.md#doca-tools)).
+[`doca-public-knowledge-map ## DOCA tools`](../doca-public-knowledge-map/SKILL.md#doca-tools)).
 
 The tracer is shipped as a **CLI binary** under
 `/opt/mellanox/doca/tools/`, not a library you link against.
@@ -182,7 +182,7 @@ the DPA-side workload it traces can be C compiled by DPACC
 or any other DPA translation unit DPACC accepts — and
 routes per-language questions to the public DPA / DPACC
 guides via
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md).
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md).
 
 ## When to load this skill
 
@@ -217,9 +217,9 @@ already brought a DPA workload up at least once. Concretely:
 Do **not** load this skill for general DOCA orientation,
 DPA-side programming model questions, raw cycle profiling,
 or DOCA / DPACC install. For those, route to
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md),
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md),
 [`doca-dpa`](../../libs/doca-dpa/SKILL.md), or
-[`doca-setup`](../../doca-setup/SKILL.md).
+[`doca-setup`](../doca-setup/SKILL.md).
 
 ## What this skill provides
 
@@ -325,31 +325,31 @@ contain — and pull requests should not add:
   what the workload does at the DPA programming event
   layer. Conflating the library with the tracer is the
   most common DPA-debug first-touch error.
-- [`doca-debug`](../../doca-debug/SKILL.md) — the
+- [`doca-debug`](../doca-debug/SKILL.md) — the
   cross-cutting debug ladder. The tracer slots in at the
   *runtime* layer as the DPA-side ground truth before any
   DPA-side perf or correctness conclusion is made.
-- [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)
+- [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)
   — routing to the public DOCA DPA Tools page on
   `docs.nvidia.com` and the rest of the public DOCA
   documentation set.
-- [`doca-version`](../../doca-version/SKILL.md) — canonical
+- [`doca-version`](../doca-version/SKILL.md) — canonical
   DOCA version-handling rules. The `## Version
   compatibility` section in [`CAPABILITIES.md`](CAPABILITIES.md)
   is a concise overlay that redirects here for the body
   and adds the *tracer ↔ `doca-dpa` library ↔ DPACC
   compiler* matching rule.
-- [`doca-setup`](../../doca-setup/SKILL.md) — env
+- [`doca-setup`](../doca-setup/SKILL.md) — env
   preparation, install verification, DPACC compiler
   install / verification, BlueField mode (the DPA
   processor must be exposed before any tracing is
   meaningful), and the *I have no install yet* path with
   the public NGC DOCA container.
-- [`doca-structured-tools-contract`](../../doca-structured-tools-contract/SKILL.md)
+- [`doca-structured-tools-contract`](../doca-structured-tools-contract/SKILL.md)
   — the bundle's detect → prefer → fall back → report
   contract for structured helper tools. The command
   appendix in [`TASKS.md`](TASKS.md) honors this contract.
-- [`doca-programming-guide`](../../doca-programming-guide/SKILL.md)
+- [`doca-programming-guide`](../doca-programming-guide/SKILL.md)
   — general DOCA programming patterns shared by every
   library / tool surface, including the cross-library
   `DOCA_ERROR_*` taxonomy this tool's host-side error
@@ -362,7 +362,7 @@ primitives the DPA kernel itself calls) and
 are **different artifacts** that the tracer's *DPA
 programming events* surface visibly names; for the
 DPA-side programming model itself, route through
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)
 to the public DOCA DPA-Comms and DPA-Verbs guides and to
 the shipped `/opt/mellanox/doca/samples/doca_dpa/` samples.
 This tool *traces* their use; it does not redefine them.

@@ -50,7 +50,7 @@ differs from the GPI sister tool on the same physical
 operation*, or *how to interpret the half-iter / full-iter
 / CUDA-side usec output and the median / p99 / jitter
 characterization*. If DOCA is not installed yet, route to
-[`doca-setup`](../../doca-setup/SKILL.md) first; if the
+[`doca-setup`](../doca-setup/SKILL.md) first; if the
 user is still deciding between GPUNetIO and GPI as a
 programming surface, the picture in
 [`../../libs/doca-gpunetio/CAPABILITIES.md#capabilities-and-modes`](../../libs/doca-gpunetio/CAPABILITIES.md#capabilities-and-modes)
@@ -194,9 +194,9 @@ pair on each host's PCIe topology. Concretely:
 
 Do **not** load this skill for general DOCA orientation,
 library API work, or installation. For those, use
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md),
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md),
 [`../../libs/doca-gpunetio/SKILL.md`](../../libs/doca-gpunetio/SKILL.md),
-or [`doca-setup`](../../doca-setup/SKILL.md). Do not load
+or [`doca-setup`](../doca-setup/SKILL.md). Do not load
 it for *application-level* real-time deadline analysis —
 this benchmark measures the WR latency through GPUNetIO,
 not the user's full pipeline.
@@ -309,18 +309,18 @@ pull requests should not add:
   [`CAPABILITIES.md ## Capabilities and modes`](CAPABILITIES.md#capabilities-and-modes)
   is the decision aid; the agent's job is to teach when
   to pick which.
-- [`doca-version`](../../doca-version/SKILL.md) — the
+- [`doca-version`](../doca-version/SKILL.md) — the
   canonical version-detection chain, four-way match
   rule. The `## Version compatibility` section here is a
   thin overlay.
-- [`doca-setup`](../../doca-setup/SKILL.md) — env
+- [`doca-setup`](../doca-setup/SKILL.md) — env
   preparation, install verification, GPU + CUDA Toolkit
   pairing, `nvidia_peermem` load, hugepages, NUMA, and
   the NGC DOCA container path.
-- [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md) —
+- [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md) —
   routing to the public DOCA documentation set and the
   CUDA Toolkit pointer.
-- [`doca-debug`](../../doca-debug/SKILL.md) — the
+- [`doca-debug`](../doca-debug/SKILL.md) — the
   cross-cutting debug ladder.
-- [`doca-hardware-safety`](../../doca-hardware-safety/SKILL.md) —
+- [`doca-hardware-safety`](../doca-hardware-safety/SKILL.md) —
   the bundle-wide hardware-safety meta-policy.
