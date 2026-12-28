@@ -38,6 +38,7 @@ export function createLambdaMonitoring(
   const errorRateAlarm = new Alarm(scope, 'ErrorRateAlarm', {
     metric: new MathExpression({
       expression: 'IF(invocations > 0, errors * 100 / invocations, 0)',
+      period: Duration.minutes(1),
       usingMetrics: {
         errors: fn.metricErrors({ period: Duration.minutes(1) }),
         invocations: fn.metricInvocations({ period: Duration.minutes(1) }),

@@ -70,10 +70,10 @@ export class ProcessingWorkflow extends AgentWorkflow<MyAgent, TaskParams> {
 
 ```typescript
 // Start a workflow
-const instance = await this.runWorkflow("ProcessingWorkflow", { taskId: "123", data: "..." });
+const instance = await this.runWorkflow("PROCESSING_WORKFLOW", { taskId: "123", data: "..." });
 
 // Send event to waiting workflow
-await this.sendWorkflowEvent("ProcessingWorkflow", workflowId, { type: "approve" });
+await this.sendWorkflowEvent("PROCESSING_WORKFLOW", workflowId, { type: "approve" });
 
 // Query workflows
 const workflow = await this.getWorkflow(workflowId);

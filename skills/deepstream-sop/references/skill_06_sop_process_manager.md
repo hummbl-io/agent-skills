@@ -615,10 +615,17 @@ class SOPVideoProcessor:
         def __init__(self, sop_video_processor: "SOPVideoProcessor"):
             super().__init__()
             self._sop_video_processor = sop_video_processor
-            # Queue sized for max_length_sec of frames + headroom
-            fps = sop_video_processor._chunk_params.fps if sop_video_processor._chunk_params.fps and sop_video_processor._chunk_params.fps >= 1 else 30.0
-            max_length_sec = max(sop_video_processor._chunk_params.max_length_sec, 1)
-            max_queue_size = max(int(fps * max_length_sec + 10), 30)
+            # Queue sized for the selected chunking horizon + headroom.
+            # Uniform chunks run chunk_length_sec and can far exceed
+            # max_length_sec, so the queue must cover whichever the
+            # configured algorithm can hold (see "Uniform chunking").
+            params = sop_video_processor._chunk_params
+            fps = params.fps if params.fps and params.fps >= 1 else 30.0
+            horizon_sec = params.chunk_length_sec if (
+                params.algorithm == "uniform" and params.chunk_length_sec
+            ) else params.max_length_sec
+            queue_sec = max(horizon_sec or 1, 1)
+            max_queue_size = max(int(fps * queue_sec + 10), 30)
             self.decoded_frame_queue = Queue(maxsize=max_queue_size)
             self._lock = threading.Lock()
             self.new_frame_event = threading.Event()
