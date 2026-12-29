@@ -63,7 +63,7 @@ prove it actually runs"* flow. Open
 *what the engine actually offloads vs falls back to*,
 *when the engine is a perf win vs not*, or *how to verify
 offload actually engaged*. If DOCA is not installed yet,
-route to [`doca-setup`](../../doca-setup/SKILL.md) first.
+route to [`doca-setup`](../doca-setup/SKILL.md) first.
 If the user is building a new SHA pipeline from scratch
 (not wrapping an existing OpenSSL-based one), this skill
 is the wrong surface — route to
@@ -318,24 +318,24 @@ pull requests should not add:
   task; the library exposes both one-shot and partial-
   hash per
   [`../../libs/doca-sha/CAPABILITIES.md#capabilities-and-modes`](../../libs/doca-sha/CAPABILITIES.md#capabilities-and-modes).
-- [`doca-version`](../../doca-version/SKILL.md) — the
+- [`doca-version`](../doca-version/SKILL.md) — the
   canonical version-detection chain. The engine has a
   TWO-axis version overlay (DOCA-side and OpenSSL-side);
   the version skill carries the four-way match rule
   this skill layers on top of.
-- [`doca-debug`](../../doca-debug/SKILL.md) — the
+- [`doca-debug`](../doca-debug/SKILL.md) — the
   cross-cutting debug ladder. The engine surfaces its
   own error taxonomy; when the cause is below DOCA
   (driver, firmware), the taxonomy hands off here.
-- [`doca-setup`](../../doca-setup/SKILL.md) — env
+- [`doca-setup`](../doca-setup/SKILL.md) — env
   preparation, install verification, the `libssl-dev`
   install path, and the NGC DOCA container path.
-- [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md) —
+- [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md) —
   routing to the public DOCA SHA documentation set on
   `docs.nvidia.com/doca/sdk/` and to the OpenSSL
   ENGINE / `openssl-engine` upstream documentation on
   `openssl.org`.
-- [`doca-hardware-safety`](../../doca-hardware-safety/SKILL.md) —
+- [`doca-hardware-safety`](../doca-hardware-safety/SKILL.md) —
   the bundle-wide hardware-safety meta-policy. The
   engine binds to a specific PCIe device; the
   `set_pci_addr` ctrl is the artifact-specific overlay,

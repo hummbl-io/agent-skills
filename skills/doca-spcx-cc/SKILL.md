@@ -52,7 +52,7 @@ live-link / contention precondition. Open
 does the tool surface*, or *what is the safety posture for
 loading a custom CC algorithm on a production fabric*. If
 DOCA is not installed yet, route to
-[`doca-setup`](../../doca-setup/SKILL.md) first.
+[`doca-setup`](../doca-setup/SKILL.md) first.
 
 This skill is the **next-gen programmable-CC surface**.
 [`doca-pcc`](../../libs/doca-pcc/SKILL.md) is the established
@@ -123,7 +123,7 @@ load-bearing piece; the worked example is one instance.
   version-overlay in
   [`CAPABILITIES.md ## Version compatibility`](CAPABILITIES.md#version-compatibility),
   which redirects to the canonical
-  [`doca-version`](../../doca-version/SKILL.md) chain
+  [`doca-version`](../doca-version/SKILL.md) chain
   and adds the *tool ↔ `doca-pcc` library ↔ DPACC
   compiler ↔ firmware custom-PCC slot* match rule.
 - **"My SPCX session errored — is it the tool, the
@@ -172,7 +172,7 @@ guide and the
 **not** the right place for default factory PCC
 configuration (no host-side library or SPCX tool needed;
 route via
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)).
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)).
 
 The tool is shipped as a **CLI binary** under
 `/opt/mellanox/doca/tools/`, not a library you link
@@ -191,7 +191,7 @@ DPA-side translation unit written in the language DPACC
 accepts. The skill keeps workflow guidance
 language-neutral and routes per-language questions to
 the public DOCA SPCX / DOCA PCC / DPACC guides via
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md).
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md).
 
 ## When to load this skill
 
@@ -224,10 +224,10 @@ Do **not** load this skill for general DOCA orientation,
 DPA-side algorithm authoring detail, raw cycle profiling
 of the DPA, the factory PCC algorithm shipped in the
 firmware, or DOCA install. For those, route to
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md),
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md),
 [`doca-pcc`](../../libs/doca-pcc/SKILL.md),
 [`doca-dpa`](../../libs/doca-dpa/SKILL.md), or
-[`doca-setup`](../../doca-setup/SKILL.md).
+[`doca-setup`](../doca-setup/SKILL.md).
 
 ## What this skill provides
 
@@ -380,7 +380,7 @@ should not add:
   observability surface; the PCC counter tool is the
   cheaper *"is anything happening on this port"*
   first step before / during an SPCX evaluation.
-- [`doca-hardware-safety`](../../doca-hardware-safety/SKILL.md)
+- [`doca-hardware-safety`](../doca-hardware-safety/SKILL.md)
   — the bundle-wide hardware-safety meta-policy
   (pre-flight inventory, OOB requirement,
   replica-first, observability-before-workload,
@@ -389,37 +389,37 @@ should not add:
   on the meta-policy; deploying a wrong CC algorithm
   on a production fabric is a *meta-policy STOP*
   case.
-- [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)
+- [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)
   — routing to the public DOCA SPCX programming
   guide, the public DOCA PCC programming guide, the
   public DOCA DPA / DPACC guides, and the rest of
   the public DOCA documentation set.
-- [`doca-version`](../../doca-version/SKILL.md) —
+- [`doca-version`](../doca-version/SKILL.md) —
   canonical DOCA version-handling rules. The
   `## Version compatibility` section in
   [`CAPABILITIES.md`](CAPABILITIES.md) is a concise
   overlay that redirects here for the body and adds
   the *tool ↔ `doca-pcc` library ↔ DPACC ↔ firmware
   custom-PCC slot* matching rule.
-- [`doca-setup`](../../doca-setup/SKILL.md) — env
+- [`doca-setup`](../doca-setup/SKILL.md) — env
   preparation, install verification, DPACC compiler
   install / verification, BlueField firmware
   configuration (custom-PCC slot enablement is a
   firmware-level setting), and the *I have no
   install yet* path with the public NGC DOCA
   container.
-- [`doca-debug`](../../doca-debug/SKILL.md) — the
+- [`doca-debug`](../doca-debug/SKILL.md) — the
   cross-cutting debug ladder. SPCX-specific debug
   layers on top of that ladder; cross-link the
   captured runtime evidence + counter snapshots
   into a `doca-debug` session when the cause is
   below DOCA.
-- [`doca-structured-tools-contract`](../../doca-structured-tools-contract/SKILL.md)
+- [`doca-structured-tools-contract`](../doca-structured-tools-contract/SKILL.md)
   — the bundle's detect → prefer → fall back →
   report contract for structured helper tools. The
   command appendix in [`TASKS.md`](TASKS.md)
   honors this contract.
-- [`doca-programming-guide`](../../doca-programming-guide/SKILL.md)
+- [`doca-programming-guide`](../doca-programming-guide/SKILL.md)
   — general DOCA programming patterns shared by
   every library / tool surface, including the
   cross-library `DOCA_ERROR_*` taxonomy this
@@ -430,6 +430,6 @@ ConnectX firmware are **not in scope** for this skill —
 those work without `doca_spcx_cc` and are configured
 through firmware-level knobs, not through any host-side
 library or tool API. Route via
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md).
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md).
 Conflating the factory PCC story with SPCX is the
 single most common programmable-CC first-touch error.
