@@ -5,6 +5,8 @@ license: Apache-2.0
 when_to_use: Training MoE VLMs, or investigating a commit that caused MoE VLM training failure or OOM; 'MoE VLM', 'multimodal MoE', 'Qwen3-VL training', 'FSDP vs 3D-parallel for VLM', 'MoE vision language model'.
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-mbridge-perf-moe-vlm-training"
 ---
 
 # MoE VLM Training

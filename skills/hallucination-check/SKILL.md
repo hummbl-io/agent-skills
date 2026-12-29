@@ -9,6 +9,7 @@ argument-hint: "[--output FILE_OR_TEXT] [--sources FILE...] [--strictness low|me
 category: governance-compliance
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 # Hallucination Check
 

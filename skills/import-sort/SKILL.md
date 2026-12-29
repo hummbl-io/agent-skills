@@ -6,6 +6,7 @@ execution-mode: remedial
 argument-hint: "[PATH] [--check|--fix] [--style pep8|google]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Import Sort
 

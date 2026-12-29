@@ -24,6 +24,8 @@ compatibility: >
   BlueField-Arm execution both supported.
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA <doca-feedback@nvidia.com>"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/plugins/nvidia-doca/skills/doca-bench"
 ---
 
 # DOCA Bench (`doca_bench`)
@@ -39,7 +41,7 @@ the cross-library micro-benchmark harness. Open
 *how to interpret throughput / latency / op-rate output without
 fooling yourself on warm-up or steady-state*. If DOCA is not
 installed yet, route to
-[`doca-setup`](../../doca-setup/SKILL.md) first; if the install
+[`doca-setup`](../doca-setup/SKILL.md) first; if the install
 version is < 2.7.0, `doca_bench` is not shipped on this host.
 
 ## Example questions this skill answers well
@@ -160,9 +162,9 @@ to measure performance of a DOCA library. Concretely:
 
 Do **not** load this skill for general DOCA orientation, library
 API work, or installation. For those, use
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md),
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md),
 the matching `libs/<library>` skill, or
-[`doca-setup`](../../doca-setup/SKILL.md). Do not load it for
+[`doca-setup`](../doca-setup/SKILL.md). Do not load it for
 *application-level* end-to-end benchmarking either — `doca_bench`
 measures the DOCA library surface, not the user's application
 above it.
@@ -243,25 +245,25 @@ contain — and pull requests should not add:
 
 ## Related skills
 
-- [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)
+- [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)
   — routing to the public DOCA Bench page on `docs.nvidia.com`
   and the rest of the public DOCA documentation set.
-- [`doca-version`](../../doca-version/SKILL.md) — the canonical
+- [`doca-version`](../doca-version/SKILL.md) — the canonical
   version-detection chain, four-way match rule, NGC container
   semantics, and headers-win-over-docs rule. The
   `## Version compatibility` section in this skill is a thin
   overlay on top of `doca-version`; the body lives there.
-- [`doca-structured-tools-contract`](../../doca-structured-tools-contract/SKILL.md)
+- [`doca-structured-tools-contract`](../doca-structured-tools-contract/SKILL.md)
   — the bundle-wide contract for structured-output helper tools.
   Bench-runner / bench-snapshot executables that satisfy the
   detect-prefer-fallback-report loop are deferred to PR2; the
   contract is consumed here in advance so the
   `## Command appendix` in [`TASKS.md`](TASKS.md) is infra-aware
   from PR1.
-- [`doca-setup`](../../doca-setup/SKILL.md) — env preparation,
+- [`doca-setup`](../doca-setup/SKILL.md) — env preparation,
   install verification, hugepages, NUMA awareness, and the *I
   have no install yet* path with the public NGC DOCA container.
-- [`doca-debug`](../../doca-debug/SKILL.md) — the cross-cutting
+- [`doca-debug`](../doca-debug/SKILL.md) — the cross-cutting
   debug ladder. Bench surfaces *its own* error taxonomy in
   [`CAPABILITIES.md ## Error taxonomy`](CAPABILITIES.md#error-taxonomy);
   when the cause turns out to be below DOCA (driver, firmware,

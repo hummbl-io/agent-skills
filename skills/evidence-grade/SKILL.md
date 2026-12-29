@@ -9,6 +9,7 @@ argument-hint: "<claim> [--sources ...]"
 category: governance-compliance
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 # Evidence Grade
 

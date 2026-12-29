@@ -9,6 +9,7 @@ argument-hint: "[--changed | <module-path>]"
 category: dev-tools
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 ## Context Gathering
 

@@ -9,6 +9,7 @@ argument-hint: "[--text \"...\"] [--file <path>] [--mode web-only|stack|deep|ext
 category: governance-compliance
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 # Claim Verify
 

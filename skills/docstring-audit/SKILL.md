@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "[PATH] [--style google|numpy|sphinx] [--coverage-threshold PCT]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Docstring Audit
 

@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "<command_name> [--style posix|git|click]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # CLI Design
 

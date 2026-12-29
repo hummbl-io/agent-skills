@@ -5,6 +5,8 @@ license: Apache-2.0
 when_to_use: Scaling context parallelism beyond KV heads, or investigating a commit that changed CP config and caused OOM or a regression; 'hierarchical_context_parallel_sizes', 'a2a+p2p', 'hierarchical CP', 'CP beyond KV heads', 'multi-level CP'.
 version: "0.1.0"
 execution-mode: remedial
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-mbridge-perf-hierarchical-context-parallel"
 ---
 
 # Hierarchical Context Parallel Skill

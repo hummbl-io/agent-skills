@@ -5,6 +5,8 @@ description: Brev instance operating guidance for NeMo-RL agents working in ~/RL
 when_to_use: Running on a Brev instance; launching nemo-rl-auto-research campaigns or long jobs; managing large logs, checkpoints, caches, datasets, Ray temp files, W&B files, or Hugging Face auth on Brev.
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-rl-brev-etiquette"
 ---
 
 # Brev Etiquette

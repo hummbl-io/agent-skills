@@ -8,6 +8,7 @@ status: tested
 category: security
 providers:
   required: [python]
+author: "HUMMBL"
 ---
 # License Audit
 

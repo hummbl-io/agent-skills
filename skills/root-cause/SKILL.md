@@ -8,6 +8,7 @@ category: dev-tools
 status: tested
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 # Root Cause Analysis
 

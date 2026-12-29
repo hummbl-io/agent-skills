@@ -5,6 +5,9 @@ version: 0.1.0
 execution-mode: advisory
 category: dev-tools
 status: candidate
+author: "Cloudflare"
+license: "Apache-2.0"
+source: "https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf"
 ---
 # Web Performance Audit
 

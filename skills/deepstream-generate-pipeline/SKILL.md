@@ -8,6 +8,8 @@ reviewed: 2026-04-27
 license: CC-BY-4.0 AND Apache-2.0
 execution-mode: advisory
 provider-specific: true
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/deepstream-generate-pipeline"
 ---
 
 # DeepStream Pipeline Builder

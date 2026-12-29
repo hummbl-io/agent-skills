@@ -19,6 +19,7 @@ export-targets:
   - claude-code
   - codex
 status: native
+author: "HUMMBL"
 ---
 
 # Internal Technical Proposal

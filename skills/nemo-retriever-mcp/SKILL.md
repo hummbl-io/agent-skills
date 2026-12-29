@@ -4,6 +4,8 @@ description: Use when a task needs to search or add documents through NeMo Retri
 license: Apache-2.0
 version: "0.1.0"
 execution-mode: side_effecting
+author: "NVIDIA"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/skills/nemo-retriever-mcp"
 ---
 
 # NeMo Retriever MCP

@@ -6,6 +6,7 @@ execution-mode: side_effecting
 argument-hint: "<good_ref> <bad_ref> [--test COMMAND] [--auto]"
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Git Bisect
 

@@ -9,6 +9,7 @@ argument-hint: "<file_or_function> [--depth N] [--include-tests]"
 category: dev-tools
 providers:
   required: [bash, python]
+author: "HUMMBL"
 ---
 # Regression Check
 

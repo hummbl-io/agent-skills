@@ -58,7 +58,7 @@ NOT the developer-side publisher library (that is
 [`doca-telemetry ## Related skills`](../../libs/doca-telemetry/SKILL.md#related-skills)),
 and NOT a DOCA Telemetry Service (DTS) deployment guide
 (route via
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)).
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)).
 Three separate surfaces; conflating them is the most
 common telemetry first-touch error.
 
@@ -128,7 +128,7 @@ instance.
   version?"*. Answered by the version-overlay in
   [`CAPABILITIES.md ## Version compatibility`](CAPABILITIES.md#version-compatibility),
   which redirects to the canonical
-  [`doca-version`](../../doca-version/SKILL.md) chain
+  [`doca-version`](../doca-version/SKILL.md) chain
   and adds the *tool ↔ `doca-telemetry` library
   schema-version* match rule.
 
@@ -171,7 +171,7 @@ learning how to *write* an exporter application (that
 audience belongs in
 [`doca-telemetry-exporter` skill](../../libs/doca-telemetry-exporter/SKILL.md)
 when present, or via
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)).
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)).
 
 The tool is shipped as a **CLI binary** under
 `/opt/mellanox/doca/tools/`, not a library you link
@@ -222,9 +222,9 @@ Concretely:
 Do **not** load this skill for general DOCA orientation,
 collector / exporter library programming, DTS
 deployment, or DOCA install. For those, route to
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md),
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md),
 [`doca-telemetry`](../../libs/doca-telemetry/SKILL.md),
-or [`doca-setup`](../../doca-setup/SKILL.md).
+or [`doca-setup`](../doca-setup/SKILL.md).
 
 ## What this skill provides
 
@@ -296,7 +296,7 @@ should not add:
   operators on a different setup.
 - **A DTS deployment recipe.** DTS is a separate DOCA
   service with its own public guide; route via
-  [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md).
+  [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md).
   This skill *resolves the counter names + IDs* a
   DTS pipeline consumes; it does not configure DTS.
 - **Wrappers, parsers, or scripts** in any language
@@ -340,38 +340,38 @@ should not add:
   inspectable from the operator side. Conflating
   the library and the tool is the most common
   telemetry first-touch error.
-- [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)
+- [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)
   — routing to the public DOCA Telemetry guide and
   the DOCA Telemetry Service (DTS) page on
   `docs.nvidia.com`, plus the on-disk install
   layout for the tool.
-- [`doca-version`](../../doca-version/SKILL.md) —
+- [`doca-version`](../doca-version/SKILL.md) —
   canonical DOCA version-handling rules. The
   `## Version compatibility` section in
   [`CAPABILITIES.md`](CAPABILITIES.md) is a concise
   overlay that redirects here for the body and
   adds the *tool ↔ `doca-telemetry` library
   schema-version pairing* rule.
-- [`doca-setup`](../../doca-setup/SKILL.md) — env
+- [`doca-setup`](../doca-setup/SKILL.md) — env
   preparation, install verification, and the *I
   have no install yet* path with the public NGC
   DOCA container. This skill assumes its
   preconditions are satisfied (DOCA installed
   with the telemetry component, BlueField visible
   to DOCA).
-- [`doca-debug`](../../doca-debug/SKILL.md) — the
+- [`doca-debug`](../doca-debug/SKILL.md) — the
   cross-cutting debug ladder. Telemetry-utils
   feeds the cross-cutting ladder by surfacing the
   counter schema + per-device support truth at the
   runtime layer; exporter-pipeline regressions
   often resolve at the schema layer before
   touching the collector / network path.
-- [`doca-structured-tools-contract`](../../doca-structured-tools-contract/SKILL.md)
+- [`doca-structured-tools-contract`](../doca-structured-tools-contract/SKILL.md)
   — the bundle's detect → prefer → fall back →
   report contract for structured helper tools. The
   command appendix in [`TASKS.md`](TASKS.md)
   honors this contract.
-- [`doca-programming-guide`](../../doca-programming-guide/SKILL.md)
+- [`doca-programming-guide`](../doca-programming-guide/SKILL.md)
   — general DOCA programming patterns shared by
   every library / tool surface, including the
   cross-library `DOCA_ERROR_*` taxonomy this

@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: <module or feature to analyze>
 category: dev-tools
 status: candidate
+author: "HUMMBL"
 ---
 # Pre-Mortem
 

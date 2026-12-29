@@ -31,6 +31,8 @@ compatibility: >
   kernel.
 version: "0.1.0"
 execution-mode: advisory
+author: "NVIDIA <doca-feedback@nvidia.com>"
+source: "https://github.com/NVIDIA/skills/tree/6082b69f5fc93f713e7a5a59f6a54708e34bb82d/plugins/nvidia-doca/skills/doca-mgmt"
 ---
 
 # DOCA Management
@@ -47,7 +49,7 @@ the management context model, the raw-command scope ladder, the
 sub-domain surfaces (caps-general, cc-global-status, diagnostics-
 data, icm-quota), version compatibility, and the safety overlay.
 If the user has not installed DOCA yet, route to
-[`doca-setup`](../../doca-setup/SKILL.md) first.
+[`doca-setup`](../doca-setup/SKILL.md) first.
 
 ## Example questions this skill answers well
 
@@ -100,8 +102,8 @@ single instance.
   in [`CAPABILITIES.md ## Error taxonomy`](CAPABILITIES.md#error-taxonomy)
   + the layered ladder in
   [`TASKS.md ## debug`](TASKS.md#debug) that escalates to
-  [`doca-debug`](../../doca-debug/SKILL.md) and to
-  [`doca-hardware-safety`](../../doca-hardware-safety/SKILL.md)
+  [`doca-debug`](../doca-debug/SKILL.md) and to
+  [`doca-hardware-safety`](../doca-hardware-safety/SKILL.md)
   when the cause is a device-state change.
 
 ## Audience
@@ -173,8 +175,8 @@ Concretely:
 Do **not** load this skill for general DOCA orientation, install
 of DOCA itself, live performance benchmarking, or stream-based
 telemetry. For those, use
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md),
-[`doca-setup`](../../doca-setup/SKILL.md),
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md),
+[`doca-setup`](../doca-setup/SKILL.md),
 [`doca-bench`](../../tools/doca-bench/SKILL.md), and
 [`doca-telemetry`](../doca-telemetry/SKILL.md) respectively.
 
@@ -209,7 +211,7 @@ privileges their public install profile expects (management-
 plane operations typically require root or an equivalent
 device-administration capability). It does not cover installing
 DOCA — that path goes through
-[`doca-setup`](../../doca-setup/SKILL.md).
+[`doca-setup`](../doca-setup/SKILL.md).
 
 ## What this skill deliberately does not ship
 
@@ -227,7 +229,7 @@ contain — and pull requests should not add:
   installed package set are the canonical worked examples) and
   to prescribe a minimum-diff modification via the universal
   modify-a-sample workflow in
-  [`doca-programming-guide`](../../doca-programming-guide/SKILL.md).
+  [`doca-programming-guide`](../doca-programming-guide/SKILL.md).
 - **Standalone build manifests** parked inside the skill. The
   agent constructs the build manifest *in the user's project
   directory* against the user's installed DOCA, where
@@ -238,7 +240,7 @@ contain — and pull requests should not add:
   *discipline* the agent applies (pre-state capture, scope
   ladder, rollback path) but it does NOT enumerate opcodes —
   those are vendor / device documentation and looked up via
-  [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md).
+  [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md).
 - **A `samples/`, `bindings/`, or `reference/` subtree** of any
   kind. A mock or incomplete artifact in this skill's tree,
   even one labeled "reference", is misleading: users will read
@@ -257,14 +259,14 @@ contain — and pull requests should not add:
    modify, run, test, debug, use — see [TASKS.md](TASKS.md).**
 
 Both companion files cross-link to each other and to
-[`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md)
+[`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md)
 whenever the right answer is "look it up in the public docs or
 the installed package layout" rather than "mgmt-specific
 guidance".
 
 ## Related skills
 
-- [`doca-hardware-safety`](../../doca-hardware-safety/SKILL.md) —
+- [`doca-hardware-safety`](../doca-hardware-safety/SKILL.md) —
   the bundle-wide hardware-safety meta-policy. Because
   doca-mgmt is the surface through which agents most commonly
   *modify* device state programmatically, the safety overlay
@@ -292,26 +294,26 @@ guidance".
   enable/disable + protocol selection* control plane that
   layers on the deeper programmable-CC surface owned by
   doca-pcc.
-- [`doca-public-knowledge-map`](../../doca-public-knowledge-map/SKILL.md) — the
+- [`doca-public-knowledge-map`](../doca-public-knowledge-map/SKILL.md) — the
   routing table for every public DOCA documentation source and
   the on-disk layout of an installed DOCA package.
-- [`doca-setup`](../../doca-setup/SKILL.md) — env preparation,
+- [`doca-setup`](../doca-setup/SKILL.md) — env preparation,
   install verification, and the *I have no install yet* path
   with the public NGC DOCA container.
-- [`doca-programming-guide`](../../doca-programming-guide/SKILL.md) —
+- [`doca-programming-guide`](../doca-programming-guide/SKILL.md) —
   general DOCA programming patterns shared by every library:
   the canonical `pkg-config` + meson build pattern, the
   universal modify-a-shipped-sample first-app workflow, the
   cross-library `DOCA_ERROR_*` taxonomy. This skill layers
   management-plane specifics on top.
-- [`doca-debug`](../../doca-debug/SKILL.md) — the cross-cutting
+- [`doca-debug`](../doca-debug/SKILL.md) — the cross-cutting
   debug ladder. Management-specific debug overlays on top of
   it.
-- [`doca-version`](../../doca-version/SKILL.md) — the version
+- [`doca-version`](../doca-version/SKILL.md) — the version
   detection / four-way match rule every per-artifact `##
   Version compatibility` anchor builds on. This skill quotes
   the management-specific overlay only.
-- [`doca-structured-tools-contract`](../../doca-structured-tools-contract/SKILL.md) —
+- [`doca-structured-tools-contract`](../doca-structured-tools-contract/SKILL.md) —
   the JSON-schema contracts for the agent-preferred structured
   helpers; the `## Command appendix` in `TASKS.md` defers to
   them before falling back to the manual chain.

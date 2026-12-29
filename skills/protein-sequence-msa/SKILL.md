@@ -15,6 +15,9 @@ status: candidate
 providers:
   required: [python]
   pip: [python-dotenv]
+author: "Google DeepMind"
+license: "Apache-2.0 AND CC-BY-4.0"
+source: "https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/protein_sequence_msa"
 ---
 
 # Protein Sequence MSA (Clustal Omega)

@@ -6,6 +6,7 @@ execution-mode: advisory
 argument-hint: "[--format spdx|cyclonedx|json] [--include-dev]"
 category: backend-infra
 status: candidate
+author: "HUMMBL"
 ---
 # SBOM Generate
 
