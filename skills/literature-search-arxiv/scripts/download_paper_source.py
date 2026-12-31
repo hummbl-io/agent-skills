@@ -89,6 +89,9 @@ def download_source(args: argparse.Namespace):
           " source available.",
           file=sys.stderr,
       )
+      # Changed by HUMMBL: a missing file is a failure, so exit with an error.
+      print(f"Nothing was written to {args.output}", file=sys.stderr)
+      sys.exit(1)
     else:
       raise
 

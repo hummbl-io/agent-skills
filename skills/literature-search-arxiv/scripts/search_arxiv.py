@@ -34,7 +34,8 @@ import xml.etree.ElementTree as ET
 
 from polite_http import http_client
 
-_BASE_URL = "http://export.arxiv.org/api/query?"
+# Changed by HUMMBL: use HTTPS, as the download scripts do.
+_BASE_URL = "https://export.arxiv.org/api/query?"
 _CLIENT = http_client.HttpClient(_BASE_URL, qps=1.0 / 3.0)
 
 
