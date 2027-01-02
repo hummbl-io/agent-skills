@@ -87,7 +87,7 @@ Skills marked † contain references to the `~/.agents` runtime path in their `S
 
 | Skill | Author / Upstream | License | Description |
 |:---|:---|:---|:---|
-| [`index`](skills/_index/SKILL.md) † | Not listed | Apache-2.0 | Skill index -- generated catalog of every local skill under ~/.agents/skills so agents can discover and invoke them. |
+| [`index`](skills/_index/SKILL.md) † | Not listed | Apache-2.0 | Skill index -- filtered public snapshot of skill rows under ~/.agents/skills, not a complete local inventory. |
 | [`a11y-audit`](skills/a11y-audit/SKILL.md) | HUMMBL | Apache-2.0 | Web accessibility audit against WCAG 2.1 AA standards |
 | [`a11y-fix`](skills/a11y-fix/SKILL.md) | Not listed | Apache-2.0 | Generate specific fixes for accessibility audit findings with code patches |
 | [`ab-test-analyzer`](skills/ab-test-analyzer/SKILL.md) | Not listed | Apache-2.0 | Analyze A/B test results for statistical significance, effect size, and practical importance. Supports frequentist (t-test, chi-square, z-test) and Bayesian approaches. Produces a verdict table with confidence intervals, p-values, and recommendations. Use when an A/B test has concluded and you need to decide whether to ship the variant. |

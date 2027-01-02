@@ -1,20 +1,21 @@
 ---
 name: index
-description: Skill index -- generated catalog of every local skill under ~/.agents/skills so agents can discover and invoke them.
+description: Skill index -- filtered public snapshot of skill rows under ~/.agents/skills, not a complete local inventory.
 version: 0.3.0
 execution-mode: advisory
 ---
 
-# Skill Index (1375 skills)
+# Skill Index (public filtered snapshot, 1373 visible rows)
 
-Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. This file is intentionally exhaustive: every directory with a `SKILL.md` is listed so fleet agents can discover all preserved skills.
+Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. The original local inventory had 1375 skills at generation time. This public copy is filtered: rows can be omitted when a skill is not suitable for publication, so the visible row count is not a current local census.
 
 ## Inventory
 
-- Total local skills: 1375
+- Visible rows in this public snapshot: 1373
+- Original local inventory at generation time: 1375
 - Source root: `~/.agents/skills`
-- Inclusion rule: one row per immediate child directory containing `SKILL.md` (`_index` excluded -- self-reference)
-- Regenerate: `python _regen_index.py` from `~/.agents/skills`
+- Inclusion rule: rows copied from the original index unless omitted during publication filtering (`_index` excluded -- self-reference)
+- Regenerate: not from this repository; the authoritative local generator is `python _regen_index.py` from `~/.agents/skills`
 - Freshness gate: `python _regen_index.py --check` (wired into end-session step 1b2)
 
 ## #
