@@ -1,20 +1,21 @@
 ---
 name: index
-description: Skill index -- generated catalog of every local skill under ~/.agents/skills so agents can discover and invoke them.
+description: Skill index -- filtered public snapshot of skill rows under ~/.agents/skills, not a complete local inventory.
 version: 0.3.0
 execution-mode: advisory
 ---
 
-# Skill Index (1375 skills)
+# Skill Index (public filtered snapshot, 1373 visible rows)
 
-Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. This file is intentionally exhaustive: every directory with a `SKILL.md` is listed so fleet agents can discover all preserved skills.
+Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. The original local inventory had 1375 skills at generation time. This public copy is filtered: rows can be omitted when a skill is not suitable for publication, so the visible row count is not a current local census.
 
 ## Inventory
 
-- Total local skills: 1375
+- Visible rows in this public snapshot: 1373
+- Original local inventory at generation time: 1375
 - Source root: `~/.agents/skills`
-- Inclusion rule: one row per immediate child directory containing `SKILL.md` (`_index` excluded -- self-reference)
-- Regenerate: `python _regen_index.py` from `~/.agents/skills`
+- Inclusion rule: rows copied from the original index unless omitted during publication filtering (`_index` excluded -- self-reference)
+- Regenerate: not from this repository; the authoritative local generator is `python _regen_index.py` from `~/.agents/skills`
 - Freshness gate: `python _regen_index.py --check` (wired into end-session step 1b2)
 
 ## #
@@ -729,7 +730,6 @@ Generated from live `~/.agents/skills/*/SKILL.md` frontmatter on 2026-09-27. Thi
 | interpro-database | skills/interpro-database/ | advisory | 0.1.0 | > Identify domains, families, and sites in proteins; find all proteins in a family or sharing a domain; explore species distribution for a domain; annotate genomes with protein families and GO terms. InterPro combines 14 databases (e.g., Pfam, CDD) into one searchable resource. InterPro-N significantly expands annotation and sequence coverage with deep learning. Includes domain architecture (IDA) search. |
 | investor-update | skills/investor-update/ | side_effecting | 0.1.0 | Draft monthly investor/stakeholder update from metrics, milestones, and roadmap. |
 | invoice-generate | skills/invoice-generate/ | side_effecting | 0.1.0 | Generate invoice from hours, rate, and client details with sequence tracking. |
-| ip-valuation | skills/ip-valuation/ | advisory | 0.1.0 | Find all IP assets (repositories, packages, domains) and rank them by estimated market value. |
 | isaac-mission-control-showcase | skills/isaac-mission-control-showcase/ | side_effecting | 0.1.0 | Run and validate an end-to-end Mission Control showcase with a locally installed Isaac Sim launched in its GUI window, driven through the isaac-sim-remote Python server, with Nova Carter SIL. Use for demos, showcase replays, Mission Control driving a simulated robot, or diagnosing the integrated small-warehouse scenario. Detect existing Isaac Sim installations without modifying them, automatically select a usable runtime without prompting whenever compatibility can be confirmed, and delegate requested installation or version changes to isaac-sim-installation. Defaults to a canonical Isaac 6.1 warehouse and deterministic circular route when the user does not specify another scenario. |
 | iso-crosswalk | skills/iso-crosswalk/ | advisory | 0.1.0 | Cross-reference controls across ISO 27001, ISO 42001, NIST CSF, SOC 2 |
 | issue-triage | skills/issue-triage/ | advisory | 0.1.0 | Triage GitHub issues -- auto-label, prioritize by severity/type, identify stale issues, suggest assignees |
