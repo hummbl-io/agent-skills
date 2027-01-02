@@ -9,8 +9,8 @@ This page does not own mining command execution.
 - Data Mining consumes precomputed embeddings; it does not generate them.
 
 Operator execution stays in `make help` and `cookbook/nearest-neighbor-mining/`,
-`cookbook/unique-neighbor-matching/`. Narrative:
-[`docs/user-guide/`](../../../docs/user-guide/).
+`cookbook/unique-neighbor-matching/`. Narrative: `docs/user-guide/` in the
+upstream paidf-curation-and-retrieval project (not shipped in this repo).
 Ordered stitch:
 [curation-retrieval-workflow.md](curation-retrieval-workflow.md).
 
