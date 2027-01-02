@@ -59,7 +59,7 @@ Detect platform before running commands. The fleet has three OS targets:
 | Machine | OS | Shell | Canonical `$HOME` |
 |---------|----|-------|-------------------|
 | Workstation | Windows 11 | git-bash + PowerShell | `$HOME` |
-| Huxley | macOS 13 | zsh | `/Users/owner` |
+| Huxley | macOS 13 | zsh | `$HOME` |
 | remote-node (dormant since 2026-07-01) | macOS 15 | zsh | `$REMOTE_HOST` |
 
 Use this guard pattern at the top of every `/sitrep` invocation:

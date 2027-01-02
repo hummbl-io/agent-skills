@@ -49,7 +49,7 @@ diverse — at least one from each wave:
 | Core | bostrom, popper |
 | Philosophical | foucault, arendt |
 | Left mirror | marx |
-| Sovereignty | schneier, ostrom |
+| Autonomy & Commons | schneier, ostrom |
 | AI/tech | ashby |
 | Econ/tradition | hayek |
 

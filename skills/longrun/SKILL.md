@@ -4,7 +4,7 @@ name: longrun
 description: >
   Orchestrates long-running Devin CLI sessions in --sandbox --permission-mode
   autonomous. Bundles workspace selection (git worktree), session continuity
-  (seshat/thoth HANDOFF chain), work selection, economy-gated execution,
+  (start-session/end-session HANDOFF chain), work selection, economy-gated execution,
   quality gates, output classification, promotion, and operator observation
   into one pipeline. Use when devin must run for hours in a sandbox with
   outputs that promote to real work outside. Triggers: "longrun", "long run",
@@ -107,10 +107,10 @@ profile, tools, MCP servers) matches expectations.
 
 ## Pipeline (8 phases)
 
-### Phase 1: Open — `/seshat`
-Read full system state before acting. Seshat reads bus (last 10 + last
-HANDOFF), memory (fleet + runtime), git state, health, guardrails. Produces
-a 5-line state declaration. Dispatches to the right execution mode.
+### Phase 1: Open — `/start-session`
+Read full system state before acting. `start-session` recovers state (bus tail,
+last HANDOFF, memory, git state, health, guardrails), checks orphan-resumption,
+and posts SESSION_START. Produces the session's boot context.
 
 ### Phase 2: Select — `/goal-selection` or `/find-work`
 - `/goal-selection` — deterministic next-goal from live bus/repo/PR/CI/memory
@@ -173,11 +173,11 @@ By output type:
 | intelligence | `/intel-ingest` | all ingestion surfaces |
 | open-source | `/oss-graduation` | public PyPI |
 
-### Phase 7: Close — `/thoth`
+### Phase 7: Close — `/end-session`
 Harvest session artifacts, CRAB-reconcile commits vs bus posts, distill
-patterns into MEMORY.md, post structured HANDOFF. The HANDOFF is the next
-session's boot context — this is what makes 4× 3h sessions function as
-one 12h run.
+patterns into memory, and post a structured HANDOFF (via `/handoff`). The
+HANDOFF is the next session's boot context — this is what makes 4× 3h
+sessions function as one 12h run.
 
 ### Phase 8: Observe (parallel, not blocking)
 Operator observation runs alongside the pipeline, not in sequence:
@@ -190,12 +190,12 @@ Operator observation runs alongside the pipeline, not in sequence:
 Sessions >4h are reaped by `devin-reap-stale.sh`. Long runs are multi-session:
 
 ```
-Session 1: seshat → select → execute → quality-gate → thoth (HANDOFF)
-Session 2: seshat (reads HANDOFF) → select → execute → quality-gate → thoth (HANDOFF)
-Session 3: seshat (reads HANDOFF) → select → execute → quality-gate → promote → thoth (HANDOFF)
+Session 1: start-session → select → execute → quality-gate → end-session (HANDOFF)
+Session 2: start-session (reads HANDOFF) → select → execute → quality-gate → end-session (HANDOFF)
+Session 3: start-session (reads HANDOFF) → select → execute → quality-gate → promote → end-session (HANDOFF)
 ```
 
-Each session starts with seshat reading the previous thoth HANDOFF. The
+Each session starts with `start-session` reading the previous `end-session` HANDOFF. The
 HANDOFF chain is the cross-session memory. Without it, session 2 starts
 cold and repeats or contradicts session 1.
 
@@ -203,7 +203,7 @@ cold and repeats or contradicts session 1.
 
 | Constraint | Mitigation |
 |------------|------------|
-| Sessions >4h reaped | Multi-session with thoth HANDOFFs |
+| Sessions >4h reaped | Multi-session with end-session HANDOFFs |
 | Subagent profile policy | All dispatches use `subagent_general` (free) |
 | Sandbox network filtering unstable | Use `sandbox.excluded` for specific commands, not domain allowlists |
 | Sandbox writes confined to workspace + granted scopes | Workspace IS the escape hatch — use a git worktree |
@@ -224,13 +224,13 @@ Sessions: <N>
 ## Phases
 | # | Phase | Skill | Status | Output |
 |---|-------|-------|--------|--------|
-| 1 | Open | seshat | DONE | state declaration |
+| 1 | Open | start-session | DONE | state declaration |
 | 2 | Select | goal-selection | DONE | 1 goal, acceptance criteria |
 | 3 | Execute | jarvis + swarm-subagent | DONE | N work units |
 | 4 | Quality | report-card | PASS | grade: B+ |
 | 5 | Classify | trichotomy-route | DONE | _internal/ |
 | 6 | Promote | commit → ship | DONE | PR #NNN |
-| 7 | Close | thoth | DONE | HANDOFF posted |
+| 7 | Close | end-session | DONE | HANDOFF posted |
 | 8 | Observe | watch-session | ACTIVE | live monitor |
 
 ## Artifacts
@@ -241,7 +241,7 @@ Sessions: <N>
 - HANDOFF: <timestamp>
 
 ## Next session
-<one line from thoth HANDOFF>
+<one line from end-session HANDOFF>
 ```
 
 ## Skill Chains
@@ -251,14 +251,14 @@ Sessions: <N>
 - **[MANDATORY]** `/mission-declare` with operator ACK before any work begins
 - **[MANDATORY]** `/self-discovery` at session start to verify sandbox envelope
 - **[MANDATORY]** `/report-card` before any output promotes (quality gate)
-- **[MANDATORY]** `/thoth` at session close (HANDOFF for next session)
+- **[MANDATORY]** `/end-session` at session close (HANDOFF for next session)
 
 ### Advisory
 
 - After `/longrun` completes → `/session-forensics-batch` (post-hoc audit)
 - After `/longrun` completes → `/cross-session-learnings` (compound across runs)
 - If output leaves fleet → `/admission-gate` (mandatory before external publish)
-- If multi-session → `/seshat` opens each new session reading prior HANDOFF
+- If multi-session → `/start-session` opens each new session reading prior HANDOFF
 
 ## Authority
 

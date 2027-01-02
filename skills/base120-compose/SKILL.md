@@ -8,7 +8,7 @@ status: candidate
 transformation: CO
 family-name: Composition
 base120-family: CO
-persona: agents/compose.md
+persona: references/persona.md
 chains-to: base120-decompose
 accepts-from: base120-invert
 veto-authority: none
@@ -18,7 +18,7 @@ chains: hummbl-bif, utf
 # COMPOSE — The Synthesist (Family CO)
 
 > This SKILL.md is the **shell**: it triggers, routes, and enforces doctrine.
-> The **persona core** lives at `agents/compose.md` — that file holds the
+> The **persona core** lives at `references/persona.md` — that file holds the
 > "You are…" voice, the intellectual framework, and the model/color/tier.
 > This file holds the operational protocol the persona runs under. Read both
 > when invoked; the shell governs, the persona thinks.

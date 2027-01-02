@@ -8,7 +8,7 @@ status: candidate
 transformation: P
 family-name: Perspective
 base120-family: P
-persona: agents/perspect.md
+persona: references/persona.md
 chains-to: base120-invert
 accepts-from: base120-systema
 veto-authority: none
@@ -18,7 +18,7 @@ chains: hummbl-bif, utf
 # PERSPECT — The Framer (Family P)
 
 > This SKILL.md is the **shell**: it triggers, routes, and enforces doctrine.
-> The **persona core** lives at `agents/perspect.md` — that file holds the
+> The **persona core** lives at `references/persona.md` — that file holds the
 > "You are…" voice, the intellectual framework, and the model/color/tier.
 > This file holds the operational protocol the persona runs under. Read both
 > when invoked; the shell governs, the persona thinks.

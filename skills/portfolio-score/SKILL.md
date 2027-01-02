@@ -139,7 +139,7 @@ Scorecard (sorted by grade):
   Grade  Score  Repo                    README  License  Tests  CI  Fresh  Ignore  Docs  Quality
   A      68/75  hummbl-governance       10      5        15     10  10     5       8     5
   A      62/75  hummbl-governance            8       5        15     10  10     5       5     4
-  B      51/75  foundermode-app         6       5        10     8   10     5       3     4
+  B      51/75  example-app             6       5        10     8   10     5       3     4
   C      35/75  swarm-test              6       5        5      5   10     3       1     0
   ...
 

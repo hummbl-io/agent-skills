@@ -187,13 +187,13 @@ Lane Paths (illustrative; substitute verified absolute target-host paths):
   L01: worktree=/srv/worktrees/L01  prompt=/srv/swarm/prompts/L01.md
   L02: worktree=/srv/worktrees/L02  prompt=/srv/swarm/prompts/L02.md
   L03: worktree=/srv/worktrees/L03  prompt=/srv/swarm/prompts/L03.md
-  L04: worktree=/Users/operator/worktrees/L04  prompt=/Users/operator/swarm/prompts/L04.md
+  L04: worktree=/srv/worktrees/L04  prompt=/srv/swarm/prompts/L04.md
 
 Dispatch Commands (Bash on each named host; emit only after pre-flight passes):
   L01: (cd -- "/srv/worktrees/L01" && codex exec --sandbox workspace-write --json "$(cat -- "/srv/swarm/prompts/L01.md")")
   L02: (cd -- "/srv/worktrees/L02" && LANE_GUARD_ALLOW_ROOTS="/srv/worktrees/L02" devin --permission-mode auto -p "$(cat -- "/srv/swarm/prompts/L02.md")")
   L03: (cd -- "/srv/worktrees/L03" && vibe -p "$(cat -- "/srv/swarm/prompts/L03.md")" --enabled-tools read_file grep glob --max-turns 20 --max-price 0.50)
-  L04: (cd -- "/Users/operator/worktrees/L04" && claude --bare -p "$(cat -- "/Users/operator/swarm/prompts/L04.md")" --permission-mode plan --output-format stream-json)
+  L04: (cd -- "/srv/worktrees/L04" && claude --bare -p "$(cat -- "/srv/swarm/prompts/L04.md")" --permission-mode plan --output-format stream-json)
   # One verified command per target-host terminal; no tmux helper is assumed.
   # Save and verify every absolute prompt path before dispatch (quota fallback).
 

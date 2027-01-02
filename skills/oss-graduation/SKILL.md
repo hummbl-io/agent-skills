@@ -37,9 +37,10 @@ Run the sensitive data scanner against the package source:
 python scripts/scan-sensitive-pre-commit.py --path <package-root>
 ```
 
-If no scanner exists, run manual grep:
+If no scanner exists, run manual grep (optionally export `TAILNET_ID` to also match a custom standalone tailnet ID):
 ```bash
-grep -rE "hummbl-vps|workstation|hummbl-runner|tail093e19|tail16e16c|ts\.net|100\.[0-9]+\.[0-9]+\.[0-9]+|gho_|sk-or-v1|DASHBOARD_TOKEN|BUS_TOKEN|~|/c/Users/Owner|_state/|_internal/" <package-root>/
+grep -rE "[a-zA-Z0-9-]+\.ts\.net|(^|[^[:alnum:]_])tail[0-9a-f]{6,}([^[:alnum:]_]|$)|100\.[0-9]+\.[0-9]+\.[0-9]+|gho_|sk-or-v1|DASHBOARD_TOKEN|BUS_TOKEN|/c/Users/[^/[:space:]\"']+|/home/[^/[:space:]\"']+|~|_state/|_internal/" <package-root>/
+if [ -n "${TAILNET_ID:-}" ]; then grep -rF -- "$TAILNET_ID" <package-root>/; fi
 ```
 
 **FAIL if**: any internal hostnames, IPs, tokens, operator names, internal paths, or fleet infrastructure details are found.
@@ -51,7 +52,7 @@ grep -rE "hummbl-vps|workstation|hummbl-runner|tail093e19|tail16e16c|ts\.net|100
 Check for references to fleet-internal concepts that have no place in a public package:
 
 ```bash
-grep -rE "delta|workstation|remote-node|remote-node|remote-node|huxley|fleet|bus-global|coordination bus|HUMMBL fleet|operator|Reuben|Jarvis" <package-root>/
+grep -rE "fleet|bus-global|coordination bus|HUMMBL fleet|operator|[a-zA-Z0-9-]+\.ts\.net|_state/|_internal/" <package-root>/
 ```
 
 **Exceptions**: the word "fleet" in generic documentation (e.g., "multi-agent fleet") is acceptable. References to specific machines, operators, or internal tools are not.

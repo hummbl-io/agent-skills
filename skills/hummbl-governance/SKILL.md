@@ -9,7 +9,7 @@ status: candidate
 ---
 # HUMMBL Governance
 
-Governance primitives for AI agent orchestration. Provides the building blocks for governing autonomous agent fleets: kill switches, circuit breakers, cost governors, delegation tokens, audit logs, identity registries, schema validation, coordination bus, compliance mapping, health probes, BaseNTuple governance tuples, AdversarialTupleGenerator, MerkleAnchor, SovereignCryptosystem.
+Governance primitives for AI agent orchestration. Provides the building blocks for governing autonomous agent fleets: kill switches, circuit breakers, cost governors, delegation tokens, audit logs, identity registries, schema validation, coordination bus, compliance mapping, health probes, BaseNTuple governance tuples, AdversarialTupleGenerator, MerkleAnchor.
 
 ## When to Use
 

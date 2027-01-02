@@ -58,7 +58,7 @@ Active repos: 5/20 | Total: 47 commits, +3,218 -620
   feat: experiment 015 context ingestion
   fix: tmux dispatch YAML whitespace
 
-## foundermode-app (2 commits, +30 -5)
+## example-app (2 commits, +30 -5)
   ci: migrate to self-hosted runners
   fix: editable install flag
 

@@ -8,7 +8,7 @@ status: candidate
 transformation: IN
 family-name: Inversion
 base120-family: IN
-persona: agents/invert.md
+persona: references/persona.md
 chains-to: base120-compose
 accepts-from: base120-perspect
 veto-authority: none
@@ -18,7 +18,7 @@ chains: hummbl-bif, utf
 # INVERT — The Contrarian (Family IN)
 
 > This SKILL.md is the **shell**: it triggers, routes, and enforces doctrine.
-> The **persona core** lives at `agents/invert.md` — that file holds the
+> The **persona core** lives at `references/persona.md` — that file holds the
 > "You are…" voice, the intellectual framework, and the model/color/tier.
 > This file holds the operational protocol the persona runs under. Read both
 > when invoked; the shell governs, the persona thinks.

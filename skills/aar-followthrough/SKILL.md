@@ -162,7 +162,7 @@ Draft a SITREP (host-tag-first, per `[aar]` and project `AGENTS.md`):
 <timestamp_utc>	<canonical-identity>	all	SITREP	host=<machine> FOLLOWTHROUGH: <aar-operation> -- <N> plans from <M> recommendations; top: <top goal line>
 ```
 
-`<machine>` MUST be one of `workstation`, `delta`, `remote-node`, `remote-node`, `hummbl-vps`, `huxley`, `remote-node`, `unknown`. Validate the message body begins with `host=(workstation|delta|remote-node|remote-node|hummbl-vps|huxley|remote-node|unknown)` before posting.
+`<machine>` MUST be one of the configured canonical host names (e.g., `workstation`, `remote-node`, `bus-hub`, or `unknown`). Validate the message body begins with `host=<canonical-machine>` before posting.
 
 Present the draft SITREP to the operator. **Post only after explicit approval.** If the operator declines, leave `Bus: N (declined)` in the footer — do not post unsolicited. If the bus is unreachable from this host, report `Bus: N (unreachable: <reason>)` and surface it as a gap, exactly as `[aar]` does — never claim `Bus: Y` without a real post.
 

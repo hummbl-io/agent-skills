@@ -20,7 +20,7 @@ Extends the tripartite and quadripartite monitoring disciplines into a comprehen
 
 | Surface # | Surface Name | Canonical Path / Endpoint | Monitored Entities & Invariants |
 | :---: | :--- | :--- | :--- |
-| **S1** | **Coordination Bus** | https://bus.hummbl-dev.com<br>/opt/hummbl-governance/_state/coordination/messages.tsv | 100% ACK delivery for proposals/sitreps; strict host=<origin> prefix enforcement; receipt durability checks. |
+| **S1** | **Coordination Bus** | `$BUS_CANONICAL_BRIDGE_URL`<br>`$BUS_STATE_DIR/messages.tsv` | 100% ACK delivery for proposals/sitreps; strict host=<origin> prefix enforcement; receipt durability checks. |
 | **S2** | **Remote GitHub** | github.com/hummbl-io/* | PR drift, merge gates, CI workflow run pass/fail/timeout states, issue triage. |
 | **S3** | **Local Git Workspaces** | ~\PROJECTS\* (380+ repos) | Dirty working trees, untracked files, unpushed commits on feature branches (PSI-*, hummbl-*), worktree preservation. |
 | **S4** | **Canonical Governance** | ~\.agents & ~/.agents | Rules (

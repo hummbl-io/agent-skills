@@ -38,8 +38,8 @@ Before executing this skill, gather the following context:
 - Debugging agent communication issues
 - Monitoring multi-agent workflow progress
 - Searching for specific events or decisions
-The canonical coordination bus is hosted on `hummbl-vps` and exposed at
-`https://bus.hummbl-dev.com`. Use the canonical client to read it:
+The canonical coordination bus runs on a configured remote host and is exposed
+at `$BUS_CANONICAL_BRIDGE_URL`. Use the canonical client to read it:
 
 - On agent-node: `python $HOME\bin\bus-global.py tail 20`.
 - Local read cache: `~/.cache/bus/messages.tsv` (or `%USERPROFILE%\.cache\bus\messages.tsv` on Windows). A cache is never the bus authority or a direct write target.
@@ -245,7 +245,7 @@ a limited tail sample.
 - NEVER edit or delete existing bus entries.
 - NEVER post empty or test messages to the bus.
 - Always use UTC `Z` suffix timestamps.
-- Canonical authority: `https://bus.hummbl-dev.com`, hosted on `hummbl-vps`.
+- Canonical authority: configured remote bus bridge (`$BUS_CANONICAL_BRIDGE_URL`).
 - Read-only cache on agent-node: `~/.cache/bus/messages.tsv` (or `%USERPROFILE%\.cache\bus\messages.tsv` on Windows).
 - Use `$HOME\bin\bus-post.ps1` for live posts from agent-node; the documented `bus-global.py post ... --queue` exception only preserves local offline intent.
 - Keep `from=codex` bare for Codex; start Workstation message bodies with `host=agent-node`, then the observed surface and lane.

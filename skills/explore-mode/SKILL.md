@@ -244,7 +244,7 @@ Form (canonical identity, host tag first):
 | `explore-mode` with significant findings | `intel-ingest` to persist findings |
 | `explore-mode` for a design decision | `arcana-review` to pressure-test the design |
 | `explore-mode` surfaces gaps needing full audit | `swarm-research` (adds gap wave) |
-| `explore-mode` in Phase -1 Discovery | `seshat` to open the next phase with state |
+| `explore-mode` in Phase -1 Discovery | `start-session` to open the next phase with state |
 
 ## Base120 Context
 

@@ -183,7 +183,7 @@ gh repo list <org> --json name,languages,diskUsage \
 | Repo            | LOC    | Rating | Top Issue                     |
 |-----------------|--------|--------|-------------------------------|
 | hummbl-governance    | 94k    | MED    | 9 files >1000 LOC, 365 excepts|
-| foundermode-app | ~5k    | LOW    | Global _client state (voice.py)|
+| example-app     | ~5k    | LOW    | Global _client state (voice.py)|
 | swarm-test      | ~3k    | ?      | needs scan                    |
 ```
 
